@@ -1,0 +1,156 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow1" cx="0.2" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#00E5B0" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#00E5B0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.8" cy="0.8" r="0.4">
+      <stop offset="0%" stop-color="#4A9EFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#4A9EFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="phoneGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00E5B0" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00E5B0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0A0A0F"/>
+  
+  <!-- Gradient glows -->
+  <ellipse cx="200" cy="150" rx="400" ry="350" fill="url(#glow1)"/>
+  <ellipse cx="950" cy="500" rx="300" ry="250" fill="url(#glow2)"/>
+  
+  <!-- Grid pattern -->
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  
+  <!-- Badge -->
+  <rect x="80" y="80" width="210" height="36" rx="18" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="100" cy="98" r="4" fill="#00E5B0"/>
+  <text x="115" y="103" font-family="system-ui, sans-serif" font-size="13" fill="#9898A8">Early Access Now Open</text>
+  
+  <!-- Logo -->
+  <text x="80" y="200" font-family="system-ui, sans-serif" font-size="72" font-weight="bold" fill="white" letter-spacing="-3">T<tspan fill="#00E5B0">W</tspan>O</text>
+  
+  <!-- Headline -->
+  <text x="80" y="280" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="white">You don't need</text>
+  <text x="80" y="335" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="white">to <tspan fill="#00E5B0">quit</tspan>.</text>
+  
+  <!-- Subhead -->
+  <text x="80" y="385" font-family="system-ui, sans-serif" font-size="18" fill="#9898A8">The discipline framework for mindful drinking.</text>
+  <text x="80" y="410" font-family="system-ui, sans-serif" font-size="18" fill="#9898A8">2 drinks. 2 days. Never 2 in a row.</text>
+  
+  <!-- Pillars -->
+  <g transform="translate(80, 450)">
+    <!-- Pillar 1 -->
+    <rect width="100" height="60" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+    <text x="20" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#00E5B0">2</text>
+    <text x="50" y="32" font-family="system-ui, sans-serif" font-size="11" fill="#9898A8">drinks</text>
+    <text x="50" y="46" font-family="system-ui, sans-serif" font-size="11" fill="#9898A8">max</text>
+    
+    <!-- Pillar 2 -->
+    <g transform="translate(115, 0)">
+      <rect width="100" height="60" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+      <text x="20" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#00E5B0">2</text>
+      <text x="50" y="32" font-family="system-ui, sans-serif" font-size="11" fill="#9898A8">days per</text>
+      <text x="50" y="46" font-family="system-ui, sans-serif" font-size="11" fill="#9898A8">week</text>
+    </g>
+    
+    <!-- Pillar 3 -->
+    <g transform="translate(230, 0)">
+      <rect width="100" height="60" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+      <text x="20" y="40" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#00E5B0">2</text>
+      <text x="50" y="32" font-family="system-ui, sans-serif" font-size="11" fill="#9898A8">never in</text>
+      <text x="50" y="46" font-family="system-ui, sans-serif" font-size="11" fill="#9898A8">a row</text>
+    </g>
+  </g>
+  
+  <!-- Phone mockup -->
+  <g transform="translate(820, 90)">
+    <!-- Phone shadow -->
+    <ellipse cx="110" cy="460" rx="80" ry="15" fill="rgba(0,0,0,0.4)"/>
+    
+    <!-- Phone body -->
+    <rect x="0" y="0" width="220" height="450" rx="36" fill="#0A0A0F" stroke="#1E1E26" stroke-width="3"/>
+    
+    <!-- Notch -->
+    <rect x="70" y="0" width="80" height="24" rx="0 0 12 12" fill="#000"/>
+    <path d="M70 0 Q70 24 82 24 L138 24 Q150 24 150 0" fill="#000"/>
+    
+    <!-- Screen content -->
+    <g transform="translate(16, 40)">
+      <!-- Header -->
+      <text x="0" y="12" font-family="system-ui, sans-serif" font-size="9" fill="#5A5A6E">Good evening</text>
+      <text x="0" y="28" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="white">Friday, Dec 6</text>
+      
+      <!-- Streak badge -->
+      <rect x="130" y="6" width="50" height="22" rx="11" fill="rgba(0,229,176,0.1)"/>
+      <text x="143" y="21" font-family="system-ui, sans-serif" font-size="10" fill="#00E5B0">🔥 23</text>
+      
+      <!-- Status card -->
+      <rect x="0" y="45" width="188" height="55" rx="12" fill="#151519"/>
+      <rect x="12" y="55" width="36" height="36" rx="10" fill="rgba(0,229,176,0.12)"/>
+      <text x="22" y="79" font-family="system-ui, sans-serif" font-size="16">✓</text>
+      <text x="58" y="68" font-family="system-ui, sans-serif" font-size="9" fill="#5A5A6E">TODAY</text>
+      <text x="58" y="84" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#00E5B0">Alcohol-Free</text>
+      
+      <!-- Week grid -->
+      <rect x="0" y="110" width="188" height="100" rx="14" fill="#151519"/>
+      <text x="12" y="128" font-family="system-ui, sans-serif" font-size="9" fill="#5A5A6E">THIS WEEK</text>
+      
+      <!-- Days -->
+      <g transform="translate(12, 138)">
+        <!-- Day labels and tiles -->
+        <g transform="translate(0, 0)">
+          <text x="7" y="8" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">M</text>
+          <rect x="0" y="14" width="22" height="22" rx="6" fill="rgba(0,229,176,0.12)"/>
+          <text x="11" y="29" font-family="system-ui, sans-serif" font-size="9" fill="#00E5B0" text-anchor="middle">✓</text>
+        </g>
+        <g transform="translate(26, 0)">
+          <text x="7" y="8" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">T</text>
+          <rect x="0" y="14" width="22" height="22" rx="6" fill="rgba(0,229,176,0.12)"/>
+          <text x="11" y="29" font-family="system-ui, sans-serif" font-size="9" fill="#00E5B0" text-anchor="middle">✓</text>
+        </g>
+        <g transform="translate(52, 0)">
+          <text x="7" y="8" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">W</text>
+          <rect x="0" y="14" width="22" height="22" rx="6" fill="rgba(0,229,176,0.12)"/>
+          <text x="11" y="29" font-family="system-ui, sans-serif" font-size="9" fill="#00E5B0" text-anchor="middle">✓</text>
+        </g>
+        <g transform="translate(78, 0)">
+          <text x="7" y="8" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">T</text>
+          <rect x="0" y="14" width="22" height="22" rx="6" fill="rgba(74,158,255,0.12)"/>
+          <text x="11" y="29" font-family="system-ui, sans-serif" font-size="9" fill="#4A9EFF" text-anchor="middle">🍷</text>
+        </g>
+        <g transform="translate(104, 0)">
+          <text x="7" y="8" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">F</text>
+          <rect x="0" y="14" width="22" height="22" rx="6" fill="rgba(0,229,176,0.12)" stroke="white" stroke-width="2"/>
+          <text x="11" y="29" font-family="system-ui, sans-serif" font-size="9" fill="#00E5B0" text-anchor="middle">✓</text>
+        </g>
+        <g transform="translate(130, 0)">
+          <text x="7" y="8" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">S</text>
+          <rect x="0" y="14" width="22" height="22" rx="6" fill="#1E1E26"/>
+          <text x="11" y="29" font-family="system-ui, sans-serif" font-size="9" fill="#5A5A6E" text-anchor="middle">8</text>
+        </g>
+        <g transform="translate(156, 0)">
+          <text x="7" y="8" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">S</text>
+          <rect x="0" y="14" width="22" height="22" rx="6" fill="#1E1E26"/>
+          <text x="11" y="29" font-family="system-ui, sans-serif" font-size="9" fill="#5A5A6E" text-anchor="middle">9</text>
+        </g>
+      </g>
+      
+      <!-- Stats -->
+      <g transform="translate(0, 220)">
+        <rect x="0" y="0" width="90" height="55" rx="10" fill="#151519"/>
+        <text x="45" y="28" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#00E5B0" text-anchor="middle">23</text>
+        <text x="45" y="42" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">Day Streak</text>
+        
+        <rect x="98" y="0" width="90" height="55" rx="10" fill="#151519"/>
+        <text x="143" y="28" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#4A9EFF" text-anchor="middle">89%</text>
+        <text x="143" y="42" font-family="system-ui, sans-serif" font-size="8" fill="#5A5A6E" text-anchor="middle">Compliance</text>
+      </g>
+    </g>
+  </g>
+</svg>
