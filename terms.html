@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service — TWO</title>
+
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Terms of Service — TWO">
+    <meta name="description" content="TWO Terms of Service - Review our terms and conditions for using the TWO app.">
+    <meta name="author" content="TWO">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230A0A0F' width='100' height='100' rx='20'/><text x='50' y='68' font-family='system-ui' font-size='50' font-weight='bold' fill='%2300E5B0' text-anchor='middle'>2</text></svg>">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --void: #0A0A0F;
+            --fog: #111116;
+            --surface: #1A1A22;
+            --elevated: #242430;
+            --mist: #5A5A6E;
+            --silver: #9898A8;
+            --white: #FFFFFF;
+            --af: #00E5B0;
+            --af-dim: rgba(0, 229, 176, 0.1);
+            --af-glow: rgba(0, 229, 176, 0.4);
+            --drink: #4A9EFF;
+            --drink-dim: rgba(74, 158, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--void);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Grain overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 24px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: linear-gradient(to bottom, var(--void) 0%, transparent 100%);
+        }
+
+        .nav-logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -2px;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .nav-logo span {
+            color: var(--af);
+        }
+
+        .nav-back {
+            padding: 12px 28px;
+            background: transparent;
+            border: 1px solid var(--surface);
+            border-radius: 100px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--white);
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .nav-back:hover {
+            background: var(--surface);
+            border-color: var(--mist);
+        }
+
+        /* Content */
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 140px 24px 80px;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .page-label {
+            font-size: 12px;
+            color: var(--af);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 16px;
+        }
+
+        .page-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 16px;
+        }
+
+        .page-updated {
+            font-size: 14px;
+            color: var(--silver);
+        }
+
+        .prose {
+            color: var(--silver);
+        }
+
+        .prose h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--white);
+            margin-top: 48px;
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+
+        .prose h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--white);
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+
+        .prose p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .prose ul {
+            margin-bottom: 16px;
+            padding-left: 24px;
+        }
+
+        .prose li {
+            margin-bottom: 8px;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .prose a {
+            color: var(--af);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .prose a:hover {
+            color: var(--white);
+        }
+
+        .prose strong {
+            color: var(--white);
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background: var(--fog);
+            border: 1px solid var(--surface);
+            border-left: 3px solid var(--af);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+
+        .highlight-box h3 {
+            margin-top: 0;
+            color: var(--af);
+        }
+
+        .warning-box {
+            background: var(--fog);
+            border: 1px solid rgba(255, 159, 67, 0.2);
+            border-left: 3px solid #FF9F43;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+
+        .warning-box h3 {
+            margin-top: 0;
+            color: #FF9F43;
+        }
+
+        .related-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid var(--surface);
+        }
+
+        .related-link {
+            flex: 1;
+            padding: 20px;
+            background: var(--fog);
+            border: 1px solid var(--surface);
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .related-link:hover {
+            border-color: var(--af);
+            transform: translateY(-2px);
+        }
+
+        .related-link-label {
+            font-size: 11px;
+            color: var(--mist);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .related-link-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        /* Footer */
+        footer {
+            padding: 48px 24px;
+            border-top: 1px solid var(--surface);
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .footer-logo span {
+            color: var(--af);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .footer-links a {
+            font-size: 14px;
+            color: var(--mist);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .footer-copy {
+            font-size: 13px;
+            color: var(--mist);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                padding: 20px 24px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                gap: 24px;
+                text-align: center;
+            }
+
+            .footer-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .related-links {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="nav-logo">T<span>W</span>O</a>
+        <a href="index.html" class="nav-back">← Back to Home</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="content">
+        <div class="page-header">
+            <p class="page-label">Legal</p>
+            <h1 class="page-title">Terms of Service</h1>
+            <p class="page-updated">Last Updated: December 2024</p>
+        </div>
+
+        <div class="prose">
+            <p>
+                Welcome to TWO. These Terms of Service ("Terms") govern your access to and use of the TWO mobile
+                application and related services (collectively, the "Service"). By accessing or using the Service, you
+                agree to be bound by these Terms.
+            </p>
+
+            <div class="warning-box">
+                <h3>Important Notice</h3>
+                <p>TWO is a discipline framework and tracking tool designed to help you manage your relationship with
+                    alcohol. TWO is <strong>not</strong> a medical service, does not provide medical advice, and is not
+                    a substitute for professional treatment for alcohol use disorder or addiction. If you are struggling
+                    with alcohol dependency, please seek professional medical help.</p>
+            </div>
+
+            <h2>1. Acceptance of Terms</h2>
+            <p>By creating an account or using TWO, you acknowledge that you have read, understood, and agree to be
+                bound by these Terms and our <a href="privacy.html">Privacy Policy</a>. If you do not agree to these
+                Terms, you may not access or use the Service.</p>
+
+            <h2>2. Eligibility</h2>
+            <p>You must be at least 18 years of age (or the legal drinking age in your jurisdiction, whichever is
+                higher) to use TWO. By using the Service, you represent and warrant that you meet these age
+                requirements.</p>
+
+            <h2>3. Account Registration and Security</h2>
+            <p>To use TWO, you must create an account. You agree to:</p>
+            <ul>
+                <li>Provide accurate, current, and complete information during registration</li>
+                <li>Maintain and update your information to keep it accurate and current</li>
+                <li>Maintain the security of your account credentials</li>
+                <li>Accept responsibility for all activities that occur under your account</li>
+                <li>Notify us immediately of any unauthorized access or security breach</li>
+            </ul>
+            <p>We reserve the right to suspend or terminate your account if any information provided is inaccurate,
+                false, or incomplete.</p>
+
+            <h2>4. The 2-2-2-2 Framework</h2>
+            <p>TWO is built around a specific behavioral framework:</p>
+            <ul>
+                <li><strong>2 drinks maximum</strong> per drinking session</li>
+                <li><strong>2 days per week</strong> where drinking is allowed</li>
+                <li><strong>Never 2 consecutive days</strong> of drinking</li>
+                <li><strong>2-week reset periods</strong> every quarter</li>
+            </ul>
+            <p>The Service provides tools to help you track and maintain adherence to this framework. Your success
+                depends on your commitment and honest use of the tracking features.</p>
+
+            <h2>5. License and Use Restrictions</h2>
+
+            <h3>5.1 License Grant</h3>
+            <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable,
+                revocable license to access and use the Service for your personal, non-commercial use.</p>
+
+            <h3>5.2 Restrictions</h3>
+            <p>You agree not to:</p>
+            <ul>
+                <li>Use the Service for any unlawful purpose or in violation of these Terms</li>
+                <li>Modify, adapt, hack, or reverse engineer any part of the Service</li>
+                <li>Remove or alter any copyright, trademark, or proprietary notices</li>
+                <li>Use automated systems or software to extract data from the Service</li>
+                <li>Share your account credentials or allow others to access your account</li>
+                <li>Attempt to gain unauthorized access to the Service or related systems</li>
+                <li>Use the Service in any manner that could damage, disable, or impair our servers or networks</li>
+            </ul>
+
+            <h2>6. Subscription and Payment</h2>
+
+            <h3>6.1 Subscription Plans</h3>
+            <p>TWO offers both free and premium subscription plans. Premium features and pricing are described within
+                the app and on our website.</p>
+
+            <h3>6.2 Billing and Renewals</h3>
+            <ul>
+                <li>Subscription fees are billed in advance on a recurring basis (monthly, annually, or as otherwise
+                    specified)</li>
+                <li>Your subscription will automatically renew unless you cancel before the renewal date</li>
+                <li>We may change subscription fees with notice, but changes will not affect your current subscription
+                    period</li>
+                <li>Payment processing is handled by third-party payment providers (Apple App Store, Google Play Store)
+                </li>
+            </ul>
+
+            <h3>6.3 Cancellation and Refunds</h3>
+            <ul>
+                <li>You may cancel your subscription at any time through your device's subscription management settings
+                </li>
+                <li>Cancellation will take effect at the end of your current billing period</li>
+                <li>We do not provide refunds for partial subscription periods, except as required by law</li>
+                <li>If you believe you were charged in error, contact us within 30 days</li>
+            </ul>
+
+            <h2>7. User Content and Data</h2>
+
+            <h3>7.1 Your Data</h3>
+            <p>You retain ownership of all data you input into the Service, including your drinking logs, schedules, and
+                progress information ("User Data"). By using the Service, you grant us a limited license to use, store,
+                and process your User Data as necessary to provide the Service and as described in our Privacy Policy.
+            </p>
+
+            <h3>7.2 Data Accuracy</h3>
+            <p>TWO relies on your honest and accurate tracking. We are not responsible for the accuracy of data you
+                provide or any consequences resulting from inaccurate tracking.</p>
+
+            <h3>7.3 Data Backup</h3>
+            <p>While we implement backup procedures, you are responsible for maintaining your own records. We are not
+                liable for any loss of User Data.</p>
+
+            <h2>8. Disclaimers and Limitations of Liability</h2>
+
+            <h3>8.1 No Medical Advice</h3>
+            <p>TWO is a behavioral tracking tool, not a medical device or treatment program. The Service:</p>
+            <ul>
+                <li>Does not provide medical, therapeutic, or professional advice</li>
+                <li>Is not intended to diagnose, treat, cure, or prevent any disease or condition</li>
+                <li>Is not a substitute for professional medical treatment or addiction services</li>
+                <li>Should not be used as a sole method for managing alcohol-related health concerns</li>
+            </ul>
+            <p>Always consult with qualified healthcare professionals regarding alcohol consumption and health concerns.
+            </p>
+
+            <h3>8.2 Service Availability</h3>
+            <p>The Service is provided "AS IS" and "AS AVAILABLE" without warranties of any kind. We do not guarantee
+                that:</p>
+            <ul>
+                <li>The Service will be uninterrupted, secure, or error-free</li>
+                <li>Defects will be corrected</li>
+                <li>The Service will meet your specific requirements</li>
+                <li>Data will be stored or transmitted without loss or corruption</li>
+            </ul>
+
+            <h3>8.3 Limitation of Liability</h3>
+            <p>To the maximum extent permitted by law:</p>
+            <ul>
+                <li>We are not liable for any indirect, incidental, special, consequential, or punitive damages</li>
+                <li>Our total liability shall not exceed the amount you paid us in the 12 months preceding the claim
+                </li>
+                <li>We are not responsible for any health outcomes, decisions, or consequences related to your alcohol
+                    consumption</li>
+            </ul>
+
+            <h2>9. Intellectual Property</h2>
+            <p>The Service, including all content, features, functionality, software, and design, is owned by TWO and is
+                protected by copyright, trademark, and other intellectual property laws. The TWO name, logo, and all
+                related marks are our trademarks. You may not use our intellectual property without our prior written
+                consent.</p>
+
+            <h2>10. Privacy and Data Protection</h2>
+            <p>Your privacy is important to us. Our collection and use of personal information is governed by our <a
+                    href="privacy.html">Privacy Policy</a>, which is incorporated into these Terms by reference. Please
+                review the Privacy Policy to understand our data practices.</p>
+
+            <h2>11. Termination</h2>
+
+            <h3>11.1 Termination by You</h3>
+            <p>You may terminate your account at any time by contacting us or using the account deletion feature in the
+                app.</p>
+
+            <h3>11.2 Termination by Us</h3>
+            <p>We reserve the right to suspend or terminate your access to the Service at any time, with or without
+                notice, for:</p>
+            <ul>
+                <li>Violation of these Terms</li>
+                <li>Fraudulent, abusive, or illegal activity</li>
+                <li>Extended periods of inactivity</li>
+                <li>Any other reason at our sole discretion</li>
+            </ul>
+
+            <h3>11.3 Effect of Termination</h3>
+            <p>Upon termination:</p>
+            <ul>
+                <li>Your access to the Service will cease immediately</li>
+                <li>We may delete your User Data in accordance with our data retention policies</li>
+                <li>Provisions that by their nature should survive (including disclaimers, limitations of liability, and
+                    indemnification) will continue to apply</li>
+            </ul>
+
+            <h2>12. Changes to These Terms</h2>
+            <p>We may modify these Terms at any time. We will notify you of material changes by posting the updated
+                Terms in the app or via email. Your continued use of the Service after changes are posted constitutes
+                acceptance of the modified Terms. If you do not agree to the changes, you must stop using the Service.
+            </p>
+
+            <h2>13. Indemnification</h2>
+            <p>You agree to indemnify, defend, and hold harmless TWO and its officers, directors, employees, and agents
+                from any claims, liabilities, damages, losses, and expenses (including reasonable attorneys' fees)
+                arising out of or related to:</p>
+            <ul>
+                <li>Your use of the Service</li>
+                <li>Your violation of these Terms</li>
+                <li>Your violation of any rights of another party</li>
+                <li>Any decisions you make regarding alcohol consumption</li>
+            </ul>
+
+            <h2>14. Dispute Resolution</h2>
+
+            <h3>14.1 Governing Law</h3>
+            <p>These Terms shall be governed by and construed in accordance with the laws of the jurisdiction where TWO
+                is registered, without regard to conflict of law principles.</p>
+
+            <h3>14.2 Informal Resolution</h3>
+            <p>Before filing any formal claim, you agree to contact us and attempt to resolve the dispute informally. We
+                will endeavor to resolve disputes in good faith.</p>
+
+            <h2>15. General Provisions</h2>
+
+            <h3>15.1 Entire Agreement</h3>
+            <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and TWO
+                regarding the Service.</p>
+
+            <h3>15.2 Severability</h3>
+            <p>If any provision of these Terms is found to be unenforceable, the remaining provisions will continue in
+                full force and effect.</p>
+
+            <h3>15.3 No Waiver</h3>
+            <p>Our failure to enforce any right or provision of these Terms will not be considered a waiver of those
+                rights.</p>
+
+            <h3>15.4 Assignment</h3>
+            <p>You may not assign or transfer these Terms or your rights under them. We may assign our rights and
+                obligations without restriction.</p>
+
+            <h2>16. Contact Information</h2>
+            <p>If you have any questions about these Terms, please contact us:</p>
+            <div class="highlight-box">
+                <p><strong>Email:</strong> <a href="mailto:legal@trytwo.app">legal@trytwo.app</a></p>
+                <p><strong>Support:</strong> <a href="mailto:hello@trytwo.app">hello@trytwo.app</a></p>
+            </div>
+
+            <h2>17. Acknowledgment</h2>
+            <p>By using TWO, you acknowledge that:</p>
+            <ul>
+                <li>You have read and understood these Terms</li>
+                <li>You agree to be bound by these Terms</li>
+                <li>You understand that TWO is a tool for personal accountability and discipline, not medical treatment
+                </li>
+                <li>You are solely responsible for your decisions regarding alcohol consumption</li>
+                <li>Professional help is available if you struggle with alcohol dependency</li>
+            </ul>
+
+            <div class="related-links">
+                <a href="privacy.html" class="related-link">
+                    <div class="related-link-label">Legal</div>
+                    <div class="related-link-title">Privacy Policy →</div>
+                </a>
+                <a href="index.html" class="related-link">
+                    <div class="related-link-label">Home</div>
+                    <div class="related-link-title">Back to TWO →</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">T<span>W</span>O</div>
+            <div class="footer-links">
+                <a href="index.html">About</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="mailto:hello@trytwo.app">Contact</a>
+            </div>
+            <p class="footer-copy">© 2025 TWO. Discipline, not deprivation.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
