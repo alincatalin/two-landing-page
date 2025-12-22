@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion — TWO</title>
+
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Account Deletion — TWO">
+    <meta name="description"
+        content="TWO Account Deletion - Learn how to delete your account and what data gets removed.">
+    <meta name="author" content="TWO">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230A0A0F' width='100' height='100' rx='20'/><text x='50' y='68' font-family='system-ui' font-size='50' font-weight='bold' fill='%2300E5B0' text-anchor='middle'>2</text></svg>">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --void: #0A0A0F;
+            --fog: #111116;
+            --surface: #1A1A22;
+            --elevated: #242430;
+            --mist: #5A5A6E;
+            --silver: #9898A8;
+            --white: #FFFFFF;
+            --af: #00E5B0;
+            --af-dim: rgba(0, 229, 176, 0.1);
+            --af-glow: rgba(0, 229, 176, 0.4);
+            --drink: #4A9EFF;
+            --drink-dim: rgba(74, 158, 255, 0.1);
+            --warning: #FF9F43;
+            --warning-dim: rgba(255, 159, 67, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--void);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Grain overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 24px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: linear-gradient(to bottom, var(--void) 0%, transparent 100%);
+        }
+
+        .nav-logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -2px;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .nav-logo span {
+            color: var(--af);
+        }
+
+        .nav-back {
+            padding: 12px 28px;
+            background: transparent;
+            border: 1px solid var(--surface);
+            border-radius: 100px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--white);
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .nav-back:hover {
+            background: var(--surface);
+            border-color: var(--mist);
+        }
+
+        /* Content */
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 140px 24px 80px;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .page-label {
+            font-size: 12px;
+            color: var(--af);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 16px;
+        }
+
+        .page-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 16px;
+        }
+
+        .page-subtitle {
+            font-size: 18px;
+            color: var(--silver);
+            margin-bottom: 8px;
+        }
+
+        .page-updated {
+            font-size: 14px;
+            color: var(--mist);
+        }
+
+        .prose {
+            color: var(--silver);
+        }
+
+        .prose h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--white);
+            margin-top: 56px;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .prose h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--white);
+            margin-top: 32px;
+            margin-bottom: 16px;
+        }
+
+        .prose p {
+            margin-bottom: 16px;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .prose ul,
+        .prose ol {
+            margin-bottom: 20px;
+            padding-left: 24px;
+        }
+
+        .prose li {
+            margin-bottom: 12px;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .prose a {
+            color: var(--af);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .prose a:hover {
+            color: var(--white);
+        }
+
+        .prose strong {
+            color: var(--white);
+            font-weight: 600;
+        }
+
+        /* Warning box */
+        .warning-box {
+            background: var(--fog);
+            border: 1px solid rgba(255, 159, 67, 0.2);
+            border-left: 3px solid var(--warning);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+
+        .warning-box p {
+            margin: 0;
+        }
+
+        .warning-box strong {
+            color: var(--warning);
+        }
+
+        /* Info box */
+        .info-box {
+            background: var(--fog);
+            border: 1px solid var(--surface);
+            border-left: 3px solid var(--af);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 32px 0;
+        }
+
+        .info-box h3 {
+            margin-top: 0;
+            color: var(--af);
+        }
+
+        /* Process Steps */
+        .process-steps {
+            margin: 32px 0;
+        }
+
+        .process-step {
+            background: var(--fog);
+            border: 1px solid var(--surface);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 16px;
+            display: flex;
+            gap: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .process-step:hover {
+            border-color: var(--af);
+            transform: translateX(4px);
+        }
+
+        .step-number {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--af);
+            opacity: 0.5;
+            line-height: 1;
+            width: 40px;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            color: var(--white);
+            font-size: 18px;
+            margin: 0 0 8px 0;
+        }
+
+        .step-content p {
+            margin: 0;
+            color: var(--silver);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Data Table */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 32px 0;
+            background: var(--fog);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .data-table thead {
+            background: var(--surface);
+        }
+
+        .data-table th {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-align: left;
+            padding: 16px;
+            color: var(--white);
+        }
+
+        .data-table td {
+            padding: 16px;
+            border-top: 1px solid var(--surface);
+            font-size: 15px;
+            vertical-align: top;
+        }
+
+        .data-table td:first-child {
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        /* Checkmark list */
+        .check-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .check-list li {
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 12px;
+        }
+
+        .check-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--af);
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .x-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .x-list li {
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 12px;
+        }
+
+        .x-list li::before {
+            content: '✗';
+            position: absolute;
+            left: 0;
+            color: var(--mist);
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        /* Contact box */
+        .contact-box {
+            background: var(--fog);
+            border: 1px solid var(--surface);
+            border-radius: 12px;
+            padding: 32px;
+            margin: 32px 0;
+            text-align: center;
+        }
+
+        .contact-box p {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .contact-box a {
+            color: var(--af);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .contact-box a:hover {
+            color: var(--white);
+        }
+
+        /* Related links */
+        .related-links {
+            display: flex;
+            gap: 16px;
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid var(--surface);
+        }
+
+        .related-link {
+            flex: 1;
+            padding: 20px;
+            background: var(--fog);
+            border: 1px solid var(--surface);
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .related-link:hover {
+            border-color: var(--af);
+            transform: translateY(-2px);
+        }
+
+        .related-link-label {
+            font-size: 11px;
+            color: var(--mist);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .related-link-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        /* Footer */
+        footer {
+            padding: 48px 24px;
+            border-top: 1px solid var(--surface);
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .footer-logo span {
+            color: var(--af);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .footer-links a {
+            font-size: 14px;
+            color: var(--mist);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .footer-copy {
+            font-size: 13px;
+            color: var(--mist);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                padding: 20px 24px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                gap: 24px;
+                text-align: center;
+            }
+
+            .footer-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .related-links {
+                flex-direction: column;
+            }
+
+            .data-table {
+                font-size: 14px;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 12px;
+            }
+
+            .process-step {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .step-number {
+                width: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="nav-logo">T<span>W</span>O</a>
+        <a href="index.html" class="nav-back">← Back to Home</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="content">
+        <div class="page-header">
+            <p class="page-label">Account Management</p>
+            <h1 class="page-title">Account Deletion</h1>
+            <p class="page-subtitle">TWO — Your discipline framework for mindful drinking</p>
+            <p class="page-updated">Last Updated: December 2024</p>
+        </div>
+
+        <div class="prose">
+            <div class="warning-box">
+                <p><strong>⚠️ Important:</strong> Account deletion is permanent and cannot be undone. Please read this
+                    page carefully before requesting deletion.</p>
+            </div>
+
+            <h2>How to Request Account Deletion</h2>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Send a Deletion Request</h3>
+                        <p>Email us at <a href="mailto:privacy@trytwo.app">privacy@trytwo.app</a> with the subject line
+                            "Account Deletion Request"</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Include Your Account Information</h3>
+                        <p>In your email, please provide:<br>
+                            • The email address associated with your TWO account<br>
+                            • Any additional information that helps us identify your account (e.g., display name)<br>
+                            • Reason for deletion (optional but appreciated for improving our service)</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Verify Your Identity</h3>
+                        <p>For security purposes, we may ask you to verify your identity by:<br>
+                            • Responding from the email address associated with your account<br>
+                            • Providing additional verification information if needed</p>
+                    </div>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Wait for Confirmation</h3>
+                        <p>We will process your request within 30 days and send you a confirmation email when your
+                            account has been deleted.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <p><strong>💡 Alternative:</strong> If you're experiencing issues with the app or have concerns about
+                    privacy, please contact us first. We may be able to address your concerns without deleting your
+                    account.</p>
+            </div>
+
+            <h2>What Data Gets Deleted</h2>
+            <p>When you request account deletion, we permanently remove the following data from our systems:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Data Category</th>
+                        <th style="width: 50%;">What Gets Deleted</th>
+                        <th style="width: 25%;">Deletion Timeline</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Account Information</td>
+                        <td>
+                            <strong>Deleted:</strong><br>
+                            • Email address<br>
+                            • Display name<br>
+                            • Account identifiers<br>
+                            • Account type and status
+                        </td>
+                        <td>Within 30 days</td>
+                    </tr>
+                    <tr>
+                        <td>Tracking Data</td>
+                        <td>
+                            <strong>Deleted:</strong><br>
+                            • Drinking days and alcohol-free days<br>
+                            • Drink counts and session data<br>
+                            • Selected drinking schedule<br>
+                            • Goal setting information<br>
+                            • Reset period tracking<br>
+                            • Streak information
+                        </td>
+                        <td>Within 30 days</td>
+                    </tr>
+                    <tr>
+                        <td>Subscription Data</td>
+                        <td>
+                            <strong>Deleted:</strong><br>
+                            • Premium status<br>
+                            • Subscription details (plan, renewal dates)<br>
+                            • Payment history<br><br>
+                            <strong>Note:</strong> Active subscriptions should be canceled through the app store (Google
+                            Play/Apple App Store) before requesting account deletion.
+                        </td>
+                        <td>Within 30 days</td>
+                    </tr>
+                    <tr>
+                        <td>Usage Data</td>
+                        <td>
+                            <strong>Deleted:</strong><br>
+                            • Daily usage statistics<br>
+                            • Feature interaction data<br>
+                            • Activity timestamps<br>
+                            • Notification preferences
+                        </td>
+                        <td>Within 30 days</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>What Data May Be Retained</h2>
+            <p>In certain circumstances, we may retain limited data even after account deletion:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th style="width: 30%;">Data Type</th>
+                        <th style="width: 40%;">Retention Reason</th>
+                        <th style="width: 30%;">Retention Period</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Aggregated Analytics</td>
+                        <td>Anonymous, aggregated usage statistics that cannot be linked back to you (e.g., "Number of
+                            users who maintained a 30-day streak")</td>
+                        <td>Indefinitely (anonymized)</td>
+                    </tr>
+                    <tr>
+                        <td>Legal & Compliance Records</td>
+                        <td>Data required for legal compliance, fraud prevention, or to resolve disputes. This may
+                            include transaction records, abuse reports, or legal correspondence.</td>
+                        <td>As required by law (typically 3-7 years)</td>
+                    </tr>
+                    <tr>
+                        <td>Backup Systems</td>
+                        <td>Your data may remain in backup systems for a limited time due to our disaster recovery
+                            procedures.</td>
+                        <td>Up to 90 days</td>
+                    </tr>
+                    <tr>
+                        <td>Technical Logs</td>
+                        <td>Server logs containing anonymized technical information (IP addresses, error logs) for
+                            security and system maintenance.</td>
+                        <td>Up to 90 days</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>What Happens After Deletion</h2>
+            <p>Once your account is deleted:</p>
+
+            <ul class="x-list">
+                <li>You will no longer be able to access the TWO app with your deleted account</li>
+                <li>All your tracking data and progress will be permanently lost</li>
+                <li>Any active premium subscription will remain active until its expiration (cancel separately through
+                    the app store)</li>
+                <li>You will not be able to recover any data after deletion is complete</li>
+            </ul>
+
+            <ul class="check-list">
+                <li>You can create a new account with the same email address after deletion is complete</li>
+            </ul>
+
+            <h2>Before You Delete Your Account</h2>
+            <p>Consider these alternatives:</p>
+
+            <ul>
+                <li><strong>Take a break:</strong> Simply uninstall the app without deleting your account. Your data
+                    will remain if you decide to return.</li>
+                <li><strong>Export your data:</strong> Contact us to request a copy of your personal data before
+                    deletion.</li>
+                <li><strong>Cancel subscription:</strong> If cost is a concern, you can cancel your premium subscription
+                    while keeping your account.</li>
+                <li><strong>Reset progress:</strong> You can reset your tracking data through the app settings without
+                    deleting your entire account.</li>
+            </ul>
+
+            <h2>Questions or Concerns</h2>
+            <p>If you have any questions about account deletion, data retention, or our practices, please contact us:
+            </p>
+
+            <div class="contact-box">
+                <p><strong>Developer:</strong> BetaFocus</p>
+                <p><strong>Email:</strong> <a href="mailto:privacy@trytwo.app">privacy@trytwo.app</a></p>
+                <p><strong>Support:</strong> <a href="mailto:hello@trytwo.app">hello@trytwo.app</a></p>
+                <p style="margin-top: 16px; color: var(--mist);">We typically respond to inquiries within 5 business
+                    days.</p>
+            </div>
+
+            <h3>Related Information</h3>
+            <ul>
+                <li><a href="privacy.html">Privacy Policy</a> - Learn how we handle your data</li>
+                <li><a href="terms.html">Terms and Conditions</a> - Review our terms of service</li>
+            </ul>
+
+            <div class="related-links">
+                <a href="privacy.html" class="related-link">
+                    <div class="related-link-label">Legal</div>
+                    <div class="related-link-title">Privacy Policy →</div>
+                </a>
+                <a href="terms.html" class="related-link">
+                    <div class="related-link-label">Legal</div>
+                    <div class="related-link-title">Terms of Service →</div>
+                </a>
+                <a href="index.html" class="related-link">
+                    <div class="related-link-label">Home</div>
+                    <div class="related-link-title">Back to TWO →</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">T<span>W</span>O</div>
+            <div class="footer-links">
+                <a href="index.html">About</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="delete-account.html">Delete Account</a>
+                <a href="mailto:hello@trytwo.app">Contact</a>
+            </div>
+            <p class="footer-copy">© 2025 TWO. Discipline, not deprivation.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
