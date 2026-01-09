@@ -40,7 +40,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script src="https://app.youform.com/widgets/widget.js"></script>
+
 
 
   <script type="text/javascript">
@@ -281,6 +281,44 @@
     .hero-btn:hover {
       transform: translateY(-2px);
       box-shadow: 0 20px 40px var(--af-glow);
+    }
+
+    /* App Store Buttons */
+    .app-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .app-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 28px;
+      background: var(--elevated);
+      border: 1px solid var(--surface);
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--white);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .app-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--af);
+      box-shadow: 0 20px 40px rgba(0, 229, 176, 0.2);
+    }
+
+    .app-btn img {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      filter: brightness(0) invert(1);
     }
 
     .hero-note {
@@ -970,15 +1008,15 @@
   <!-- Navigation -->
   <nav>
     <a href="#" class="nav-logo">T<span>W</span>O</a>
-    <button class="nav-cta" onclick="document.querySelector('.cta').scrollIntoView({behavior: 'smooth'})">Get Early
-      Access</button>
+    <button class="nav-cta" onclick="document.querySelector('.cta').scrollIntoView({behavior: 'smooth'})">Download
+      Now</button>
   </nav>
 
   <!-- Hero Section -->
   <section class="hero">
     <div class="hero-badge">
       <span class="hero-badge-dot"></span>
-      Now accepting early access signups
+      Now available on iOS & Android
     </div>
 
     <h1 class="hero-title">
@@ -991,15 +1029,21 @@
     </p>
 
     <div class="hero-form">
-      <button class="hero-btn" data-youform-open="sujyug65" data-youform-position="center">Join the Waitlist</button>
+      <div class="app-buttons">
+        <a href="https://apps.apple.com/ro/app/two-drink-less-tracker/id6756267811" class="app-btn" target="_blank"
+          rel="noopener">
+          <img src="apple_logo.svg" alt="Apple logo">
+          Download on the App Store
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=co.betafocus.two" class="app-btn" target="_blank"
+          rel="noopener">
+          <img src="android_logo.svg" alt="Android logo">
+          Get it on Google Play
+        </a>
+      </div>
     </div>
 
-    <p class="hero-note">Join 142 people on the waitlist. Launching soon — get early access.</p>
-
-    <div class="hero-scroll">
-      <span>Scroll to learn more</span>
-      <div class="hero-scroll-line"></div>
-    </div>
+    <p class="hero-note">Available now. Start building better drinking habits today.</p>
   </section>
 
   <!-- The System Section -->
@@ -1174,20 +1218,25 @@
     <div class="cta-inner">
       <h2 class="cta-title">Ready to take control?</h2>
       <p class="cta-desc">
-        Join the waitlist and be first to access TWO when we launch. Early members get lifetime pricing.
+        Download TWO now and start building healthier drinking habits with the 2-2-2-2 framework.
       </p>
 
       <div class="cta-form">
-        <button class="cta-btn" data-youform-open="sujyug65" data-youform-position="center">Join the Waitlist</button>
+        <div class="app-buttons">
+          <a href="https://apps.apple.com/ro/app/two-drink-less-tracker/id6756267811" class="app-btn" target="_blank"
+            rel="noopener">
+            <img src="apple_logo.svg" alt="Apple logo">
+            Download on the App Store
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=co.betafocus.two" class="app-btn" target="_blank"
+            rel="noopener">
+            <img src="android_logo.svg" alt="Android logo">
+            Get it on Google Play
+          </a>
+        </div>
       </div>
 
-      <p class="cta-privacy">No spam. Unsubscribe anytime. We respect your inbox.</p>
-
-      <div class="success-message" id="ctaSuccess">
-        <div class="success-icon">✓</div>
-        <h3 class="success-title">You're on the list!</h3>
-        <p class="success-desc">We'll notify you when TWO launches. Get ready to take control.</p>
-      </div>
+      <p class="cta-privacy">Free to download. Start your journey today.</p>
     </div>
   </section>
 
