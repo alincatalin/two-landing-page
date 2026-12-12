@@ -8,9 +8,9 @@ faq:
   - q: "Why is it so hard to stop at two drinks?"
     a: "Alcohol lowers inhibition, so the person deciding about drink three is not the same person who set the limit. That is why the decision works best when it is made in advance and made checkable."
   - q: "What is a good limit for a drinking day?"
-    a: "It depends on you. Many guidelines treat two or three standard drinks as an upper range for a day, and the 2-2-2 rule uses two. Guidelines are general and not a safe level: talk to a doctor about your own situation."
+    a: "It depends on you, and two is not a safe amount for everyone. Guidelines vary: for example, US dietary guidelines say up to 1 drink a day for women and 2 for men on days they drink, and Canada's 2023 guidance rates 2 or fewer drinks a week as lower risk. For some people, such as anyone who is pregnant, the right amount is none. Talk to a doctor about your own situation."
   - q: "What should I do when I want a third drink?"
-    a: "Have a plan before it happens: switch to a non-alcoholic drink, leave the room, eat something or go home. Cravings usually pass if you wait about 20 minutes and do something else."
+    a: "Have a plan before it happens: switch to a non-alcoholic drink, leave the room, eat something or go home. Urges often peak and then fade if you wait and do something else."
   - q: "Does tracking help me stop at two?"
     a: "Yes. A running tally makes the number visible at the moment it matters, and reviewing the week shows whether the limit is holding."
   - q: "What if I can never stop at two?"
@@ -34,11 +34,11 @@ Use a jigger for spirits and a measuring jug or marked glass for wine. Free-pour
 
 ## 4. Start slower than you want to
 
-The first drink is the fastest. Start with a non-alcoholic drink, eat first and make the first alcoholic one last. A common aim is roughly an hour per drink; a slow first drink makes the second easier to stop at.
+The first drink is the fastest. Start with a non-alcoholic drink, eat first and make the first alcoholic one last. A common aim is to make each drink last a good while; a slow first drink makes the second easier to stop at. Slowing down doesn't make it safe to drive: never drive after drinking.
 
 ## 5. Alternate with water or something non-alcoholic
 
-One alcoholic drink, then a glass of water. It halves the pace, keeps you hydrated and gives you something to do with your hands.
+One alcoholic drink, then a glass of water. It slows the pace, keeps you hydrated and gives you something to do with your hands.
 
 ## 6. Use a tally you can see
 
@@ -46,7 +46,7 @@ A note on your phone, a pencil tally, or an app. Memory gets unreliable as the e
 
 ## 7. Plan the third-drink moment
 
-You know it's coming, so rehearse it. Write the line you'll use: "That's my two, I'm switching to sparkling water." Then do one of these: switch to a non-alcoholic drink, step outside, eat something, call a friend, go home. Many cravings fade within about twenty minutes if you do something else, so the job is to get through the twenty minutes.
+You know it's coming, so rehearse it. Write the line you'll use: "That's my two, I'm switching to sparkling water." Then do one of these: switch to a non-alcoholic drink, step outside, eat something, call a friend, go home. Urges tend to peak and then fade if you do something else for a while, so the job is to get through the peak.
 
 ## 8. Take away the easy refill
 
@@ -55,6 +55,10 @@ Pour glasses, don't leave the bottle on the table. Put the rest of the wine away
 ## 9. Make the two days count: don't spend your limit by default
 
 The 2-2-2 rule is up to two drinks on at most two days a week, never back to back. The point is that a limit works better when drinking is a planned event, not the background to every evening. Choosing your two days in advance makes the other days easy, because the decision is already made. The [2-2-2 week planner](/tools/2-2-2-week-planner/) picks your days, and the [drinks per week checker](/tools/drinks-per-week-checker/) shows where your week stands now.
+
+## Is two the right number for you?
+
+Two is a limit that is easy to remember, not a health guideline or a safe amount. Official guidance differs by country and by person. The 2-2-2 rule allows up to four drinks a week, which is under UK and US weekly low-risk figures but above Canada's 2023 low-risk guidance of two or fewer a week. Some people, including anyone who is pregnant or taking certain medication, should drink less than two or none at all. If you're unsure, ask a doctor what is right for you.
 
 ## If you went over
 
