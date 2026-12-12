@@ -9,3 +9,4 @@
 
 ## Guides
 - [Blog index](https://trytwo.app/blog/): all guides
+- [Free tools](https://trytwo.app/tools/): drinks-per-week checker, alcohol savings calculator, 2-2-2-2 week planner

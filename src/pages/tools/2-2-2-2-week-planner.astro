@@ -1,0 +1,86 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+---
+<ToolLayout
+  slug="2-2-2-2-week-planner"
+  title="2-2-2-2 Week Planner: Plan Your Drinking Days"
+  description="Pick your two drinking days and get a ready-to-use weekly plan that follows the 2-2-2-2 rule: 2 drinks max, 2 days, never back-to-back, plus a 2-week reset."
+  h1="2-2-2-2 week planner"
+  answer="Tap the two days you may drink. The planner checks they are not back-to-back, builds your week, and schedules a 2-week alcohol-free reset."
+  cta={{ heading: 'Keep the plan, track the week', text: 'TWO reminds you on Sundays, shows your week at a glance and counts your streaks. Free on iOS and Android.' }}
+  faq={[
+    { q: 'What is the 2-2-2-2 rule?', a: 'At most 2 drinks per session, at most 2 drinking days per week, never 2 drinking days in a row, and a 2-week alcohol-free reset every quarter.' },
+    { q: 'Why can I not pick Sunday and Monday?', a: 'Weeks repeat, so Sunday and Monday are back-to-back drinking days. The planner treats that pair as consecutive.' },
+    { q: 'Do I have to do the reset?', a: 'It is part of the framework but optional. Time off recalibrates your baseline. If you drink heavily or daily, talk to a doctor before stopping suddenly.' },
+  ]}
+>
+  <div class="tool-card">
+    <label>Choose up to two drinking days</label>
+    <div class="day-picker" id="picker"></div>
+    <div id="msg" class="tool-note" aria-live="polite"></div>
+
+    <label for="reset" style="margin-top:22px">Start your 2-week reset on (optional)</label>
+    <input id="reset" type="date" />
+
+    <button class="tool-btn" id="go">Build my plan</button>
+    <div class="tool-result" id="result" aria-live="polite">
+      <div class="big" id="head"></div>
+      <div class="week-plan" id="plan"></div>
+      <ul id="lines"></ul>
+      <button class="tool-btn secondary" id="copy">Copy plan</button>
+    </div>
+  </div>
+
+  <div slot="explain">
+    <h2>The rules in one line each</h2>
+    <ul>
+      <li><strong>2 drinks max</strong> on a drinking day.</li>
+      <li><strong>2 drinking days</strong> a week, chosen in advance.</li>
+      <li><strong>Never 2 in a row</strong>, including Sunday into Monday.</li>
+      <li><strong>2-week reset</strong> each quarter.</li>
+    </ul>
+    <p>More detail in <a href="/blog/2-2-2-2-rule-explained/">the 2-2-2-2 rule explained</a>, and a good way to review it weekly is <a href="/blog/how-to-track-your-drinking/">tracking your drinking</a>.</p>
+  </div>
+</ToolLayout>
+
+<script is:inline>
+  var $ = function (id) { return document.getElementById(id); };
+  var days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], sel = [];
+  var consecutive = function (a, b) { var d = Math.abs(a - b); return d === 1 || d === 6; };
+  var bad = function () { return sel.length === 2 && consecutive(sel[0], sel[1]); };
+  var picker = $('picker');
+  days.forEach(function (d, i) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = d; b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', function () {
+      var at = sel.indexOf(i);
+      if (at > -1) sel.splice(at, 1); else if (sel.length < 2) sel.push(i); else { sel.shift(); sel.push(i); }
+      [].forEach.call(picker.children, function (el, k) {
+        el.setAttribute('aria-pressed', sel.indexOf(k) > -1); el.className = bad() && sel.indexOf(k) > -1 ? 'bad' : '';
+      });
+      $('msg').textContent = bad() ? 'Those days are back-to-back. Pick days with a gap between them.' : '';
+    });
+    picker.appendChild(b);
+  });
+  var iso = function (d) { return d.toISOString().slice(0, 10); };
+  $('reset').value = iso(new Date(Date.now() + 14 * 864e5));
+  var text = '';
+  $('go').addEventListener('click', function () {
+    if (sel.length === 0) { $('msg').textContent = 'Pick at least one day.'; return; }
+    if (bad()) return;
+    var s = sel.slice().sort(function (a, b) { return a - b; });
+    $('head').textContent = s.map(function (i) { return days[i]; }).join(' + ') + ': 2 drinks max';
+    $('plan').innerHTML = days.map(function (d, i) { return '<div class="' + (s.indexOf(i) > -1 ? 'd' : '') + '">' + d + '<br>' + (s.indexOf(i) > -1 ? '≤2' : '0') + '</div>'; }).join('');
+    var lines = ['Every other day is alcohol-free.', 'Weekly maximum: ' + (s.length * 2) + ' drinks.', 'Plan next week every Sunday.'];
+    var r = $('reset').value;
+    if (r) { var st = new Date(r + 'T00:00:00'), en = new Date(st.getTime() + 13 * 864e5); var f = function (d) { return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }; lines.push('2-week reset: ' + f(st) + ' to ' + f(en) + '.'); }
+    $('lines').innerHTML = lines.map(function () { return '<li></li>'; }).join('');
+    [].forEach.call($('lines').children, function (li, i) { li.textContent = lines[i]; });
+    text = 'My 2-2-2-2 week: ' + s.map(function (i) { return days[i]; }).join(' + ') + ' (max 2 drinks each). ' + lines.join(' ');
+    $('result').classList.add('show');
+    if (window.mixpanel && mixpanel.track) mixpanel.track('tool_used', { tool: '2-2-2-2-week-planner' });
+  });
+  $('copy').addEventListener('click', function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(text + ' https://trytwo.app/tools/2-2-2-2-week-planner/');
+    $('copy').textContent = 'Copied';
+  });
+</script>

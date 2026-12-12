@@ -56,3 +56,5 @@ The rule is a behavioural tool, not a health guideline. Public-health bodies pub
 The rule works best when it's visible. TWO shows your week as a grid, tracks streaks of kept rules, and reminds you to plan on Sundays.
 
 Stopping suddenly after heavy or daily drinking can be dangerous: talk to a doctor first.
+
+**Try it:** build your own week with the free [2-2-2-2 week planner](/tools/2-2-2-2-week-planner/).

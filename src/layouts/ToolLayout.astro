@@ -1,0 +1,66 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import AppButtons from '../components/AppButtons.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  slug: string;
+  h1: string;
+  answer: string;
+  cta: { heading: string; text: string };
+  faq?: { q: string; a: string }[];
+}
+const { title, description, slug, h1, answer, cta, faq = [] } = Astro.props;
+const url = `https://trytwo.app/tools/${slug}/`;
+const ld: object[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: h1,
+    url,
+    description,
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'Any (web)',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    publisher: { '@type': 'Organization', name: 'TWO', url: 'https://trytwo.app/' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://trytwo.app/' },
+      { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://trytwo.app/tools/' },
+      { '@type': 'ListItem', position: 3, name: h1, item: url },
+    ],
+  },
+];
+if (faq.length) {
+  ld.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+<BaseLayout title={`${title} | TWO`} description={description} path={`/tools/${slug}/`} jsonLd={ld}>
+  <main class="page">
+    <h1>{h1}</h1>
+    <div class="answer-box"><strong>What this does</strong>{answer}</div>
+    <slot />
+    <div class="prose"><slot name="explain" /></div>
+    {faq.length > 0 && (
+      <section class="prose">
+        <h2>FAQ</h2>
+        {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+      </section>
+    )}
+    <aside class="post-cta">
+      <h2>{cta.heading}</h2>
+      <p>{cta.text}</p>
+      <AppButtons source={`tool-${slug}`.slice(0, 40)} />
+    </aside>
+    <Disclaimer />
+  </main>
+</BaseLayout>

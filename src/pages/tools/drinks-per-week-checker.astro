@@ -1,0 +1,84 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+---
+<ToolLayout
+  slug="drinks-per-week-checker"
+  title="Drinks Per Week Checker: Is Your Drinking Moderate?"
+  description="Enter how often you drink and see how your week compares with UK and US low-risk drinking guidance and the 2-2-2-2 rule. Free, private, no sign-up."
+  h1="Drinks per week checker"
+  answer="Enter your typical drinking week and see how it compares with UK and US low-risk guidance and with the 2-2-2-2 rule. Nothing is stored or sent anywhere."
+  cta={{ heading: 'Turn your number into a plan', text: 'TWO helps you set a weekly limit, pick your drinking days and track the week, free on iOS and Android.' }}
+  faq={[
+    { q: 'What counts as one drink?', a: 'This tool uses a US standard drink, about 14 g of pure alcohol: roughly a 12 oz (355 ml) beer at 5%, a 5 oz (150 ml) glass of wine at 12%, or 1.5 oz (45 ml) of spirits at 40%. Pours at home and in bars are often larger.' },
+    { q: 'How do UK units compare?', a: 'A UK unit is 8 g of pure alcohol, so one US standard drink is about 1.75 UK units. The UK guidance of 14 units a week is about 8 US standard drinks.' },
+    { q: 'Is being under the guideline "safe"?', a: 'No. Guidelines describe lower-risk drinking, not zero risk, and they are for healthy adults. Pregnancy, medication, health conditions and family history change what is right for you.' },
+  ]}
+>
+  <div class="tool-card" id="tool">
+    <div class="tool-row">
+      <div>
+        <label for="days">Drinking days per week</label>
+        <input id="days" type="number" min="0" max="7" step="1" value="3" inputmode="numeric" />
+      </div>
+      <div>
+        <label for="typical">Typical drinks on a drinking day</label>
+        <input id="typical" type="number" min="0" max="30" step="1" value="3" inputmode="numeric" />
+      </div>
+    </div>
+    <div class="tool-row">
+      <div>
+        <label for="most">Most drinks in one day (this week)</label>
+        <input id="most" type="number" min="0" max="40" step="1" value="4" inputmode="numeric" />
+      </div>
+      <div>
+        <label for="sex">Compare with US guidance for</label>
+        <select id="sex"><option value="f">Women (7 a week, 3 a day)</option><option value="m">Men (14 a week, 4 a day)</option></select>
+      </div>
+    </div>
+    <button class="tool-btn" id="go">Check my week</button>
+    <div class="tool-result" id="result" aria-live="polite">
+      <div class="big" id="total"></div>
+      <div id="summary"></div>
+      <ul id="lines"></ul>
+    </div>
+    <p class="tool-note">Approximate. Not medical advice. Runs in your browser; nothing is saved.</p>
+  </div>
+
+  <div slot="explain">
+    <h2>How the check works</h2>
+    <p>Your weekly total is drinking days × typical drinks. We compare it with three reference points:</p>
+    <ul>
+      <li><strong>UK chief medical officers:</strong> no more than 14 units a week, spread over three or more days (about 8 US standard drinks).</li>
+      <li><strong>US NIAAA low-risk limits:</strong> no more than 7 drinks a week and 3 in a day for women; 14 a week and 4 in a day for men.</li>
+      <li><strong>The 2-2-2-2 rule:</strong> up to 2 drinks per session on at most 2 non-consecutive days: a maximum of 4 a week. <a href="/blog/2-2-2-2-rule-explained/">How the rule works</a>.</li>
+    </ul>
+    <p>Want the background? Read <a href="/blog/how-many-drinks-per-week-is-moderate/">how many drinks a week is moderate</a> and <a href="/blog/how-to-drink-less-alcohol/">how to drink less</a>.</p>
+  </div>
+</ToolLayout>
+
+<script is:inline>
+  var $ = function (id) { return document.getElementById(id); };
+  $('go').addEventListener('click', function () {
+    var days = Math.min(7, Math.max(0, +$('days').value || 0));
+    var typical = Math.max(0, +$('typical').value || 0);
+    var most = Math.max(0, +$('most').value || 0);
+    var f = $('sex').value === 'f';
+    var total = days * typical;
+    var weeklyLimit = f ? 7 : 14, dailyLimit = f ? 3 : 4, ukDrinks = 8;
+    var lines = [];
+    lines.push((total <= weeklyLimit ? 'Within' : 'Above') + ' the US low-risk weekly limit (' + weeklyLimit + ').');
+    lines.push((total <= ukDrinks ? 'Within' : 'Above') + ' the UK 14-unit guidance (about ' + ukDrinks + ' US drinks).');
+    lines.push((most <= dailyLimit ? 'Your biggest day is within' : 'Your biggest day is above') + ' the US daily limit (' + dailyLimit + ').');
+    lines.push(days >= 3 || total === 0 ? 'Spread: fine for the UK "three or more days" advice.' : 'UK advice is to spread drinking over three or more days.');
+    var plan = 4;
+    lines.push(total > plan ? 'The 2-2-2-2 rule would cut you by ' + (total - plan) + ' drinks (' + Math.round((total - plan) / total * 100) + '%).' : 'You are already within the 2-2-2-2 maximum of 4 a week.');
+    var over = total > weeklyLimit || most > dailyLimit;
+    $('total').textContent = total + ' drinks / week';
+    $('total').className = 'big' + (over ? ' warn' : '');
+    $('summary').textContent = over ? 'Above at least one low-risk limit. Cutting back lowers risk.' : 'Within these low-risk limits. Less is still lower risk.';
+    $('lines').innerHTML = lines.map(function (l) { return '<li></li>'; }).join('');
+    [].forEach.call($('lines').children, function (li, i) { li.textContent = lines[i]; });
+    $('result').classList.add('show');
+    if (window.mixpanel && mixpanel.track) mixpanel.track('tool_used', { tool: 'drinks-per-week-checker', total: total });
+  });
+</script>

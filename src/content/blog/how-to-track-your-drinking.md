@@ -47,3 +47,5 @@ Tracking is information, not a verdict. A bad week is data for next week's plan,
 ## Track with TWO
 
 TWO shows your week at a glance, counts alcohol-free streaks, and prompts your Sunday planning, so the review takes under a minute.
+
+**Try it:** start with the [drinks per week checker](/tools/drinks-per-week-checker/) to get your baseline.

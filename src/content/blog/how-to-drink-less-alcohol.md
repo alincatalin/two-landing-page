@@ -55,3 +55,5 @@ Time off recalibrates your baseline and proves the habit is yours to control. Ou
 ## When to get help
 
 If you drink heavily, drink daily, or feel anxious, shaky or unwell when you go without, don't stop suddenly. Speak to a doctor first, because withdrawal can be dangerous.
+
+**Try it:** see what cutting back could save you with the [alcohol savings calculator](/tools/alcohol-savings-calculator/).
