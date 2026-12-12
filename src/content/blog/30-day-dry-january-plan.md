@@ -23,7 +23,7 @@ A month is a long time to rely on a good mood. A plan works better: one job a we
 ## Before day 1 (15 minutes)
 
 - Write one sentence on why you are doing this and keep it where you'll see it.
-- Write your rules: zero drinks, are non-alcoholic drinks in or out, and what counts as a slip.
+- Write your rules: zero drinks, are non-alcoholic drinks in or out, and what counts as a slip. If you have ever struggled to control your drinking, non-alcoholic versions can be a trigger: be careful with them or skip them.
 - Choose a tracker and put it somewhere visible.
 - Work out what a drink costs you. The [alcohol savings calculator](/tools/alcohol-savings-calculator/) does it in a minute.
 
@@ -35,9 +35,9 @@ A month is a long time to rely on a good mood. A plan works better: one job a we
 - Swap the ritual, not just the drink: same glass, same time, a different drink.
 - Eat properly and keep water close. Hunger and tiredness are common triggers.
 - Mark each clear day the moment it is over.
-- **The first Friday is the test.** Have a plan for it: friends, a film, a long walk, an early night.
+- **The first weekend is the test.** (1 January 2027 is a Friday and New Year's Day.) Have a plan for it: friends, a film, a long walk, an early night.
 
-*Expect:* restlessness at your usual drinking time. That is the habit, not a sign that something is wrong with you.
+*Expect:* mild restlessness or cravings at your usual drinking time. That is the habit talking. **But if you feel shaky, sweaty, nauseous, very anxious or can't sleep, get medical advice promptly, and treat confusion, hallucinations or a seizure as an emergency (call your local emergency number).** These can be signs of alcohol withdrawal, which is more likely after heavy or regular drinking.
 
 ## Week 2 (days 8 to 14): replace the triggers
 
