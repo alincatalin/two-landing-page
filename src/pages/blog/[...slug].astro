@@ -1,0 +1,74 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppButtons from '../../components/AppButtons.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', (p) => !p.data.draft);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const d = post.data;
+const url = `https://trytwo.app/blog/${post.id}/`;
+const fmt = (x: Date) => x.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+
+const article = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: d.title,
+  description: d.description,
+  datePublished: d.pubDate.toISOString(),
+  dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
+  mainEntityOfPage: url,
+  image: 'https://trytwo.app/two-og-image.png',
+  author: { '@type': 'Organization', name: 'TWO', url: 'https://trytwo.app/' },
+  publisher: { '@type': 'Organization', name: 'TWO', url: 'https://trytwo.app/' },
+};
+const crumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://trytwo.app/' },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://trytwo.app/blog/' },
+    { '@type': 'ListItem', position: 3, name: d.title, item: url },
+  ],
+};
+const ld: object[] = [article, crumbs];
+if (d.faq.length) {
+  ld.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+<BaseLayout title={`${d.title} | TWO`} description={d.description} path={`/blog/${post.id}/`}
+  ogType="article" jsonLd={ld} publishedTime={d.pubDate} modifiedTime={d.updatedDate ?? d.pubDate}>
+  <main class="page">
+    <article>
+      <h1>{d.title}</h1>
+      <p class="post-meta">
+        By TWO · <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
+        {d.updatedDate && <> · Updated <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
+      </p>
+      <div class="answer-box"><strong>Short answer</strong>{d.answer}</div>
+      <div class="prose"><Content /></div>
+      {d.faq.length > 0 && (
+        <section class="prose">
+          <h2>FAQ</h2>
+          {d.faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+        </section>
+      )}
+      <aside class="post-cta">
+        <h2>Make it a system, not willpower</h2>
+        <p>TWO is the free app that turns these ideas into a weekly plan you can actually keep.</p>
+        <AppButtons source={`blog-${post.id}`.slice(0, 40)} />
+      </aside>
+      <Disclaimer />
+    </article>
+  </main>
+  <a class="sticky-cta" href="#" data-download="sticky" data-source={post.id}
+    onclick="document.querySelector('.post-cta').scrollIntoView({behavior:'smooth'});return false;">Get the TWO app</a>
+</BaseLayout>
