@@ -37,7 +37,7 @@ If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious 
 - **Dec 18. Work out what a drink costs you.** Include the round you buy for others and the taxi home. The [savings calculator](/tools/alcohol-savings-calculator/) does the maths, and the result is a good thing to write next to your reason.
 - **Dec 19. Learn what a standard drink is.** A large glass of wine can be two or three. Knowing the real measure makes your baseline honest. See [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
 - **Dec 20. Find your triggers.** Look at your log. When do you drink without deciding to? After work, while cooking, on the sofa, on Fridays, when stressed? Write down your top three.
-- **Dec 21. Choose a swap for each trigger.** A trigger with no replacement is just a gap. After-work drink: a walk, then a sparkling water with bitters. Cooking glass of wine: a non-alcoholic drink you actually like in the same glass. Stress: a shower, a call, ten minutes outside.
+- **Dec 21. Choose a swap for each trigger.** A trigger with no replacement is just a gap. After-work drink: a walk, then a sparkling water with lime. (Skip bitters: they are alcoholic.) Cooking glass of wine: a non-alcoholic drink you actually like in the same glass. Stress: a shower, a call, ten minutes outside.
 
 ### Days 8 to 11 (Dec 22 to 25): the holidays
 
@@ -45,6 +45,8 @@ If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious 
 - **Dec 23. Write your lines.** "I'm not drinking this month" is enough. You owe nobody a reason. Practise one short sentence out loud so it comes easily.
 - **Dec 24. Tell one person.** One friend, partner or colleague who will back you, not test you. Telling someone doubles the cost of quietly dropping out.
 - **Dec 25. Enjoy the day.** If your plan starts on 1 January, today isn't part of it. Don't spend the holidays in a trial run you didn't sign up for.
+
+*Safety note:* if you plan to cut back sharply from heavy or daily drinking, the safety check at the top applies before any of these steps, not just on 1 January.
 
 ### Days 12 to 15 (Dec 26 to 29): set up the house
 
@@ -60,7 +62,7 @@ If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious 
 
 ## Start day, and the first week
 
-On 1 January there is nothing left to decide. Mark the day clear, keep the swaps handy, and expect the hardest evenings to be the first Friday and the first stressful day. Both are survivable because you already planned them.
+On 1 January there is nothing left to decide. Mark the day clear, keep the swaps handy, and expect the hardest evenings to be the first weekend and the first stressful day. Both are survivable because you already planned them.
 
 ## What if a full month isn't for you?
 
