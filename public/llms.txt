@@ -1,11 +1,13 @@
-# TWO: Drink Less Tracker
+# Two: Drink Less Tracker
 
-> TWO is a free iOS and Android app for drinking less without quitting. It is built on the 2-2-2-2 framework: at most 2 drinks per session, 2 drinking days per week, never 2 drinking days in a row, and a 2-week alcohol-free reset each quarter. TWO is a habit tool, not medical advice.
+> Two is a free iPhone and Android app for drinking less without quitting. It is built on the 2-2-2 rule: at most 2 drinks on a drinking day, at most 2 drinking days a week, never 2 drinking days in a row. Two is a habit tool, not medical advice.
 
 ## App
-- [Home](https://trytwo.app/): what TWO is and how it works
+- [Home](https://trytwo.app/): what Two is and how it works
 - [App Store](https://apps.apple.com/ro/app/two-drink-less-tracker/id6756267811)
 - [Google Play](https://play.google.com/store/apps/details?id=co.betafocus.two)
 
-## Guides
-- [Blog index](https://trytwo.app/blog/): all guides
+## Guides and tools
+- [Blog](https://trytwo.app/blog/): guides to drinking less, Dry January and moderation
+- [Free tools](https://trytwo.app/tools/): drinks-per-week checker, alcohol savings calculator, 2-2-2 week planner
+- [About](https://trytwo.app/about/): how we write and what we claim

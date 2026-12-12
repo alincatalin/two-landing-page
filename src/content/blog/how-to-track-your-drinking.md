@@ -38,7 +38,7 @@ Once a week, ask:
 3. Did I drink two days in a row?
 4. What triggered the drinks I didn't plan?
 
-Then plan next week. This is the loop behind the [2-2-2-2 framework](/blog/2-2-2-2-rule-explained/).
+Then plan next week. This is the loop behind the [2-2-2 rule](/blog/2-2-2-rule-explained/).
 
 ## Keep it kind
 
@@ -47,3 +47,5 @@ Tracking is information, not a verdict. A bad week is data for next week's plan,
 ## Track with TWO
 
 TWO shows your week at a glance, counts alcohol-free streaks, and prompts your Sunday planning, so the review takes under a minute.
+
+**Try it:** start with the [drinks per week checker](/tools/drinks-per-week-checker/) to get your baseline.

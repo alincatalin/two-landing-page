@@ -42,8 +42,10 @@ Guidelines are ceilings, not targets. A practical approach:
 3. Cap each session.
 4. [Track](/blog/how-to-track-your-drinking/) your week.
 
-The [2-2-2-2 rule](/blog/2-2-2-2-rule-explained/) does this: two drinks, two days a week, never back-to-back, which sits well inside both ranges above.
+The [2-2-2 rule](/blog/2-2-2-rule-explained/) does this: two drinks, two days a week, never back-to-back, which sits well inside both ranges above.
 
 ## Who should drink less, or not at all
 
 If you're pregnant, take interacting medication, have a health condition, or have a history of alcohol problems, ask a doctor what is right for you.
+
+**Try it:** the free [drinks per week checker](/tools/drinks-per-week-checker/) compares your own week with these limits.

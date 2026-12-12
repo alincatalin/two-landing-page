@@ -1,0 +1,19 @@
+---
+import BaseLayout from './BaseLayout.astro';
+interface Props { title: string; description: string; path: string; updated: string }
+const { title, description, path, updated } = Astro.props;
+---
+<BaseLayout title={title} description={description} path={path}>
+  <div style="position:relative">
+    <main class="page-top">
+      <div class="read">
+        <article class="sheet legal">
+          <p class="overline">Legal</p>
+          <h1 style="margin-top:6px">{title.replace(' | Two', '')}</h1>
+          <p class="meta">Last updated: {updated}</p>
+          <div class="prose" style="margin-top:24px"><slot /></div>
+        </article>
+      </div>
+    </main>
+  </div>
+</BaseLayout>

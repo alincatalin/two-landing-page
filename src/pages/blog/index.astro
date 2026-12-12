@@ -1,26 +1,27 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-
-const posts = (await getCollection('blog', (p) => !p.data.draft)).sort(
-  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-);
+const posts = (await getCollection('blog', (p) => !p.data.draft)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const fmt = (x: Date) => x.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 ---
-<BaseLayout
-  title="Drink Less Blog: Guides to Mindful Drinking | TWO"
-  description="Practical, no-shame guides to drinking less, Dry January, moderation and building a healthier relationship with alcohol."
-  path="/blog/"
->
-  <main class="page">
-    <h1>Drink less, on your terms</h1>
-    <p class="post-meta">Practical guides to moderation, Dry January and mindful drinking.</p>
-    <div class="post-list">
-      {posts.map((p) => (
-        <a class="post-card" href={`/blog/${p.id}/`}>
-          <h3>{p.data.title}</h3>
-          <p>{p.data.description}</p>
-        </a>
-      ))}
-    </div>
-  </main>
+<BaseLayout title="Drink Less Blog: Guides to Mindful Drinking" description="Practical, no-shame guides to drinking less, Dry January, moderation and building a calmer relationship with alcohol." path="/blog/">
+  <div style="position:relative">
+    <main class="page-top">
+      <div class="wrap">
+        <p class="overline">The Two blog</p>
+        <h1 style="margin-top:6px;max-width:680px">Drink less, on your terms.</h1>
+        <p class="lead" style="margin-top:14px;max-width:620px">Practical guides to moderation, Dry January and mindful drinking. No shame, no scare tactics.</p>
+        <div class="grid-3" style="margin-top:40px">
+          {posts.map((p) => (
+            <a class="link-card" href={`/blog/${p.id}/`}>
+              <span class="overline">{fmt(p.data.pubDate)}</span>
+              <h3>{p.data.title}</h3>
+              <p>{p.data.description}</p>
+              <span class="go">Read →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </main>
+  </div>
 </BaseLayout>
