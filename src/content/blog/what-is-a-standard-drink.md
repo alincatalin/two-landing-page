@@ -1,6 +1,6 @@
 ---
 title: "What Is a Standard Drink? Sizes, Units and a Quick Calculator"
-description: "A standard drink is a fixed amount of pure alcohol: 14 g in the US, 10 g in the UK and Australia. See what counts as one, how units differ and how to count your own pours."
+description: "A standard drink is a fixed amount of pure alcohol: 14 g in the US, 10 g in the UK and Australia. See what counts as one and how to count your own pours."
 pubDate: 2026-12-12
 answer: "A standard drink is a fixed amount of pure alcohol, used so drinks of different strengths can be compared. In the US it is 14 grams, about a 12 oz beer at 5%, a 5 oz glass of wine at 12% or 1.5 oz of 40% spirits. The UK uses 'units' of 8 grams, and other countries use their own size."
 tags: ["standard drink", "units", "basics"]
