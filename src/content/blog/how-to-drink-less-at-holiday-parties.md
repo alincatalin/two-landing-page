@@ -26,14 +26,16 @@ Holiday parties are where good intentions meet free drinks, long evenings and pe
 
 **3. Eat first.** Going in hungry makes the first drink arrive faster and the next one easier to say yes to.
 
-**4. Choose your exit.** Pick a time and tell someone you're leaving then. Leaving while it's still fun beats staying until it isn't.
+**4. Plan how you'll get home, and never drive after drinking.** Book a ride, agree a designated driver or arrange somewhere to stay before you go. No tip in this article makes it safe to drive after drinking, and alcohol affects people differently.
 
-**5. Have your drink ready.** Know what you'll order when you arrive: sparkling water with lime, a ginger beer, a non-alcoholic beer, a mocktail. Walking in with a plan means you won't default to what's handed to you.
+**5. Choose your exit.** Pick a time and tell someone you're leaving then. Leaving while it's still fun beats staying until it isn't.
+
+**6. Have your drink ready.** Know what you'll order when you arrive: sparkling water with lime, a ginger beer, a non-alcoholic beer, a mocktail. Walking in with a plan means you won't default to what's handed to you.
 
 ## At the party
 
 - **Start with a non-alcoholic drink.** The first drink sets the pace.
-- **Alternate.** One alcoholic drink, then a glass of water. It halves your intake and keeps you hydrated.
+- **Alternate.** One alcoholic drink, then a glass of water. It slows your pace and keeps you hydrated.
 - **Sip, don't top up.** Letting a glass run low invites a refill; keep a drink you aren't finishing quickly.
 - **Hold something.** A glass in your hand, even with water in it, stops most offers before they begin.
 - **Take a lap.** Walk, chat, find the food, step outside for air. Cravings pass faster when you move.
@@ -64,7 +66,7 @@ Offer good non-alcoholic options alongside the alcohol, not as an afterthought. 
 
 ## When this isn't enough
 
-If you drink heavily or every day, or you find you can't stay within a limit you've set, or you feel unwell when you go without alcohol, don't just try harder: talk to a doctor or a local alcohol support service. Stopping suddenly after heavy regular drinking can be dangerous, so get advice first. Also speak to a doctor before changing your drinking if you are pregnant, take medication or have a health condition.
+If you drink heavily or every day, or you find you can't stay within a limit you've set, or you feel unwell when you go without alcohol, don't just try harder: talk to a doctor or a local alcohol support service. Stopping suddenly after heavy regular drinking can be dangerous, so get advice first. Also speak to a doctor before changing your drinking if you are pregnant, take medication or have a health condition. If you take medication, ask a pharmacist or doctor whether it is safe to combine with alcohol at all.
 
 ## Sources
 
