@@ -14,7 +14,7 @@ Most advice about drinking less assumes you want to quit. Many people don't. The
 
 ## 1. Decide your limits before you drink
 
-Willpower is weakest at the third drink. Set your rules while you're sober: how many drinks, on which days. Our own framework is the [2-2-2-2 rule](/blog/2-2-2-2-rule-explained/).
+Willpower is weakest at the third drink. Set your rules while you're sober: how many drinks, on which days. Our own framework is the [2-2-2 rule](/blog/2-2-2-rule-explained/).
 
 ## 2. Choose your drinking days in advance
 
@@ -50,7 +50,7 @@ Know your triggers (stress, social events, boredom) and decide in advance what y
 
 ## 10. Take regular breaks
 
-Time off recalibrates your baseline and proves the habit is yours to control. Our framework builds in a [2-week reset each quarter](/blog/dry-january-vs-moderation/).
+Time off recalibrates your baseline and proves the habit is yours to control. A short alcohol-free [reset](/blog/dry-january-vs-moderation/) a few times a year does this.
 
 ## When to get help
 

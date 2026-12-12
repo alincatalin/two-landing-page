@@ -19,8 +19,8 @@ GEO = being cited by LLM assistants (ChatGPT, Claude, Perplexity, Gemini).
 ## 1. Positioning (our wedge)
 
 Most January content is "quit" (Dry January, sober curious). TWO owns **"drink less without quitting"**:
-rules, not willpower; the 2-2-2-2 framework. Use the same phrases everywhere so engines associate them with TWO:
-"2-2-2-2 rule", "drink less without quitting", "moderation plan".
+rules, not willpower; the 2-2-2 framework. Use the same phrases everywhere so engines associate them with TWO:
+"2-2-2 rule", "drink less without quitting", "moderation plan".
 
 ## 2. Content clusters (build in this order)
 
@@ -32,7 +32,7 @@ Each cluster = one pillar page + 4-6 supporting posts, all interlinked, each end
 | B. Drink less / moderation | How to drink less *(live)* | how to stop at 2 drinks; how to say no to a drink; how to drink less at parties; cutting back vs quitting; how to cut back on wine/beer | Evergreen, mid-volume |
 | C. Guidelines and numbers | How many drinks a week *(live)* | what is a standard drink; units vs drinks; how many calories in wine/beer; how many drinks is binge drinking; how long alcohol stays in your system | High AEO/PAA, quotable facts |
 | D. Tracking and habits | How to track drinking *(live)* | best apps for drinking less (honest comparison); drinking diary template; how much money you save by drinking less | Commercial investigation, closest to install |
-| E. Our framework | 2-2-2-2 rule *(live)* | 2-2-2-2 vs 14 units; sample week plans; the quarterly 2-week reset; "never two days in a row" rationale | Branded, defines the category |
+| E. Our framework | 2-2-2 rule *(live)* | 2-2-2 vs 14 units; sample week plans; the quarterly 2-week reset; "never two days in a row" rationale | Branded, defines the category |
 | F. Situations | (none) | drinking less at Christmas/NYE; weekend drinking; wine o'clock; alcohol and sleep; alcohol and anxiety | Long-tail, empathy-led |
 
 **Next 10 days (publish order, aim for ~1 post/day, 800-1,200 words):**
@@ -55,7 +55,7 @@ Free tools earn links, rank for transactional queries, and are the best funnel b
 Build as static pages with a small script:
 1. **Drinks-per-week checker**: enter drinks, see against UK/US guidance, then "make a plan in TWO".
 2. **Money and calorie saver calculator**: "how much will I save drinking 2 days a week instead of 5?"
-3. **2-2-2-2 week planner**: pick two non-consecutive days, print/share the plan, then "track it in TWO".
+3. **2-2-2 week planner**: pick two non-consecutive days, print/share the plan, then "track it in TWO".
 4. **Units / standard drink converter** (US vs UK vs EU).
 
 ## 4. AEO (answer engines, snippets, voice)
@@ -83,7 +83,7 @@ Keep doing, per post:
 
 LLMs cite pages that are crawlable, specific, quotable and corroborated elsewhere.
 - Already done: `robots.txt` allows GPTBot, ClaudeBot, PerplexityBot, etc.; `llms.txt`; clean static HTML; schema.
-- **Define the entity** in identical wording everywhere: "TWO is a free iOS and Android app for drinking less without quitting, built on the 2-2-2-2 framework."
+- **Define the entity** in identical wording everywhere: "TWO is a free iOS and Android app for drinking less without quitting, built on the 2-2-2 framework."
   Use it on the site, App Store description, Play description, Product Hunt, social bios.
 - **Original, citable data**: run a short survey ("how many days a week do you drink?") or publish anonymised, aggregate in-app
   stats (with privacy review). Original numbers are what LLMs and journalists quote. Needs enough sample size to be honest.
@@ -101,10 +101,10 @@ LLMs cite pages that are crawlable, specific, quotable and corroborated elsewher
 - Tools are the strongest CTA: the calculator result leads straight to a download.
 - Attribution (built): App Store `ct=` and Play `referrer` carry the page; Mixpanel `download_click` has store + source + page.
   Add App Store Connect / Play Console campaign reports to the weekly review.
-- Consider an iOS Smart App Banner (built) and, later, deep links so a post about the 2-2-2-2 plan can open the matching onboarding.
+- Consider an iOS Smart App Banner (built) and, later, deep links so a post about the 2-2-2 plan can open the matching onboarding.
 - Optional email capture ("get the 14-day plan") only if we are ready to send; otherwise skip, it adds friction.
 - ASO alignment: App Store/Play title, subtitle and description should use the same phrases as the site
-  ("drink less", "moderation", "2-2-2-2"). Consider a seasonal "New Year" screenshot/promo text. The `aso-*` agents can help.
+  ("drink less", "moderation", "2-2-2"). Consider a seasonal "New Year" screenshot/promo text. The `aso-*` agents can help.
 
 ## 8. Distribution (new sites need links and mentions)
 
@@ -113,7 +113,7 @@ LLMs cite pages that are crawlable, specific, quotable and corroborated elsewher
 - Reddit (r/DryJanuary, r/stopdrinking, r/MindfulDrinking, r/Sobercurious): contribute genuinely, follow each sub's rules,
   disclose affiliation, never spam links. Many ban promotion; read rules first.
 - Product Hunt / Indie Hackers / Hacker News "Show": launch the calculators as the hook.
-- Pinterest and short video (TikTok/Reels/Shorts): "my 2-2-2-2 week" visuals link back to posts. Good evergreen traffic.
+- Pinterest and short video (TikTok/Reels/Shorts): "my 2-2-2 week" visuals link back to posts. Good evergreen traffic.
 - Outreach to wellness newsletters, podcasts and journalists writing January pieces; offer the framework + original data. Do this in the next 10 days.
 - Answer relevant Quora questions and podcast guest spots later; lower priority.
 
@@ -145,7 +145,7 @@ Targets are unknowable for a new domain: set them after the first 2 weeks of dat
 | When | What |
 |---|---|
 | Dec 12-14 | HTTPS live; verify GSC/Bing; submit sitemap; About + editorial pages; expert reviewer lined up |
-| Dec 14-24 | Publish posts 1-8 (~1/day); build the drinks-per-week checker + 2-2-2-2 planner; outreach to newsletters/podcasts |
+| Dec 14-24 | Publish posts 1-8 (~1/day); build the drinks-per-week checker + 2-2-2 planner; outreach to newsletters/podcasts |
 | Dec 24-Jan 3 | Peak ramp. NYE and "Dry January starts" posts; Product Hunt-style launch of tools; Reddit participation; daily GSC checks |
 | Jan 3-31 | 2-3 posts/week; refresh best posts; "slip-up" and "week 2/3/4" content; first data-driven iteration |
 | Feb | "What after Dry January" content peaks; convert January traffic into retained users; build the evergreen backlog |

@@ -38,7 +38,7 @@ Once a week, ask:
 3. Did I drink two days in a row?
 4. What triggered the drinks I didn't plan?
 
-Then plan next week. This is the loop behind the [2-2-2-2 framework](/blog/2-2-2-2-rule-explained/).
+Then plan next week. This is the loop behind the [2-2-2 rule](/blog/2-2-2-rule-explained/).
 
 ## Keep it kind
 

@@ -1,42 +1,48 @@
 ---
 import '../styles/global.css';
-import '../styles/blog.css';
 import Mixpanel from '../components/Mixpanel.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { site } from '../data/site';
 
 interface Props {
   title: string;
   description: string;
-  path?: string;
+  path: string;
+  tone?: 'hero' | 'sky';
   ogType?: 'website' | 'article';
   jsonLd?: object[];
   publishedTime?: Date;
   modifiedTime?: Date;
+  stickyCta?: boolean;
+  noindex?: boolean;
+  flush?: boolean;
 }
-const { title, description, path = Astro.url.pathname, ogType = 'website', jsonLd = [], publishedTime, modifiedTime } = Astro.props;
-const canonical = new URL(path, Astro.site).href;
-const ogImage = new URL('/two-og-image.png', Astro.site).href;
+const { title, description, path, tone = 'sky', ogType = 'website', jsonLd = [], publishedTime, modifiedTime, stickyCta = false, noindex = false, flush = false } = Astro.props;
+const canonical = new URL(path, site.url).href;
+const ogImage = `${site.url}/og.png`;
 const org = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'TWO',
-  url: 'https://trytwo.app/',
-  logo: 'https://trytwo.app/two-og-image.png',
-  email: 'contact@trytwo.app',
-  sameAs: ['https://twitter.com/trytwoapp'],
+  '@context': 'https://schema.org', '@type': 'Organization', name: 'Two', url: `${site.url}/`,
+  logo: `${site.url}/og.png`, email: site.email, sameAs: ['https://twitter.com/trytwoapp'],
 };
 ---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#F2EFE7" />
   <link rel="sitemap" href="/sitemap.xml" />
-  <link rel="alternate" type="application/rss+xml" title="TWO blog" href="/rss.xml" />
-  <meta name="apple-itunes-app" content="app-id=6756267811" />
-  <meta name="author" content="TWO" />
+  <link rel="alternate" type="application/rss+xml" title="Two blog" href="/rss.xml" />
+  <meta name="apple-itunes-app" content={`app-id=${site.appStoreId}`} />
+  <link rel="preload" href="/fonts/instrument_sans_medium.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="/fonts/bricolage_grotesque_extrabold.ttf" as="font" type="font/ttf" crossorigin />
 
   <meta property="og:type" content={ogType} />
   <meta property="og:url" content={canonical} />
@@ -45,47 +51,23 @@ const org = {
   <meta property="og:image" content={ogImage} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:site_name" content="TWO" />
+  <meta property="og:site_name" content="Two" />
   {publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
   {modifiedTime && <meta property="article:modified_time" content={modifiedTime.toISOString()} />}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogImage} />
-  <meta name="twitter:creator" content="@trytwoapp" />
-
-  <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230A0A0F' width='100' height='100' rx='20'/><text x='50' y='68' font-family='system-ui' font-size='50' font-weight='bold' fill='%2300E5B0' text-anchor='middle'>2</text></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <meta name="twitter:creator" content={site.twitter} />
   {[org, ...jsonLd].map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
   <Mixpanel />
 </head>
-<body>
-  <nav>
-    <a href="/" class="nav-logo">T<span>W</span>O</a>
-    <div class="nav-right">
-      <a href="/tools/" class="nav-link">Tools</a>
-      <a href="/blog/" class="nav-link">Blog</a>
-      <a class="nav-cta" href="/#download">Download</a>
-    </div>
-  </nav>
+<body class={stickyCta ? 'has-sticky' : ''}>
+  <slot name="top" />
+  <Header tone={tone} />
   <slot />
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-logo">T<span>W</span>O</div>
-      <div class="footer-links">
-        <a href="/">About</a>
-        <a href="/blog/">Blog</a>
-        <a href="/tools/">Tools</a>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
-        <a href="mailto:contact@trytwo.app">Contact</a>
-      </div>
-      <p class="footer-copy">© {new Date().getFullYear()} TWO. Discipline, not deprivation.</p>
-    </div>
-  </footer>
+  <Footer flush={flush} />
+  {stickyCta && <a class="btn sticky-cta" href="#get-the-app" data-download="sticky">Get the Two app</a>}
   <script is:inline>
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('[data-download]');

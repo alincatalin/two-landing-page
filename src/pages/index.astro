@@ -2,299 +2,178 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AppButtons from '../components/AppButtons.astro';
+import Phone from '../components/Phone.astro';
+import { site } from '../data/site';
+import welcome from '../assets/app/welcome.png';
+import pickTwo from '../assets/app/pick-two.png';
+import yourYear from '../assets/app/your-year.png';
 
 const posts = (await getCollection('blog', (p) => !p.data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 3);
 
 const faqs = [
-  { q: 'What is TWO?', a: 'TWO is a free iOS and Android app for drinking less without quitting. It is built on the 2-2-2-2 framework: at most 2 drinks per session, 2 drinking days per week, never 2 days in a row, and a 2-week alcohol-free reset each quarter.' },
-  { q: 'Do I have to quit drinking to use TWO?', a: 'No. TWO is designed for moderation. You set your own plan, and the app tracks your week, streaks and alcohol-free days. If you want to take a break, the reset challenges support that too.' },
-  { q: 'What is the 2-2-2-2 rule?', a: 'It is four limits that make moderation concrete: 2 drinks max per session, 2 drinking days per week, never 2 drinking days in a row, and a 2-week alcohol-free reset every quarter.' },
-  { q: 'Is TWO free?', a: 'TWO is free to download on the App Store and Google Play.' },
-  { q: 'Is TWO medical advice?', a: 'No. TWO is a habit and tracking tool. If you drink heavily or daily, talk to a doctor before cutting back, because stopping suddenly can be dangerous.' },
+  { q: 'What is Two?', a: 'Two is a free iPhone and Android app for drinking less without quitting. It is built on the 2-2-2 rule: at most 2 drinks a day, on at most 2 days a week, never on back-to-back days.' },
+  { q: 'Do I have to quit drinking to use Two?', a: 'No. Two is made for moderation. You pick your drink days in advance, log what happens, and the app shows your week at a glance. Staying on plan is the win, and a planned drink is not a failure.' },
+  { q: 'What is the 2-2-2 rule?', a: 'Two drinks at most per drinking day, two drinking days at most per week, and never two drinking days in a row. It turns "drink less" into limits you can check.' },
+  { q: 'Is Two free?', a: 'Two is free to download on the App Store and Google Play.' },
+  { q: 'Is Two medical advice?', a: 'No. Two is a habit tool. If you drink heavily or daily, or have had withdrawal symptoms, talk to a doctor before cutting back, because stopping suddenly can be dangerous.' },
 ];
 
 const app = {
-  '@context': 'https://schema.org',
-  '@type': 'MobileApplication',
-  name: 'TWO: Drink Less Tracker',
-  applicationCategory: 'HealthApplication',
-  operatingSystem: 'iOS, Android',
-  description: 'Drink less without quitting. TWO uses the 2-2-2-2 framework to plan your week, track streaks and run alcohol-free resets.',
-  url: 'https://trytwo.app/',
-  downloadUrl: 'https://apps.apple.com/ro/app/two-drink-less-tracker/id6756267811',
+  '@context': 'https://schema.org', '@type': 'MobileApplication',
+  name: 'Two: Drink Less Tracker', applicationCategory: 'HealthApplication', operatingSystem: 'iOS, Android',
+  description: site.description, url: `${site.url}/`, downloadUrl: site.appStore,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 };
-const faqLd = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-};
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const web = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Two', url: `${site.url}/` };
 ---
 <BaseLayout
-  title="TWO: Drink Less Without Quitting | 2-2-2-2 Moderation App"
-  description="You don't need to quit drinking. You need a system. TWO is the free app for drinking less: 2 drinks, 2 days a week, never 2 in a row."
-  path="/"
-  jsonLd={[app, faqLd]}
+  title="Two: Drink Less Without Quitting (2-2-2 Rule App)"
+  description="Drink less. Not never. Two is the free app built on the 2-2-2 rule: two drinks, two days a week, never back to back. For iPhone and Android."
+  path="/" flush jsonLd={[app, faqLd, web]}
 >
-<!-- Hero Section -->
   <section class="hero">
-    <div class="hero-badge">
-      <span class="hero-badge-dot"></span>
-      Now available on iOS & Android
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="display">Drink less.<br />Not never.</h1>
+        <p class="lead">Two drinks a day at most, two days a week, never back to back. Plan your week, keep it in one number, and see what it adds up to. No account needed.</p>
+        <div id="download"><AppButtons source="home-hero" /></div>
+        <p class="note">Free. For iPhone and Android.</p>
+      </div>
+      <div class="hero-art">
+        <Phone src={welcome} alt="Two's first screen: 2 drinks a day at most, 2 days a week, 2 days in a row never. You don't need to quit. You need a budget." width={320} eager />
+      </div>
     </div>
-
-    <h1 class="hero-title">
-      You don't need<br />to <span class="highlight">quit</span>.
-    </h1>
-
-    <p class="hero-subtitle">
-      You need a system. TWO is the discipline framework that helps you drink mindfully — with clear rules, not
-      willpower.
-    </p>
-
-    <div class="hero-form">
-      <AppButtons source="home-hero" />
-</div>
-
-    <p class="hero-note">Available now. Start building better drinking habits today.</p>
   </section>
 
-  <!-- The System Section -->
-  <section class="system">
-    <div class="system-inner">
-      <p class="section-label">The 2-2-2-2 System</p>
-      <h2 class="section-title">Four simple rules.<br>Total control.</h2>
-      <p class="section-desc">
-        TWO isn't about tracking calories or counting drinks. It's a behavioral framework built on four non-negotiable
-        pillars.
-      </p>
+  <section class="section" style="padding-top:180px">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">The 2-2-2 rule</p>
+        <h2>You don't need to quit. You need a budget.</h2>
+        <p class="lead">Moderation fails when it's vague. These are numbers you can check, set in advance, so you aren't negotiating with yourself at 9 pm.</p>
+      </div>
+      <div class="rule-grid">
+        <div><span class="figure">2</span><h3>drinks a day, at most</h3><p>Your ceiling for a drinking day. Enough to enjoy it, not enough to lose the thread.</p></div>
+        <div><span class="figure">2</span><h3>days a week</h3><p>You choose which, before the week starts. Every other day is clear.</p></div>
+        <div><span class="figure red">2</span><h3 style="color:var(--red)">days in a row. Never.</h3><p>A clear day between drink days breaks the habit loop.</p></div>
+      </div>
+      <p style="margin-top:24px"><a href="/blog/2-2-2-rule-explained/" style="font-weight:600">How the 2-2-2 rule works, with a sample week →</a></p>
+    </div>
+  </section>
 
-      <div class="pillars">
-        <div class="pillar">
-          <span class="pillar-number">2</span>
-          <div class="pillar-icon">🍷</div>
-          <h3 class="pillar-title">2 drinks max</h3>
-          <p class="pillar-desc">Per session. No exceptions. This is your hard ceiling — enough to enjoy, not enough to
-            regret.</p>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">One screen, one number</p>
+        <h2>Today answers one question: how am I doing?</h2>
+        <p class="lead">Clear day: it counts your run. Drink day: it counts what is left. Go over plan and the whole screen turns red. No confetti, no mascots, just the number.</p>
+      </div>
+      <div class="state">
+        <div class="is-clear">
+          <span class="label">Today · clear</span>
+          <span class="figure">12</span>
+          <p class="lead" style="color:var(--ink)">days clear in a row</p>
+          <p class="soft">Swipe right if it stayed clear. Swipe left to log a drink.</p>
         </div>
-
-        <div class="pillar">
-          <span class="pillar-number">2</span>
-          <div class="pillar-icon">📅</div>
-          <h3 class="pillar-title">2 days per week</h3>
-          <p class="pillar-desc">You choose which days. Plan ahead on Sunday. Stick to the plan all week.</p>
-        </div>
-
-        <div class="pillar">
-          <span class="pillar-number">2</span>
-          <div class="pillar-icon">⛔</div>
-          <h3 class="pillar-title">Never 2 in a row</h3>
-          <p class="pillar-desc">No consecutive drink days. This breaks the habit loop and prevents momentum from
-            building.</p>
-        </div>
-
-        <div class="pillar">
-          <span class="pillar-number">2</span>
-          <div class="pillar-icon">🔄</div>
-          <h3 class="pillar-title">2-week reset</h3>
-          <p class="pillar-desc">Every quarter, take 2 weeks completely off. Recalibrate your baseline and prove you're
-            in control.</p>
+        <div class="is-over">
+          <span class="label">Today · over plan</span>
+          <span class="figure">+1</span>
+          <p class="lead" style="color:var(--on-red)">drink over your two</p>
+          <p class="soft">Log it anyway. It's information, not a verdict.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Phone Preview Section -->
-  <section class="preview">
-    <div class="preview-inner">
-      <div class="preview-phone">
-        <div class="phone-mockup">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <div class="mock-header">
-              <div>
-                <div class="mock-greeting">Good evening</div>
-                <div class="mock-date">Friday, Dec 6</div>
-              </div>
-              <div class="mock-streak">
-                🔥 <span>23</span> days
-              </div>
-            </div>
-
-            <div class="mock-status">
-              <div class="mock-status-icon">✓</div>
-              <div>
-                <div class="mock-status-label">Today</div>
-                <div class="mock-status-title">Alcohol-Free</div>
-              </div>
-            </div>
-
-            <div class="mock-week">
-              <div class="mock-week-label">This Week</div>
-              <div class="mock-grid">
-                <div class="mock-day">
-                  <span class="mock-day-label">M</span>
-                  <div class="mock-day-tile af">✓</div>
-                </div>
-                <div class="mock-day">
-                  <span class="mock-day-label">T</span>
-                  <div class="mock-day-tile af">✓</div>
-                </div>
-                <div class="mock-day">
-                  <span class="mock-day-label">W</span>
-                  <div class="mock-day-tile af">✓</div>
-                </div>
-                <div class="mock-day">
-                  <span class="mock-day-label">T</span>
-                  <div class="mock-day-tile drink">🍷</div>
-                </div>
-                <div class="mock-day">
-                  <span class="mock-day-label">F</span>
-                  <div class="mock-day-tile af today">✓</div>
-                </div>
-                <div class="mock-day">
-                  <span class="mock-day-label">S</span>
-                  <div class="mock-day-tile">8</div>
-                </div>
-                <div class="mock-day">
-                  <span class="mock-day-label">S</span>
-                  <div class="mock-day-tile">9</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">The week</p>
+        <h2>Pick your two. See the week at a glance.</h2>
+        <p class="lead">Green is clear. Red is a drink. A red outline is a drink you planned. Today gets the heavy outline.</p>
       </div>
-
-      <div class="preview-content">
-        <p class="section-label">Built for Discipline</p>
-        <h2 class="section-title">Your week at a glance</h2>
-        <p class="section-desc">
-          The Week Grid makes your commitment visible. Green days compound. Rules become identity.
-        </p>
-
-        <div class="feature-list">
-          <div class="feature-item">
-            <div class="feature-icon">📊</div>
-            <div class="feature-text">
-              <h4>Visual accountability</h4>
-              <p>See your progress instantly. No ambiguity, no excuses.</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">🔔</div>
-            <div class="feature-text">
-              <h4>Smart reminders</h4>
-              <p>Sunday planning prompts. Evening check-ins. Never forget your commitment.</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">🏆</div>
-            <div class="feature-text">
-              <h4>Streaks that matter</h4>
-              <p>Track discipline streaks, not just AF days. Build identity, not guilt.</p>
-            </div>
-          </div>
+      <div class="card" style="max-width:560px">
+        <div class="label" style="display:flex;justify-content:space-between;margin-bottom:12px"><span>This week</span><span class="soft">2 drinks left</span></div>
+        <div class="strip" role="img" aria-label="A week: Monday clear, Tuesday clear, Wednesday two drinks, Thursday clear, Friday clear, Saturday planned, Sunday upcoming">
+          <div class="clear"><i></i><small>M</small></div>
+          <div class="clear"><i></i><small>T</small></div>
+          <div class="spent"><i>2</i><small>W</small></div>
+          <div class="clear today"><i></i><small>T</small></div>
+          <div><i></i><small>F</small></div>
+          <div class="planned"><i></i><small>S</small></div>
+          <div><i></i><small>S</small></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Social Proof -->
-  <section class="proof">
-    <div class="proof-inner">
-      <p class="section-label">Why It Works</p>
-      <p class="proof-quote">
-        "Moderation isn't about willpower. It's about <span>systems</span>. TWO gives you the structure to enjoy alcohol
-        without it controlling you."
-      </p>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">Inside the app</p>
+        <h2>Honest numbers. A plan that holds.</h2>
+      </div>
+    </div>
+    <div class="showcase">
+      <figure>
+        <Phone src={pickTwo} alt="Pick your two: choose two drink days this week, never back to back" width={260} />
+        <figcaption><h3>Pick your two</h3><p>Two drink days, never back to back. The app blocks the rest.</p></figcaption>
+      </figure>
+      <figure>
+        <Phone src={yourYear} alt="Your year on two: 312 clear days, 3,120 kept, 520 drinks you won't miss" width={260} />
+        <figcaption><h3>Your year on two</h3><p>Clear days, money kept and drinks skipped, from your own numbers.</p></figcaption>
+      </figure>
+      <figure>
+        <Phone src={welcome} alt="Two's welcome screen with the 2-2-2 rule" width={260} />
+        <figcaption><h3>No account to start</h3><p>Set your week up in about a minute. Delete everything from Settings, any time.</p></figcaption>
+      </figure>
+    </div>
+  </section>
 
-      <div class="proof-stats">
-        <div class="stat">
-          <div class="stat-value">260</div>
-          <div class="stat-label">Alcohol-free days per year</div>
-        </div>
-        <div class="stat">
-          <div class="stat-value">78%</div>
-          <div class="stat-label">Fewer drinks consumed</div>
-        </div>
-        <div class="stat">
-          <div class="stat-value">$2,400</div>
-          <div class="stat-label">Average annual savings</div>
-        </div>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">Free tools</p>
+        <h2>Not ready to download? Start here.</h2>
+        <p class="lead">Check your week, see what cutting back could save you, or plan your two days. Private, no sign-up.</p>
+      </div>
+      <div class="grid-3">
+        <a class="link-card" href="/tools/drinks-per-week-checker/"><h3>Drinks per week checker</h3><p>Compare your week with UK and US low-risk guidance and the 2-2-2 rule.</p><span class="go">Check my week →</span></a>
+        <a class="link-card" href="/tools/alcohol-savings-calculator/"><h3>Alcohol savings calculator</h3><p>Money and calories saved by drinking less, per week, month and year.</p><span class="go">Calculate →</span></a>
+        <a class="link-card" href="/tools/2-2-2-week-planner/"><h3>2-2-2 week planner</h3><p>Pick two non-consecutive days and get a plan you can copy.</p><span class="go">Plan my week →</span></a>
       </div>
     </div>
   </section>
 
-  
-  <section class="faq-section" id="faq">
-    <div class="faq-inner">
-      <p class="section-label">Questions</p>
-      <h2 class="section-title">Drinking less, answered</h2>
-      {faqs.map((f) => (
-        <details class="faq-item">
-          <summary>{f.q}</summary>
-          <p>{f.a}</p>
-        </details>
-      ))}
-    </div>
-  </section>
-
-  <section class="faq-section">
-    <div class="faq-inner">
-      <p class="section-label">Free tools</p>
-      <h2 class="section-title">Check your week in a minute</h2>
-      <div class="post-list">
-        <a class="post-card" href="/tools/drinks-per-week-checker/"><h3>Drinks per week checker</h3><p>Compare your week with UK and US low-risk guidance.</p></a>
-        <a class="post-card" href="/tools/alcohol-savings-calculator/"><h3>Alcohol savings calculator</h3><p>Money and calories saved by drinking less.</p></a>
-        <a class="post-card" href="/tools/2-2-2-2-week-planner/"><h3>2-2-2-2 week planner</h3><p>Pick your two drinking days and get a plan.</p></a>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">From the blog</p>
+        <h2>Guides to drinking less.</h2>
       </div>
-    </div>
-  </section>
-
-  <section class="faq-section">
-    <div class="faq-inner">
-      <p class="section-label">From the blog</p>
-      <h2 class="section-title">Guides to drinking less</h2>
-      <div class="post-list">
+      <div class="grid-3">
         {posts.map((p) => (
-          <a class="post-card" href={`/blog/${p.id}/`}>
-            <h3>{p.data.title}</h3>
-            <p>{p.data.description}</p>
-          </a>
+          <a class="link-card" href={`/blog/${p.id}/`}><h3>{p.data.title}</h3><p>{p.data.description}</p><span class="go">Read →</span></a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- Final CTA -->
-  <section class="cta" id="download">
-    <div class="cta-inner">
-      <h2 class="cta-title">Ready to take control?</h2>
-      <p class="cta-desc">
-        Download TWO now and start building healthier drinking habits with the 2-2-2-2 framework.
-      </p>
-
-      <div class="cta-form">
-        <AppButtons source="home-footer-cta" />
-</div>
-
-      <p class="cta-privacy">Free to download. Start your journey today.</p>
+  <section class="section">
+    <div class="read faq">
+      <div class="section-head"><p class="overline">Questions</p><h2>Drinking less, answered.</h2></div>
+      {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
     </div>
   </section>
 
-  
-<script is:inline>
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.style.opacity = '1'; en.target.style.transform = 'translateY(0)'; }
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-  document.querySelectorAll('.pillar, .feature-item, .stat').forEach(function (el) {
-    el.style.opacity = '0'; el.style.transform = 'translateY(30px)'; el.style.transition = 'all 0.6s ease';
-    io.observe(el);
-  });
-</script>
+  <section class="closing">
+    <div class="wrap">
+      <h2 class="display" style="font-size:clamp(44px,7vw,88px)">Your first clear day<br />starts today.</h2>
+      <p class="lead">Free on iPhone and Android.</p>
+      <AppButtons source="home-closing" />
+    </div>
+  </section>
 </BaseLayout>

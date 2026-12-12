@@ -40,7 +40,7 @@ Every December the same question appears: *should I do Dry January, or just drin
 2. **Late January:** write down your February rules.
 3. **Rest of the year:** follow them, and schedule another break every quarter.
 
-That is the logic behind the [2-2-2-2 framework](/blog/2-2-2-2-rule-explained/): weekly limits plus a regular 2-week reset.
+That is the logic behind the [2-2-2 rule](/blog/2-2-2-rule-explained/): weekly limits, with an optional 2-week reset when you want one.
 
 ## Tips for a smooth January
 
