@@ -1,0 +1,288 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AppButtons from '../components/AppButtons.astro';
+
+const posts = (await getCollection('blog', (p) => !p.data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+
+const faqs = [
+  { q: 'What is TWO?', a: 'TWO is a free iOS and Android app for drinking less without quitting. It is built on the 2-2-2-2 framework: at most 2 drinks per session, 2 drinking days per week, never 2 days in a row, and a 2-week alcohol-free reset each quarter.' },
+  { q: 'Do I have to quit drinking to use TWO?', a: 'No. TWO is designed for moderation. You set your own plan, and the app tracks your week, streaks and alcohol-free days. If you want to take a break, the reset challenges support that too.' },
+  { q: 'What is the 2-2-2-2 rule?', a: 'It is four limits that make moderation concrete: 2 drinks max per session, 2 drinking days per week, never 2 drinking days in a row, and a 2-week alcohol-free reset every quarter.' },
+  { q: 'Is TWO free?', a: 'TWO is free to download on the App Store and Google Play.' },
+  { q: 'Is TWO medical advice?', a: 'No. TWO is a habit and tracking tool. If you drink heavily or daily, talk to a doctor before cutting back, because stopping suddenly can be dangerous.' },
+];
+
+const app = {
+  '@context': 'https://schema.org',
+  '@type': 'MobileApplication',
+  name: 'TWO: Drink Less Tracker',
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'iOS, Android',
+  description: 'Drink less without quitting. TWO uses the 2-2-2-2 framework to plan your week, track streaks and run alcohol-free resets.',
+  url: 'https://trytwo.app/',
+  downloadUrl: 'https://apps.apple.com/ro/app/two-drink-less-tracker/id6756267811',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+<BaseLayout
+  title="TWO: Drink Less Without Quitting | 2-2-2-2 Moderation App"
+  description="You don't need to quit drinking. You need a system. TWO is the free app for drinking less: 2 drinks, 2 days a week, never 2 in a row."
+  path="/"
+  jsonLd={[app, faqLd]}
+>
+<!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Now available on iOS & Android
+    </div>
+
+    <h1 class="hero-title">
+      You don't need<br />to <span class="highlight">quit</span>.
+    </h1>
+
+    <p class="hero-subtitle">
+      You need a system. TWO is the discipline framework that helps you drink mindfully — with clear rules, not
+      willpower.
+    </p>
+
+    <div class="hero-form">
+      <AppButtons source="home-hero" />
+</div>
+
+    <p class="hero-note">Available now. Start building better drinking habits today.</p>
+  </section>
+
+  <!-- The System Section -->
+  <section class="system">
+    <div class="system-inner">
+      <p class="section-label">The 2-2-2-2 System</p>
+      <h2 class="section-title">Four simple rules.<br>Total control.</h2>
+      <p class="section-desc">
+        TWO isn't about tracking calories or counting drinks. It's a behavioral framework built on four non-negotiable
+        pillars.
+      </p>
+
+      <div class="pillars">
+        <div class="pillar">
+          <span class="pillar-number">2</span>
+          <div class="pillar-icon">🍷</div>
+          <h3 class="pillar-title">2 drinks max</h3>
+          <p class="pillar-desc">Per session. No exceptions. This is your hard ceiling — enough to enjoy, not enough to
+            regret.</p>
+        </div>
+
+        <div class="pillar">
+          <span class="pillar-number">2</span>
+          <div class="pillar-icon">📅</div>
+          <h3 class="pillar-title">2 days per week</h3>
+          <p class="pillar-desc">You choose which days. Plan ahead on Sunday. Stick to the plan all week.</p>
+        </div>
+
+        <div class="pillar">
+          <span class="pillar-number">2</span>
+          <div class="pillar-icon">⛔</div>
+          <h3 class="pillar-title">Never 2 in a row</h3>
+          <p class="pillar-desc">No consecutive drink days. This breaks the habit loop and prevents momentum from
+            building.</p>
+        </div>
+
+        <div class="pillar">
+          <span class="pillar-number">2</span>
+          <div class="pillar-icon">🔄</div>
+          <h3 class="pillar-title">2-week reset</h3>
+          <p class="pillar-desc">Every quarter, take 2 weeks completely off. Recalibrate your baseline and prove you're
+            in control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Phone Preview Section -->
+  <section class="preview">
+    <div class="preview-inner">
+      <div class="preview-phone">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="mock-header">
+              <div>
+                <div class="mock-greeting">Good evening</div>
+                <div class="mock-date">Friday, Dec 6</div>
+              </div>
+              <div class="mock-streak">
+                🔥 <span>23</span> days
+              </div>
+            </div>
+
+            <div class="mock-status">
+              <div class="mock-status-icon">✓</div>
+              <div>
+                <div class="mock-status-label">Today</div>
+                <div class="mock-status-title">Alcohol-Free</div>
+              </div>
+            </div>
+
+            <div class="mock-week">
+              <div class="mock-week-label">This Week</div>
+              <div class="mock-grid">
+                <div class="mock-day">
+                  <span class="mock-day-label">M</span>
+                  <div class="mock-day-tile af">✓</div>
+                </div>
+                <div class="mock-day">
+                  <span class="mock-day-label">T</span>
+                  <div class="mock-day-tile af">✓</div>
+                </div>
+                <div class="mock-day">
+                  <span class="mock-day-label">W</span>
+                  <div class="mock-day-tile af">✓</div>
+                </div>
+                <div class="mock-day">
+                  <span class="mock-day-label">T</span>
+                  <div class="mock-day-tile drink">🍷</div>
+                </div>
+                <div class="mock-day">
+                  <span class="mock-day-label">F</span>
+                  <div class="mock-day-tile af today">✓</div>
+                </div>
+                <div class="mock-day">
+                  <span class="mock-day-label">S</span>
+                  <div class="mock-day-tile">8</div>
+                </div>
+                <div class="mock-day">
+                  <span class="mock-day-label">S</span>
+                  <div class="mock-day-tile">9</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="preview-content">
+        <p class="section-label">Built for Discipline</p>
+        <h2 class="section-title">Your week at a glance</h2>
+        <p class="section-desc">
+          The Week Grid makes your commitment visible. Green days compound. Rules become identity.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-icon">📊</div>
+            <div class="feature-text">
+              <h4>Visual accountability</h4>
+              <p>See your progress instantly. No ambiguity, no excuses.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🔔</div>
+            <div class="feature-text">
+              <h4>Smart reminders</h4>
+              <p>Sunday planning prompts. Evening check-ins. Never forget your commitment.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🏆</div>
+            <div class="feature-text">
+              <h4>Streaks that matter</h4>
+              <p>Track discipline streaks, not just AF days. Build identity, not guilt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section class="proof">
+    <div class="proof-inner">
+      <p class="section-label">Why It Works</p>
+      <p class="proof-quote">
+        "Moderation isn't about willpower. It's about <span>systems</span>. TWO gives you the structure to enjoy alcohol
+        without it controlling you."
+      </p>
+
+      <div class="proof-stats">
+        <div class="stat">
+          <div class="stat-value">260</div>
+          <div class="stat-label">Alcohol-free days per year</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">78%</div>
+          <div class="stat-label">Fewer drinks consumed</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">$2,400</div>
+          <div class="stat-label">Average annual savings</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="faq-section" id="faq">
+    <div class="faq-inner">
+      <p class="section-label">Questions</p>
+      <h2 class="section-title">Drinking less, answered</h2>
+      {faqs.map((f) => (
+        <details class="faq-item">
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="faq-inner">
+      <p class="section-label">From the blog</p>
+      <h2 class="section-title">Guides to drinking less</h2>
+      <div class="post-list">
+        {posts.map((p) => (
+          <a class="post-card" href={`/blog/${p.id}/`}>
+            <h3>{p.data.title}</h3>
+            <p>{p.data.description}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta" id="download">
+    <div class="cta-inner">
+      <h2 class="cta-title">Ready to take control?</h2>
+      <p class="cta-desc">
+        Download TWO now and start building healthier drinking habits with the 2-2-2-2 framework.
+      </p>
+
+      <div class="cta-form">
+        <AppButtons source="home-footer-cta" />
+</div>
+
+      <p class="cta-privacy">Free to download. Start your journey today.</p>
+    </div>
+  </section>
+
+  
+<script is:inline>
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.style.opacity = '1'; en.target.style.transform = 'translateY(0)'; }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.pillar, .feature-item, .stat').forEach(function (el) {
+    el.style.opacity = '0'; el.style.transform = 'translateY(30px)'; el.style.transition = 'all 0.6s ease';
+    io.observe(el);
+  });
+</script>
+</BaseLayout>

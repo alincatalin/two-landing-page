@@ -1,0 +1,17 @@
+---
+// `source` tags the click so the App Store (ct) and Play (referrer) attribute installs to the page.
+interface Props { source?: string }
+const { source = 'site' } = Astro.props;
+const ios = `https://apps.apple.com/ro/app/two-drink-less-tracker/id6756267811?ct=${encodeURIComponent(source)}`;
+const android = `https://play.google.com/store/apps/details?id=co.betafocus.two&referrer=${encodeURIComponent(`utm_source=trytwo.app&utm_medium=web&utm_campaign=${source}`)}`;
+---
+<div class="app-buttons">
+  <a href={ios} class="app-btn" target="_blank" rel="noopener" data-download="ios" data-source={source}>
+    <img src="/apple_logo.svg" alt="" width="24" height="24" />
+    Download on the App Store
+  </a>
+  <a href={android} class="app-btn" target="_blank" rel="noopener" data-download="android" data-source={source}>
+    <img src="/android_logo.svg" alt="" width="24" height="24" />
+    Get it on Google Play
+  </a>
+</div>

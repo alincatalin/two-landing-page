@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('blog', (p) => !p.data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+---
+<BaseLayout
+  title="Drink Less Blog: Guides to Mindful Drinking | TWO"
+  description="Practical, no-shame guides to drinking less, Dry January, moderation and building a healthier relationship with alcohol."
+  path="/blog/"
+>
+  <main class="page">
+    <h1>Drink less, on your terms</h1>
+    <p class="post-meta">Practical guides to moderation, Dry January and mindful drinking.</p>
+    <div class="post-list">
+      {posts.map((p) => (
+        <a class="post-card" href={`/blog/${p.id}/`}>
+          <h3>{p.data.title}</h3>
+          <p>{p.data.description}</p>
+        </a>
+      ))}
+    </div>
+  </main>
+</BaseLayout>
