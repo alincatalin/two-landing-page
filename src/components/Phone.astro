@@ -1,0 +1,8 @@
+---
+import { Image } from 'astro:assets';
+interface Props { src: ImageMetadata; alt: string; width?: number; eager?: boolean }
+const { src, alt, width = 300, eager = false } = Astro.props;
+---
+<div class="phone" style={`--pw:${width}px`}>
+  <Image src={src} alt={alt} widths={[300, 520, 780]} sizes={`${width}px`} loading={eager ? 'eager' : 'lazy'} format="webp" />
+</div>

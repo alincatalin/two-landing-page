@@ -1,0 +1,13 @@
+export const site = {
+  name: 'Two',
+  url: 'https://trytwo.app',
+  tagline: 'Drink less. Not never.',
+  description: 'Two helps you drink less without quitting: two drinks, two days a week, never back to back.',
+  appStore: 'https://apps.apple.com/ro/app/two-drink-less-tracker/id6756267811',
+  playStore: 'https://play.google.com/store/apps/details?id=co.betafocus.two',
+  appStoreId: '6756267811',
+  email: 'contact@trytwo.app',
+  twitter: '@trytwoapp',
+  // Flip to true when Together (groups) is live in the stores.
+  togetherLive: false,
+};

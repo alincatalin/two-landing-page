@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const tools = [
+  { href: '/tools/drinks-per-week-checker/', t: 'Drinks per week checker', d: 'See how your week compares with UK and US low-risk guidance and the 2-2-2 rule.' },
+  { href: '/tools/alcohol-savings-calculator/', t: 'Alcohol savings calculator', d: 'Money and calories saved by drinking less, per week, month and year.' },
+  { href: '/tools/2-2-2-week-planner/', t: '2-2-2 week planner', d: 'Pick your two drink days and get a plan you can copy and share.' },
+];
+---
+<BaseLayout title="Free Tools for Drinking Less" description="Free, private tools for drinking less: a drinks-per-week checker, a savings calculator and a 2-2-2 week planner." path="/tools/">
+  <div style="position:relative">
+    <main class="page-top">
+      <div class="wrap">
+        <p class="overline">Free tools</p>
+        <h1 style="margin-top:6px">Small tools, real numbers.</h1>
+        <p class="lead" style="margin-top:14px;max-width:600px">Private and instant. Everything runs in your browser and nothing is saved.</p>
+        <div class="grid-3" style="margin-top:40px">
+          {tools.map((x) => (<a class="link-card" href={x.href}><h3>{x.t}</h3><p>{x.d}</p><span class="go">Open →</span></a>))}
+        </div>
+      </div>
+    </main>
+  </div>
+</BaseLayout>
