@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppButtons from '../../components/AppButtons.astro';
+import { site } from '../../data/site';
+---
+<BaseLayout title="About Two" description="Two is a small team building a calmer way to drink less. How we write, what we claim, and how we make money." path="/about/">
+  <div style="position:relative">
+    <main class="page-top"><div class="read">
+      <article class="sheet">
+        <p class="overline">About</p>
+        <h1 style="margin-top:6px">A calmer way to drink less.</h1>
+        <div class="prose" style="margin-top:20px">
+          <p>Two is an app for people who want to drink less <strong>without quitting</strong>. Most help assumes you want to stop completely. Many people don't. They want control, on purpose, without shame.</p>
+          <h2>How Two works</h2>
+          <p>The 2-2-2 rule: at most two drinks on a drinking day, at most two drinking days a week, never on back-to-back days. You choose your days in advance. Staying on plan is the win. A planned drink isn't a failure, and going over plan is information, not a verdict.</p>
+          <h2>How we write</h2>
+          <ul>
+            <li>Our guides and tools are for information and habit-building. They are not medical advice.</li>
+            <li>We link to primary sources (such as the UK NHS and the US NIAAA) for guideline figures, and say when something varies by country.</li>
+            <li>We don't promise health outcomes, and we don't use scare tactics.</li>
+            <li>If something is out of date or wrong, tell us and we'll fix it and note the change.</li>
+          </ul>
+          <h2>Getting help</h2>
+          <p>If you drink heavily or daily, or you feel unwell when you go without, don't stop suddenly. Talk to a doctor first. If you're worried about your drinking or someone else's, a doctor or a local alcohol support service can help.</p>
+          <h2>Contact</h2>
+          <p>Questions, corrections or ideas: <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+        </div>
+        <aside class="cta-card" id="get-the-app"><h2>Try Two</h2><p>Free on iPhone and Android.</p><AppButtons source="about" /></aside>
+      </article>
+    </div></main>
+  </div>
+</BaseLayout>

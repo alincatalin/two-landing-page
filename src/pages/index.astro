@@ -1,0 +1,179 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AppButtons from '../components/AppButtons.astro';
+import Phone from '../components/Phone.astro';
+import { site } from '../data/site';
+import welcome from '../assets/app/welcome.png';
+import pickTwo from '../assets/app/pick-two.png';
+import yourYear from '../assets/app/your-year.png';
+
+const posts = (await getCollection('blog', (p) => !p.data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+
+const faqs = [
+  { q: 'What is Two?', a: 'Two is a free iPhone and Android app for drinking less without quitting. It is built on the 2-2-2 rule: at most 2 drinks a day, on at most 2 days a week, never on back-to-back days.' },
+  { q: 'Do I have to quit drinking to use Two?', a: 'No. Two is made for moderation. You pick your drink days in advance, log what happens, and the app shows your week at a glance. Staying on plan is the win, and a planned drink is not a failure.' },
+  { q: 'What is the 2-2-2 rule?', a: 'Two drinks at most per drinking day, two drinking days at most per week, and never two drinking days in a row. It turns "drink less" into limits you can check.' },
+  { q: 'Is Two free?', a: 'Two is free to download on the App Store and Google Play.' },
+  { q: 'Is Two medical advice?', a: 'No. Two is a habit tool. If you drink heavily or daily, or have had withdrawal symptoms, talk to a doctor before cutting back, because stopping suddenly can be dangerous.' },
+];
+
+const app = {
+  '@context': 'https://schema.org', '@type': 'MobileApplication',
+  name: 'Two: Drink Less Tracker', applicationCategory: 'HealthApplication', operatingSystem: 'iOS, Android',
+  description: site.description, url: `${site.url}/`, downloadUrl: site.appStore,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+};
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const web = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Two', url: `${site.url}/` };
+---
+<BaseLayout
+  title="Two: Drink Less Without Quitting (2-2-2 Rule App)"
+  description="Drink less. Not never. Two is the free app built on the 2-2-2 rule: two drinks, two days a week, never back to back. For iPhone and Android."
+  path="/" flush jsonLd={[app, faqLd, web]}
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="display">Drink less.<br />Not never.</h1>
+        <p class="lead">Two drinks a day at most, two days a week, never back to back. Plan your week, keep it in one number, and see what it adds up to. No account needed.</p>
+        <div id="download"><AppButtons source="home-hero" /></div>
+        <p class="note">Free. For iPhone and Android.</p>
+      </div>
+      <div class="hero-art">
+        <Phone src={welcome} alt="Two's first screen: 2 drinks a day at most, 2 days a week, 2 days in a row never. You don't need to quit. You need a budget." width={320} eager />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:180px">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">The 2-2-2 rule</p>
+        <h2>You don't need to quit. You need a budget.</h2>
+        <p class="lead">Moderation fails when it's vague. These are numbers you can check, set in advance, so you aren't negotiating with yourself at 9 pm.</p>
+      </div>
+      <div class="rule-grid">
+        <div><span class="figure">2</span><h3>drinks a day, at most</h3><p>Your ceiling for a drinking day. Enough to enjoy it, not enough to lose the thread.</p></div>
+        <div><span class="figure">2</span><h3>days a week</h3><p>You choose which, before the week starts. Every other day is clear.</p></div>
+        <div><span class="figure red">2</span><h3 style="color:var(--red)">days in a row. Never.</h3><p>A clear day between drink days breaks the habit loop.</p></div>
+      </div>
+      <p style="margin-top:24px"><a href="/blog/2-2-2-rule-explained/" style="font-weight:600">How the 2-2-2 rule works, with a sample week →</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">One screen, one number</p>
+        <h2>Today answers one question: how am I doing?</h2>
+        <p class="lead">Clear day: it counts your run. Drink day: it counts what is left. Go over plan and the whole screen turns red. No confetti, no mascots, just the number.</p>
+      </div>
+      <div class="state">
+        <div class="is-clear">
+          <span class="label">Today · clear</span>
+          <span class="figure">12</span>
+          <p class="lead" style="color:var(--ink)">days clear in a row</p>
+          <p class="soft">Swipe right if it stayed clear. Swipe left to log a drink.</p>
+        </div>
+        <div class="is-over">
+          <span class="label">Today · over plan</span>
+          <span class="figure">+1</span>
+          <p class="lead" style="color:var(--on-red)">drink over your two</p>
+          <p class="soft">Log it anyway. It's information, not a verdict.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">The week</p>
+        <h2>Pick your two. See the week at a glance.</h2>
+        <p class="lead">Green is clear. Red is a drink. A red outline is a drink you planned. Today gets the heavy outline.</p>
+      </div>
+      <div class="card" style="max-width:560px">
+        <div class="label" style="display:flex;justify-content:space-between;margin-bottom:12px"><span>This week</span><span class="soft">2 drinks left</span></div>
+        <div class="strip" role="img" aria-label="A week: Monday clear, Tuesday clear, Wednesday two drinks, Thursday clear, Friday clear, Saturday planned, Sunday upcoming">
+          <div class="clear"><i></i><small>M</small></div>
+          <div class="clear"><i></i><small>T</small></div>
+          <div class="spent"><i>2</i><small>W</small></div>
+          <div class="clear today"><i></i><small>T</small></div>
+          <div><i></i><small>F</small></div>
+          <div class="planned"><i></i><small>S</small></div>
+          <div><i></i><small>S</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">Inside the app</p>
+        <h2>Honest numbers. A plan that holds.</h2>
+      </div>
+    </div>
+    <div class="showcase">
+      <figure>
+        <Phone src={pickTwo} alt="Pick your two: choose two drink days this week, never back to back" width={260} />
+        <figcaption><h3>Pick your two</h3><p>Two drink days, never back to back. The app blocks the rest.</p></figcaption>
+      </figure>
+      <figure>
+        <Phone src={yourYear} alt="Your year on two: 312 clear days, 3,120 kept, 520 drinks you won't miss" width={260} />
+        <figcaption><h3>Your year on two</h3><p>Clear days, money kept and drinks skipped, from your own numbers.</p></figcaption>
+      </figure>
+      <figure>
+        <Phone src={welcome} alt="Two's welcome screen with the 2-2-2 rule" width={260} />
+        <figcaption><h3>No account to start</h3><p>Set your week up in about a minute. Delete everything from Settings, any time.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">Free tools</p>
+        <h2>Not ready to download? Start here.</h2>
+        <p class="lead">Check your week, see what cutting back could save you, or plan your two days. Private, no sign-up.</p>
+      </div>
+      <div class="grid-3">
+        <a class="link-card" href="/tools/drinks-per-week-checker/"><h3>Drinks per week checker</h3><p>Compare your week with UK and US low-risk guidance and the 2-2-2 rule.</p><span class="go">Check my week →</span></a>
+        <a class="link-card" href="/tools/alcohol-savings-calculator/"><h3>Alcohol savings calculator</h3><p>Money and calories saved by drinking less, per week, month and year.</p><span class="go">Calculate →</span></a>
+        <a class="link-card" href="/tools/2-2-2-week-planner/"><h3>2-2-2 week planner</h3><p>Pick two non-consecutive days and get a plan you can copy.</p><span class="go">Plan my week →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="overline">From the blog</p>
+        <h2>Guides to drinking less.</h2>
+      </div>
+      <div class="grid-3">
+        {posts.map((p) => (
+          <a class="link-card" href={`/blog/${p.id}/`}><h3>{p.data.title}</h3><p>{p.data.description}</p><span class="go">Read →</span></a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="read faq">
+      <div class="section-head"><p class="overline">Questions</p><h2>Drinking less, answered.</h2></div>
+      {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <h2 class="display" style="font-size:clamp(44px,7vw,88px)">Your first clear day<br />starts today.</h2>
+      <p class="lead">Free on iPhone and Android.</p>
+      <AppButtons source="home-closing" />
+    </div>
+  </section>
+</BaseLayout>
