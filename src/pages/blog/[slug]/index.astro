@@ -1,0 +1,25 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import { site } from '../../../data/site';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', (p) => !p.data.draft);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const d = post.data;
+const article = {
+  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
+  datePublished: d.pubDate.toISOString(), dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
+  mainEntityOfPage: `${site.url}/blog/${post.id}/`, image: `${site.url}/og.png`,
+  author: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
+  publisher: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
+};
+---
+<ArticleLayout kind="blog" slug={post.id} title={`${d.title}`} description={d.description} h1={d.title} answer={d.answer}
+  pubDate={d.pubDate} updatedDate={d.updatedDate} faq={d.faq} extraLd={[article]}
+  cta={{ heading: 'Make it a system, not willpower', text: 'Two turns these ideas into a weekly plan you can keep: pick your days, log what happens, see your week at a glance. Free on iPhone and Android.' }}>
+  <Content />
+</ArticleLayout>

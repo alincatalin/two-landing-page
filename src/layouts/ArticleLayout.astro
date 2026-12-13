@@ -1,0 +1,67 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import AppButtons from '../components/AppButtons.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+import { site } from '../data/site';
+
+interface Props {
+  kind: 'blog' | 'tools';
+  slug: string;
+  title: string;
+  description: string;
+  h1: string;
+  answer: string;
+  answerLabel?: string;
+  pubDate?: Date;
+  updatedDate?: Date;
+  faq?: { q: string; a: string }[];
+  cta: { heading: string; text: string };
+  extraLd?: object[];
+}
+const { kind, slug, title, description, h1, answer, answerLabel = 'Short answer', pubDate, updatedDate, faq = [], cta, extraLd = [] } = Astro.props;
+const path = `/${kind}/${slug}/`;
+const url = `${site.url}${path}`;
+const fmt = (x: Date) => x.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+const crumbs = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+    { '@type': 'ListItem', position: 2, name: kind === 'blog' ? 'Blog' : 'Tools', item: `${site.url}/${kind}/` },
+    { '@type': 'ListItem', position: 3, name: h1, item: url },
+  ],
+};
+const ld: object[] = [crumbs, ...extraLd];
+if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+---
+<BaseLayout title={title} description={description} path={path} ogType={kind === 'blog' ? 'article' : 'website'} jsonLd={ld}
+  publishedTime={pubDate} modifiedTime={updatedDate ?? pubDate} stickyCta>
+  <div style="position:relative">
+    <main class="page-top">
+      <div class="read" style="position:relative">
+        <p class="crumbs"><a href="/">Home</a> / <a href={`/${kind}/`}>{kind === 'blog' ? 'Blog' : 'Tools'}</a></p>
+        <article class="sheet">
+          <h1>{h1}</h1>
+          {pubDate && (
+            <p class="meta">By the Two team · <time datetime={pubDate.toISOString()}>{fmt(pubDate)}</time>
+              {updatedDate && <> · Updated <time datetime={updatedDate.toISOString()}>{fmt(updatedDate)}</time></>}</p>
+          )}
+          <div class="answer"><div><small>{answerLabel}</small>{answer}</div></div>
+          <slot name="tool" />
+          <div class="prose" style="margin-top:28px"><slot /></div>
+          {faq.length > 0 && (
+            <section class="prose" aria-label="Frequently asked questions">
+              <h2>FAQ</h2>
+              {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+            </section>
+          )}
+          <aside class="cta-card" id="get-the-app">
+            <h2>{cta.heading}</h2>
+            <p>{cta.text}</p>
+            <AppButtons source={`${kind}-${slug}`.slice(0, 40)} />
+          </aside>
+          <Disclaimer />
+        </article>
+      </div>
+    </main>
+  </div>
+</BaseLayout>

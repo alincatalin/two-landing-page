@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Page not found" description="That page doesn't exist." path="/404.html" noindex>
+  <div style="position:relative">
+    <main class="page-top"><div class="read" style="text-align:center">
+      <h1 style="margin-top:20px">That page is not here.</h1>
+      <p class="lead" style="margin-top:12px">Try one of these instead.</p>
+      <div class="store-row" style="justify-content:center;margin-top:24px">
+        <a class="btn" href="/">Home</a><a class="btn btn-white" href="/tools/">Free tools</a><a class="btn btn-white" href="/blog/">Blog</a>
+      </div>
+    </div></main>
+  </div>
+</BaseLayout>
