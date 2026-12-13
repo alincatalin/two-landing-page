@@ -1,66 +1,116 @@
 ---
-title: "How to Drink Less Wine at Night: 5 Habits That Actually Work"
-description: "Want to drink less wine at night without giving it up? Five habits: set the number, measure the pour, move the bottle, change the ritual and plan your nights."
+title: "How to Drink Less Wine: 7 Habits for Wine Nights"
+description: "How to drink less wine without giving it up: smaller glasses, set wine nights, measured pours and a four-week plan. With NHS unit figures for every glass size."
 pubDate: 2026-12-12
-answer: "To drink less wine at night, decide your number before you pour, measure each glass, put the bottle away after the first pour, replace the wine ritual with something else and choose your wine nights in advance. Each habit is one change you can start tonight."
-tags: ["wine", "habits"]
+answer: "To drink less wine, decide your wine nights before the week starts, pour a measured 125 ml glass instead of a large one, keep the bottle out of reach, and swap the first glass of the evening for something else. Pre-decided limits and smaller pours cut more than willpower does."
+tags: ["wine", "drinking less", "habits"]
 faq:
-  - q: "How much wine is one drink?"
-    a: "In the UK, a 175 ml glass of 13% wine is about 2.3 units, according to the NHS. In the US, a standard drink is 5 oz of 12% wine. Strengths vary, so check the label and measure your pour."
-  - q: "Does lower-strength wine help me drink less?"
-    a: "It can, because each glass has fewer units. But only if the pour stays the same size. Check the ABV on the bottle and keep the count honest."
-  - q: "What if I finish the bottle?"
-    a: "Record the full amount, then plan the next wine night with a smaller number. One evening doesn't cancel your progress, and tracking it is how you spot patterns."
-  - q: "Do I have to give up wine entirely?"
-    a: "No. The aim is a limit you can keep. Many people keep wine in their week and set the number and the nights themselves."
+  - q: "How can I drink less wine at night?"
+    a: "Pick which nights are wine nights before the week starts, use a small glass, pour once and put the bottle away. Start the evening with a different drink so the first glass is not automatic."
+  - q: "How many units are in a glass of wine?"
+    a: "According to the NHS, a small 125 ml glass of 12% wine is 1.5 units, a standard 175 ml glass is 2.1 units and a large 250 ml glass is 3 units. A 750 ml bottle of 13.5% wine is 10 units."
+  - q: "Is a bottle of wine a week too much?"
+    a: "A 750 ml bottle of 13.5% wine is 10 units. The NHS advises no more than 14 units a week, spread over three or more days. A bottle a week is within that figure, but the guideline describes lower risk, not no risk."
+  - q: "Should I switch to low-alcohol wine?"
+    a: "It can help. The NHS lists lower-strength drinks as a way to cut down. A 175 ml glass of 9% wine has about 1.6 units, against 2.1 units at 12%. Count it honestly, though: lower strength is not zero."
+  - q: "What if I drink wine every night?"
+    a: "Start by adding drink-free nights rather than cutting every glass at once. If you drink heavily every day or feel unwell when you stop, speak to a doctor before cutting down, because stopping suddenly can be harmful."
 ---
-Wine is the drink most people pour without counting. A large glass at home can be more than one standard drink, and the bottle makes it easy to keep going. You don't need to give up wine to drink less of it. You need a few habits that take the decision out of the moment.
+Wine is the easiest drink to have more of than you meant. It comes in a bottle that is meant to be shared, glasses at home are often large, and a top-up doesn't feel like a new drink. If you want to drink less wine, the fix is rarely more willpower. It's changing the setup: the glass, the bottle, and which nights wine is on the table at all.
 
-## 1. Decide the number before you pour
+This guide covers seven habits, the unit figures for each glass size and a four-week plan.
 
-Pick a number while you are sober and not in the kitchen: one glass, or two. Say it out loud or write it on your phone. Our [2-2-2 rule](/blog/2-2-2-rule-explained/) is one way to set it: two drinks, on at most two days, never back to back.
+## How much alcohol is in a glass of wine?
 
-## 2. Measure the pour
+**A standard 175 ml glass of 12% wine is 2.1 units, and a large 250 ml glass is 3 units, according to the NHS.** A whole 750 ml bottle at 13.5% is 10 units. So two large glasses in an evening is 6 units: almost half of the NHS weekly figure of 14 units.
 
-Pours grow when they aren't measured. A generous glass can be two drinks in one. A 175 ml glass of 13% wine is about 2.3 units, which is more than a sixth of the [14-unit weekly guideline](/blog/how-many-drinks-per-week-is-moderate/) in the UK. Use a measuring jug once to learn what a glass looks like, then judge by eye.
+| Pour | Strength | UK units (NHS) |
+|---|---|---|
+| Small glass, 125 ml | 12% | 1.5 |
+| Standard glass, 175 ml | 12% | 2.1 |
+| Large glass, 250 ml | 12% | 3.0 |
+| Bottle, 750 ml | 13.5% | 10.0 |
 
-## 3. Put the bottle away after the first pour
+Many reds are 13.5 to 14.5%, which pushes every figure up. To work out your own bottle, multiply the volume in ml by the ABV and divide by 1,000. In the US, a standard drink is 5 fl oz of 12% wine, about 14 grams of alcohol, per the NIAAA. A 750 ml bottle at 12% is about five US standard drinks. [What is a standard drink?](/blog/what-is-a-standard-drink/) covers the conversions in more detail.
 
-The bottle on the table is an open invitation. Pour from the kitchen, then put the bottle in the fridge or somewhere out of sight. If you need a second glass, you have to get up and decide to. That small step is often enough.
+## Why is wine so easy to over-pour?
 
-## 4. Change the ritual, not just the drink
+**Wine is easy to over-pour because home glasses are big, the bottle is open on the table and top-ups don't feel like a new drink.** A 250 ml glass looks modest in a large bowl. Topping up halfway through hides how many glasses you've had. And an open bottle creates a reason to finish it.
 
-For many people, wine after work is about switching off, not about the taste. Find something that does the same job: a walk before the first drink, a shower, tea, sparkling water with lime in your wine glass, or a call with a friend. The ritual is what you'll miss, so keep it and swap the wine.
+That is why the habits below focus on the setup, not on resisting.
 
-## 5. Plan your wine nights
+## 7 habits to drink less wine
 
-Decide which nights you'll drink and which you won't, before the week starts. Two drinking days, with clear days between them, is easier to keep than a daily decision. Put the plan somewhere you see it, such as your fridge or your phone's home screen.
+### 1. Decide your wine nights in advance
 
-## Wine with dinner
+Choose which nights are wine nights before the week starts, for example Friday and Sunday. When Tuesday is already a clear night, a glass isn't a decision you have to make at 7 pm. The [2-2-2 rule](/blog/2-2-2-rule-explained/) gives you a simple limit: at most two drinks, on at most two days a week, never on consecutive days.
 
-A meal is the easiest place to pour without thinking. Decide before the food arrives how many glasses you'll have, then decide when the wine stops: when the plates are cleared, for example, or after the main course. Keep a glass of water beside your wine glass, and reach for it between glasses.
+### 2. Use a smaller glass and measure it once
 
-## A four-week plan
+Switch to a 125 ml pour. Measure it once with a measuring jug so you know where it reaches in your glass, then pour to that line. Many people find their "one glass" was really 250 ml.
 
-Change one habit a week, so the new routine has time to settle:
+### 3. Pour once, then put the bottle away
 
-1. **Week 1: measure.** Use a jug or the same glass every night, and log each pour.
-2. **Week 2: move the bottle.** Pour from the kitchen and put the bottle away after the first glass.
-3. **Week 3: swap the ritual.** Pick a replacement for your after-work glass and do it for at least five evenings.
-4. **Week 4: plan the week.** Choose your wine nights on Sunday and compare the result with your log.
+Pour your glass in the kitchen and put the bottle back in the fridge or cupboard. A bottle on the table invites top-ups. A bottle in another room means a second glass is a real choice.
+
+### 4. Don't top up a glass that isn't empty
+
+Finish one glass before pouring the next, so you can count. Topping up halfway is how two glasses become "about two" and then three.
+
+### 5. Replace the first glass of the evening
+
+The first glass is often about the end of the workday, not the wine. Start the evening with something else that marks the change: sparkling water with lime, alcohol-free wine, tea, a shower or a short walk. If you still want wine with dinner, have it then.
+
+### 6. Choose a lower-strength wine
+
+Lower-strength wine is on the NHS list of ways to cut down. A 175 ml glass of 9% wine is about 1.6 units, against 2.1 at 12%. It's a useful swap, but count it as a drink.
+
+### 7. Buy smaller bottles, or buy less
+
+If an opened bottle tends to get finished, buy half bottles or single-serve cans, or don't keep wine at home on clear nights. The NHS also suggests setting a budget for alcohol, and fewer bottles in the house makes that easy.
+
+## How can I enjoy wine with dinner but drink less?
+
+**Serve wine with the meal rather than before it, pour a small glass, and alternate it with water.** Wine before food is drunk faster. Wine with food is sipped. Put a glass of water next to the wine glass and drink from both. When the meal ends, so does the wine: clear the glasses with the plates.
+
+If you share a bottle with a partner, agree on how much each of you will have before you open it. That turns a shared bottle from a default into a plan.
+
+## A four-week plan to cut back on wine
+
+Change one thing a week. That is easier than changing everything on Monday and giving up by Thursday.
+
+| Week | Change | What to check on Sunday |
+|---|---|---|
+| 1 | Log every glass, with size, without changing anything | Your real weekly total in units or drinks |
+| 2 | Pick your wine nights; other nights are clear | How many nights stayed on plan |
+| 3 | Switch to a measured 125 ml pour | Total compared with week 1 |
+| 4 | Replace the first glass on wine nights | Which habits you want to keep |
+
+Week 1 matters most. Most people underestimate wine because they count glasses, not volume. [How to track your drinking](/blog/how-to-track-your-drinking/) shows what to log, and the [drinks per week checker](/tools/drinks-per-week-checker/) turns your week into a number.
+
+## What if I drink more than I planned?
+
+**Log it, don't make up for it, and go back to the plan the next day.** Skipping tomorrow's wine night to "earn back" the extra keeps you in a cycle of overdoing and compensating. One heavy night is information. Ask what happened: was it a shared bottle, a stressful day or no plan for dinner? Then change one thing.
+
+If it keeps happening, make the limit easier to keep: fewer wine nights, smaller bottles or no wine at home for a while.
 
 ## Track what you actually pour
 
-Most people underestimate their wine. Log each evening for two weeks and compare it with your plan. [How to track your drinking](/blog/how-to-track-your-drinking/) explains what to record, and the [drinks per week checker](/tools/drinks-per-week-checker/) shows where your week sits.
+Counting glasses hides the difference between 125 ml and 250 ml, which is double the alcohol. Note the size of each pour for a week or two. After that, the measured glass becomes your normal and tracking is a quick tally. Two lets you plan your wine nights for the week, log each drink as you have it and see the week at a glance.
 
-## When wine nights go over
+## When to get help
 
-If you go past your number, stop for the night: drink water, eat something and don't open another bottle. Log what happened, then set the next night's number a little lower. One evening over is information, not failure. If you keep going over, [how to stop at two drinks](/blog/how-to-stop-at-two-drinks/) has tactics for the third-glass moment.
+If you drink wine every day and feel anxious, shaky, sweaty or sick when you go without, don't stop suddenly. The NHS says stopping overnight could be harmful if you're physically dependent, and that you should get medical advice first. In the UK you can call Drinkline on 0300 123 1110.
+
+For a wider plan, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). To see how your week compares with guidelines, read [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
+
+**Try it:** map out your wine nights with the free [2-2-2 week planner](/tools/2-2-2-week-planner/).
 
 ## Sources
 
-- UK NHS, [Know your alcohol units](https://www.nhs.uk/oneyou/for-your-body/drink-less/know-your-alcohol-units/)
-- UK NHS, [Top tips to cut down on alcohol](https://www.nhs.uk/oneyou/for-your-body/drink-less/top-tips-to-cut-down-on-alcohol/)
-- US NIAAA, [Rethinking Drinking](https://www.niaaa.nih.gov/publications/rethinking-drinking)
+- NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): unit definition, weekly guideline and units per glass size
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): lower-strength drinks, budgets and drink-free days
+- NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and Drinkline
+- NIAAA, [What is a standard drink?](https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink): US standard drink sizes
 
 *General information, not medical advice. For advice about your own health, speak to a doctor.*

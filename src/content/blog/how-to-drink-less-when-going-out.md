@@ -1,83 +1,121 @@
 ---
-title: "How to Drink Less When Going Out: A Plan for Nights Out"
-description: "How to drink less on a night out without ruining it: set your limit before you leave, eat first, alternate with water, skip rounds and plan your exit time."
+title: "How to Drink Less When Going Out: A Night-Out Plan"
+description: "How to drink less on a night out at a pub or bar: set a number, skip rounds, pace drinks, pick what to order and get home safely. With a simple pacing plan."
 pubDate: 2026-12-12
-answer: "To drink less on a night out, set your limit before you leave, eat before and during, alternate each drink with water, skip rounds and decide your leaving time in advance. None of this requires saying no all night."
-tags: ["nights out", "social drinking"]
+answer: "To drink less when going out, pick your number and your leaving time before you go, eat first, start with a soft drink, stay out of rounds or buy a soft drink on your turn, alternate every alcoholic drink with water, and order lower-strength or smaller drinks. Deciding beforehand works better than deciding at the bar."
+tags: ["going out", "social", "drinking less"]
 faq:
-  - q: "How do I say no to a drink without a fuss?"
-    a: "Use a short, friendly line such as \"I'm good, thanks.\" You don't need to explain. If someone keeps pushing, say you're on a plan tonight."
-  - q: "Can I still enjoy a night out if I drink less?"
-    a: "Yes. Most nights out are about the people and the company. A set limit and a set leaving time let you relax, because you don't have to decide every drink."
-  - q: "What if I'm already past my limit?"
-    a: "Stop there for the night. Drink water, eat and don't add a round. Log the evening, then plan the next one. If you often go over, read how to stop at two drinks."
-  - q: "Should I tell my friends I'm cutting back?"
-    a: "It helps. One friend who knows your plan can cover a round, check in or leave with you. You don't have to announce it to the whole group."
+  - q: "How do I drink less on a night out?"
+    a: "Decide how many drinks you'll have and when you'll leave before you go out. Eat first, start with a non-alcoholic drink, alternate with water and avoid rounds. Telling one friend your plan makes it easier to keep."
+  - q: "How do I get out of buying rounds?"
+    a: "Buy your own drinks from the start, or join the round and order a soft drink for yourself when it's your turn. Saying 'I'm pacing myself, I'll get my own' early in the night avoids awkwardness later."
+  - q: "What can I order at a bar that isn't alcohol?"
+    a: "Alcohol-free beer, a soda and lime, a mocktail, tonic with bitters and lime, or a non-alcoholic spirit with a mixer. In a glass, most look like any other drink."
+  - q: "How do I say no when friends push drinks?"
+    a: "Keep it short: 'I'm good, thanks,' or 'I'm driving.' You don't owe a reason. Holding a drink, even water, stops most offers before they start."
+  - q: "Is it rude to leave a night out early?"
+    a: "No. Saying when you'll leave at the start of the night sets expectations, and leaving while it's still fun is easier than leaving after the next round."
 ---
-A night out is where most plans fall apart. Rounds arrive, the mood is high and the number you set at home stops mattering. The fix isn't willpower in the moment. It's a few decisions made before you leave, so the night runs on your plan.
+A night out has its own momentum. Rounds arrive before you've finished, someone suggests one more bar, and by 11 pm the plan you had at 6 pm is long gone. To drink less when going out, you need a plan that works with that momentum, not against it. This guide covers pubs, bars, after-work drinks and nights that run late.
 
-## 1. Set your number before you leave
+If your question is about office parties and family gatherings, see [how to drink less at holiday parties](/blog/how-to-drink-less-at-holiday-parties/), which covers hosts and party settings.
 
-Decide how many drinks you'll have and write it down or tell someone. Two is a common limit, and the [2-2-2 rule](/blog/2-2-2-rule-explained/) gives you a clear weekly frame for it. A number you choose at home is easier to keep than one you invent at the bar.
+## Why do nights out lead to drinking more?
 
-## 2. Eat before you go and while you're there
+**Nights out push drinking up because of rounds, long evenings, standing at the bar and decisions made after the first few drinks.** A round of six means six drinks at the pace of the fastest drinker. Bars make the next drink the easy option. And alcohol itself makes "just one more" sound reasonable. The fix is to make the key decisions before you go.
 
-Food slows the rate at which alcohol reaches you and makes it easier to pace yourself. It also gives your hands something to do. Eat something substantial before you leave, and order food, not another drink, when you're hungry.
+## 7 steps to drink less on a night out
 
-## 3. Alternate every drink with water
+### 1. Pick a number and a leaving time before you go
 
-Set a rule: one glass of water between each drink. Ask for it with your order so it arrives without fuss. This is the single habit that cuts most evenings' totals, and it works whether or not you're watching your count. [How to stop at two drinks](/blog/how-to-stop-at-two-drinks/) covers the same idea in more depth.
+Decide how many drinks you'll have and what time you'll head home. Write both in your phone. A number you can check beats "I'll take it easy". If you use the [2-2-2 rule](/blog/2-2-2-rule-explained/), the number is two, and the night out is one of your two drinking days.
 
-## 4. Skip the rounds
+### 2. Eat before you go out
 
-A round is the hardest habit to break, because it's social. Pay for your own drinks, or agree with your group that everyone buys their own. If you do join a round, drink what you bought and stop there.
+Going out hungry makes the first drinks go down faster. The NHS lists eating first as one of its tips for cutting down. A proper meal before you go also removes the "let's get food and another drink" detour later.
 
-## 5. Choose drinks you actually want
+### 3. Start with a soft drink
 
-A spritz, a lower-strength beer or a mocktail you like can be more satisfying than a drink you're only having because it's in front of you. Ordering something you enjoy makes the limit feel like a choice rather than a sacrifice.
+The first drink sets your pace. Order something without alcohol first, then decide on the next one. You'll arrive at your first alcoholic drink calmer and less thirsty.
 
-## 6. Have a line ready
+### 4. Stay out of rounds, or change your turn
 
-Keep one short sentence for when someone offers you a drink: "I'm good, thanks." If you need more, "I'm on a plan tonight" usually ends the conversation. You don't need a reason, and you don't need to explain your plan.
+Rounds are the biggest reason people drink more than they planned. You have three options:
 
-## 7. Set your leaving time before you arrive
+- **Buy your own drinks** and say so early: "I'm pacing myself tonight, I'll get my own."
+- **Join the round and order a soft drink** for yourself on your turn.
+- **Join a smaller round** with one or two people who drink at your pace.
 
-Late nights are when drinking goes up. Pick a leaving time and arrange your way home before you go, so leaving is a decision you already made. Telling a friend your leaving time makes it easier to stick to.
+### 5. Alternate every drink with water
 
-## Before the night: choose the venue and the plan
+One alcoholic drink, then water or a soft drink. It roughly halves your pace and keeps a drink in your hand, which stops most offers.
 
-Where you go matters. A bar with good non-alcoholic options, or a restaurant with food, makes pacing easier than a crowded standing-only room. Agree the plan with the people you're going with, including when you'll move on and when you'll leave.
+### 6. Order smaller or lower-strength drinks
 
-## A simple pacing schedule
+A half pint instead of a pint. A single instead of a double. A lower-strength beer instead of a strong craft one. The NHS suggests both smaller and lower-strength drinks. A pint of 5.2% beer is 3 units, while a pint of 3.6% is 2 units.
 
-Plans are easier to follow when they have a shape. One version that works for many people:
+### 7. Leave when you said you would
 
-- **First hour:** one drink, and a glass of water with it.
-- **Middle of the night:** water between each drink, and food if you're hungry.
-- **Last hour:** stop ordering, and move towards your leaving time.
+Leaving at your planned time is easier than leaving after the next round. Tell one friend when you're going so it isn't a surprise.
 
-Adjust the numbers to match your limit. What matters is that the schedule is set before the first round.
+## What should I order at a bar instead of alcohol?
 
-## Good options at the bar
+**Order alcohol-free beer, soda and lime, a mocktail, tonic with bitters, or a non-alcoholic spirit and mixer.** In a glass they look like any other drink, and most bars now stock at least one alcohol-free beer.
 
-Ask what's on the menu without alcohol before you order. Many bars make a good mocktail, and some carry alcohol-free beer or wine. Sparkling water with lime or a tonic with a squeeze of fruit is a drink you can order all night without anyone thinking about it.
+| Instead of | Try | Why it helps |
+|---|---|---|
+| Pint of lager | Alcohol-free beer or a half | Same glass and ritual |
+| Gin and tonic | Alcohol-free spirit and tonic, or tonic and lime | Looks the same |
+| Glass of wine | Spritzer, or sparkling water with fruit | Longer drink, less alcohol |
+| Cocktail | Mocktail from the menu | Still feels like a treat |
+| Shot | Skip it, or a soft drink in a shot glass | Shots speed up the night |
 
-## Getting home
+## A simple pacing plan for a four-hour night
 
-Decide how you'll get home before you leave, and check the times. If you're driving, the safe choice is no alcohol at all. Booking a ride in advance is easier than finding one at 1 am.
+| Time | Drink |
+|---|---|
+| 7:00 | Soft drink |
+| 7:45 | First alcoholic drink |
+| 8:30 | Water or soft drink |
+| 9:15 | Second alcoholic drink |
+| 10:00 | Water or soft drink |
+| 10:45 | Head home |
 
-## What if you go over?
+That's two drinks in four hours, and you are never without a glass in your hand.
 
-Don't try to make up for it by drinking less for the rest of the night, or by drinking more to feel better about it. Stop for the evening, drink water and go home. Then write down what happened and what triggered it. Next time, change one thing: the leaving time, the first drink or who you go with.
+## What do I say when people push drinks?
 
-## Track it afterwards
+**Keep it short and friendly: "I'm good, thanks," "I'm pacing myself," or "I've got an early start."** You don't owe anyone a reason. Most people stop asking after one clear answer. If someone keeps pushing, a change of subject or a trip to the bar for your own drink usually ends it.
 
-A quick log the next morning shows whether your plan is working. [How to track your drinking](/blog/how-to-track-your-drinking/) explains what to record. Use the [alcohol savings calculator](/tools/alcohol-savings-calculator/) if you want to see what fewer nights out add up to.
+[How to stop at two drinks](/blog/how-to-stop-at-two-drinks/) has more scripts for the moment someone offers a third.
+
+## After-work drinks, dates and late nights
+
+- **After-work drinks:** arrive later and leave earlier. Joining for one drink is still joining.
+- **Dates:** suggest a place with good food or an activity, so the drinks aren't the whole evening.
+- **Clubs and late nights:** set your number before you leave the first venue. Moving venues is when plans reset.
+
+## Getting home safely
+
+**Plan how you'll get home before you go out, and never drive after drinking.** Book a taxi, check the last train or agree a designated driver in advance. No tip in this article makes it safe to drive after drinking.
+
+## What if I drink more than I planned?
+
+**Log what you drank, don't make up for it the next day, and change one thing before your next night out.** Was it the rounds, a venue change or no food? Ending up over your number once doesn't undo the weeks you stayed on plan. Two lets you log each drink, see the night in your week and plan your next night out ahead of time.
+
+## When to get help
+
+If you can't keep to the limits you set, or you feel anxious, shaky or unwell when you go without alcohol, speak to a doctor. Stopping suddenly after heavy drinking can be harmful. In the UK you can call Drinkline on 0300 123 1110.
+
+For the full picture, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). To count your drinks honestly, read [what is a standard drink](/blog/what-is-a-standard-drink/).
+
+**Try it:** see what your nights out cost with the free [alcohol savings calculator](/tools/alcohol-savings-calculator/).
 
 ## Sources
 
-- UK NHS, [Top tips to cut down on alcohol](https://www.nhs.uk/oneyou/for-your-body/drink-less/top-tips-to-cut-down-on-alcohol/)
-- UK NHS, [Know your alcohol units](https://www.nhs.uk/oneyou/for-your-body/drink-less/know-your-alcohol-units/)
-- US NIAAA, [Rethinking Drinking](https://www.niaaa.nih.gov/publications/rethinking-drinking)
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): eat first, smaller and lower-strength drinks, let others know
+- NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): units in beer and wine
+- NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and Drinkline
+- NIAAA, [What is a standard drink?](https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink): US standard drink sizes
 
 *General information, not medical advice. For advice about your own health, speak to a doctor.*
