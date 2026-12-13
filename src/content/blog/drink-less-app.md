@@ -1,83 +1,108 @@
 ---
-title: "Drink Less App: What to Look for and How Two Helps"
-description: "What a drink less app should do, the features to check before you download one, and how Two helps you plan drinking days, log drinks and review your week."
+title: "Drink Less App: What to Look For (and How Two Works)"
+description: "What a good drink less app should do, a checklist to compare apps before you download, and how Two helps you plan drink days, log drinks and handle cravings."
 pubDate: 2026-12-12
-answer: "A good drink less app helps you set a limit you can see, log drinks quickly, plan your drinking days and review your week honestly. Two does this with a weekly plan built on the 2-2-2 rule, a drink log, a weekly view and resets for alcohol-free stretches."
-tags: ["app", "tracking"]
+answer: "A good drink less app makes your limit visible, lets you log a drink in seconds, helps you choose drinking days in advance, gives you something to do when a craving hits, and shows your week honestly without shaming you. Two is built around those five jobs, using the 2-2-2 rule as its weekly plan."
+tags: ["app", "tracking", "drinking less"]
 faq:
-  - q: "What is the best drink less app?"
-    a: "The best app is the one you'll open every day. Check it against the list in this guide: a visible limit, quick logging, planned drinking days and an honest weekly review. Two is built around that list."
-  - q: "Does a drink less app work on its own?"
-    a: "Apps help most when you use them to plan. Set your days before the week starts, log as you go and review on a fixed day, such as Sunday. The habit makes the change; the app is the reminder."
+  - q: "What should a drink less app do?"
+    a: "Five things: show your limit, make logging quick, help you plan drinking days before the week starts, support you in the moment a craving hits, and show a clear weekly review. Everything else is optional."
+  - q: "Is there a free drink less app?"
+    a: "Yes. Several are free to download, including Two, which is free on iPhone and Android. Check what the free version includes: logging and a weekly plan matter most. Two's structured Programs are part of Two Pro."
+  - q: "Do drink tracking apps actually help?"
+    a: "Tracking turns a vague feeling into a number you can act on, and making a plan is the first of the NHS tips for cutting down. An app helps most when you use it to plan ahead, not only to record."
   - q: "Can I use Two for Dry January?"
-    a: "Yes. Two's Programs include a dry month and a reset after a heavy patch. You can also run the 2-2-2 plan alongside a dry month, then carry on after January."
+    a: "Yes. Two's Programs include a dry month and a reset after a heavy patch. After January, switch to a weekly plan with chosen drink days."
   - q: "Does Two give medical advice?"
-    a: "No. Two is a planning and tracking tool. It doesn't diagnose or treat alcohol problems. If your drinking is causing harm, speak to a doctor."
+    a: "No. Two is a planning and tracking tool. It doesn't diagnose or treat alcohol problems. If drinking is harming you, or you feel unwell when you cut back, speak to a doctor."
 ---
-Most people who try to drink less don't need more willpower. They need to see their drinking clearly and make a plan they can check each week. A drink less app can do that, but only if it's built around the right things. This guide sets out what to look for, then shows how Two approaches it.
+Most people who want to drink less don't need more willpower. They need to see what they actually drink and have a plan they can check. A drink less app can do both, but many are built for something else: counting sober days for people who have quit, or logging drinks with no plan behind them.
 
-## What a drink less app should do
+This guide covers what a drink less app should do, a checklist for comparing apps, and how Two approaches each part.
 
-1. **Show a limit you can see.** Your daily and weekly limits should be on screen, not buried in settings.
-2. **Make logging quick.** If it takes a minute to record a drink, you'll stop logging by Thursday.
-3. **Plan the days, not just the totals.** Choosing which days you'll drink is easier to keep than counting drinks at 11 pm.
-4. **Review without guilt.** A weekly view should show what happened and what to change, not a streak you can break.
-5. **Support alcohol-free stretches.** Dry months and resets are common, and the app should make them easy to run.
+## What does a drink less app do?
 
-## Features to check before you download
+**A drink less app helps you set a limit, record what you drink and plan ahead, so cutting back runs on a system instead of willpower.** The best ones focus on moderation: drinking less on purpose, rather than all or nothing. They turn "I should drink less" into a plan for the week and a record of how it went.
 
-- Does it count standard drinks, or only glasses? Glasses are easy to under-count.
-- Can you set a limit for each week, or only for each day?
-- Does it show the week at a glance?
-- What personal data does it ask for, and do you need all of it?
-- Does it make a plan you can change, or does it lock you into one?
+## 5 things a good drink less app should do
+
+### 1. Make your limit visible
+
+Your limit for the day and the week should be on the main screen, not in settings. If you have to look for your limit, you won't check it at 9 pm.
+
+### 2. Make logging take seconds
+
+If logging a drink takes a minute, you'll stop by Thursday. Look for one or two taps per drink, and the option to log afterwards when you forget.
+
+### 3. Plan drink days, not just totals
+
+Choosing which days you'll drink, before the week starts, is easier than counting drinks in the moment. Planning ahead is the first tip on the NHS list for cutting down: "Make a plan."
+
+### 4. Help in the moment a craving hits
+
+Most apps are useful before and after drinking. The hardest moment is the one in between, when you want a drink you didn't plan. A good app gives you something to do right then.
+
+### 5. Review the week without shame
+
+A weekly view should show what happened and what to change. A single missed day shouldn't wipe out your progress or make you feel you've failed.
+
+## Checklist: how to compare drink less apps
+
+| Question | Why it matters |
+|---|---|
+| Is it built for drinking less, or only for quitting? | Sober-day counters reset to zero after one drink |
+| Can you plan which days you'll drink? | Planned days are easier to keep than daily totals |
+| How many taps to log a drink? | Slow logging means gaps in your record |
+| Is there help for cravings? | The moment of decision is when plans fail |
+| Does the weekly review show patterns? | You need to see what to change |
+| What's free, and what's paid? | Check the core features are in the free version |
+| What personal data does it ask for? | You shouldn't need to share more than you want |
 
 ## How Two works
 
-- **Plan.** Each week, pick your drinking days in advance using the [2-2-2 rule](/blog/2-2-2-rule-explained/): at most two drinks, on at most two days, never back to back.
-- **Log.** Record each drink as it happens, so the week reflects what you actually did.
-- **Review.** See your week at a glance and count the weeks you stayed on plan.
-- **Reset.** Run an alcohol-free stretch when you want one. Two's reset defaults to 14 days, and the app allows up to 90.
+Two is a drink less app built on one weekly framework, the [2-2-2 rule](/blog/2-2-2-rule-explained/): at most two drinks on a drinking day, at most two drinking days a week, and never two days in a row.
 
-Two is for people who want to drink less without quitting. It isn't a medical service, and it doesn't promise health outcomes. The aim is a plan you can keep and a record you can trust.
+- **Pick your two.** At the start of the week you choose your drink days. Everything else is clear. Days that would break the rule, such as the day after a drink day, stay locked, with the reason shown.
+- **Log as you go.** Record each drink on the day. The day shows your count against the plan.
+- **Feeling a pull.** When you want a drink you didn't plan, Two gives you a short breathing exercise and a plan B for common triggers, such as social pressure, stress or an end-of-day habit. If you still want one, you log it, no drama.
+- **See your week.** Your week and month show at a glance, with a count of weeks on plan.
+- **Programs.** For the stretches you want more structure, like a dry month or a reset after a heavy patch. Programs are part of Two Pro.
+- **Reminders.** Optional reminders keep the plan in front of you.
 
-## Who it's for
+Two is free to download on iPhone and Android. It isn't a medical service and doesn't promise health outcomes. The aim is a plan you can keep and a record you can trust.
 
-- People who want to cut back but don't want to label themselves.
-- People planning a [Dry January](/blog/dry-january-vs-moderation/) or another dry stretch who want a plan for afterwards.
-- People who want to check their habits against official guidance.
+## Who is a drink less app for?
+
+**A drink less app suits people who want to cut back without quitting, people planning a dry month, and anyone who wants to see their real drinking.** It is less suited to people who are physically dependent on alcohol. They need medical support first, not an app.
 
 ## Common mistakes with drink tracking
 
-- **Logging only the good nights.** A record with gaps can't show you a pattern. Log the nights you'd rather forget too.
-- **Counting glasses, not drinks.** A large glass of wine or a strong beer can be more than one drink. Count standard drinks.
-- **Setting the limit too high.** Start with the number you could keep for a month, not the number you'd like to be at by spring.
-- **Deleting entries to fix the total.** The total is only useful if it's honest. Edit the plan, not the record.
+- **Logging only the good nights.** A record with gaps can't show a pattern. Log the nights you'd rather forget too.
+- **Counting glasses, not drinks.** A large glass of wine can be 3 UK units. [What is a standard drink?](/blog/what-is-a-standard-drink/) explains how to count honestly.
+- **Setting a limit you can't keep.** Start with a number you could hold for a month.
+- **Editing the past to fix the total.** Change the plan, not the record.
 
-## Your first week
+## Your first week with any drink less app
 
-1. **Before Sunday:** pick two or three drinking days and write them down.
-2. **Monday to Saturday:** log each drink on the day it happens, even if it's small.
-3. **Sunday:** review the week, count how many days went to plan, and choose one change for next week.
+1. **Before Monday:** pick two or three drink days and enter them.
+2. **Every day:** log each drink on the day, even if it's small.
+3. **On Sunday:** count how many days went to plan, and choose one change for next week.
 
-Three weeks of this routine usually tells you more than a month of guessing. Use the record to decide what to keep, not to judge yourself.
+Three weeks of this tells you more than a month of guessing. [How to track your drinking](/blog/how-to-track-your-drinking/) covers what to log and how to read it.
 
-## Using any app well
+## When an app isn't enough
 
-Whichever app you choose, the routine matters more than the features:
+If you try to cut down and can't, or you feel anxious, shaky or sick when you go without, speak to a doctor. The NHS says stopping suddenly can be harmful if you're physically dependent. In the UK, Drinkline is on 0300 123 1110.
 
-1. Set your drinking days on the same day every week.
-2. Log drinks on the day they happen, not from memory.
-3. Review on one fixed evening, and change one thing at a time.
+For the habits behind any app, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). To see what a moderate week looks like, read [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
 
-For the habits behind the routine, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). To see what a moderate week looks like, read [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
-
-**Try it:** plan your first week with the free [2-2-2 week planner](/tools/2-2-2-week-planner/), then set it up in the Two app.
+**Try it:** plan your first week with the free [2-2-2 week planner](/tools/2-2-2-week-planner/), then set it up in Two.
 
 ## Sources
 
-- UK NHS, [Know your alcohol units](https://www.nhs.uk/oneyou/for-your-body/drink-less/know-your-alcohol-units/)
-- UK NHS, [Drink less](https://www.nhs.uk/better-health/drink-less/)
-- US NIAAA, [Rethinking Drinking](https://www.niaaa.nih.gov/publications/rethinking-drinking)
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): make a plan, take a break, drink-free days
+- NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): units per drink and the weekly guideline
+- NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and Drinkline
+- NIAAA, [What is a standard drink?](https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink): US standard drink sizes
 
 *General information, not medical advice. For advice about your own health, speak to a doctor.*
