@@ -1,0 +1,61 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import { site } from '../../../data/site';
+const faq = [
+  { q: 'How are calories calculated?', a: 'We use typical values per standard drink: beer 150 kcal (12 oz), wine 125 kcal (5 oz), spirits 100 kcal (1.5 oz neat) and mixed drinks about 200 kcal. Real values vary a lot by brand, strength and mixers.' },
+  { q: 'What does the 2-2-2 rule target mean?', a: 'The 2-2-2 rule allows up to 2 drinks on at most 2 non-consecutive days a week, so 4 drinks a week at most. The target field defaults to 4.' },
+  { q: 'Does this include drinks at bars and restaurants?', a: 'Yes, if you enter your average price per drink including bar and restaurant prices. A blended average is fine.' },
+];
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Alcohol savings calculator', url: `${site.url}/tools/alcohol-savings-calculator/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } };
+---
+<ArticleLayout kind="tools" slug="alcohol-savings-calculator"
+  title="Alcohol Savings Calculator: Money and Calories Saved"
+  description="See how much money and how many calories you save by drinking less alcohol, per week, month and year. Compare your habit with the 2-2-2 rule."
+  h1="Alcohol savings calculator" answerLabel="What this does"
+  answer="Enter what you drink now and what a drink costs. See how much money and how many calories you would save per week, month and year by cutting back."
+  faq={faq} extraLd={[app]}
+  cta={{ heading: 'Make the savings real', text: 'Two tracks your drink days and clear days so the savings actually happen. Free on iPhone and Android.' }}>
+  <div slot="tool" class="tool" style="margin-top:24px">
+    <div class="row-2">
+      <div class="field"><label for="now">Drinks per week now</label><input id="now" type="number" min="0" max="100" value="10" inputmode="numeric" /></div>
+      <div class="field"><label for="target">Drinks per week target</label><input id="target" type="number" min="0" max="100" value="4" inputmode="numeric" /></div>
+    </div>
+    <div class="row-2">
+      <div class="field"><label for="price">Average price per drink</label><input id="price" type="number" min="0" step="0.5" value="8" inputmode="decimal" /></div>
+      <div class="field"><label for="cur">Currency</label><select id="cur"><option>$</option><option>£</option><option>€</option></select></div>
+    </div>
+    <div class="field"><label for="kind">What you mostly drink</label>
+      <select id="kind"><option value="150">Beer (12 oz / 355 ml)</option><option value="125" selected>Wine (5 oz / 150 ml)</option><option value="100">Spirits, neat (1.5 oz / 45 ml)</option><option value="200">Mixed drinks / cocktails</option></select></div>
+    <button class="btn" id="go" type="button">Calculate savings</button>
+    <div class="result" id="result" aria-live="polite">
+      <div class="big ok" id="year"></div>
+      <p id="summary" class="muted" style="margin-top:6px;font-weight:600"></p>
+      <div class="stats">
+        <div><b id="week"></b><span>saved per week</span></div>
+        <div><b id="month"></b><span>saved per month</span></div>
+        <div><b id="kcal"></b><span>fewer calories per year</span></div>
+      </div>
+    </div>
+    <p class="note">Estimates. Calories are typical values and vary by drink. Runs in your browser; nothing is saved.</p>
+  </div>
+
+  <h2>How it is calculated</h2>
+  <p>Savings = (drinks now − target drinks) × price per drink, scaled to a month (× 52 ÷ 12) and a year (× 52). Calories use a typical value for the drink you choose.</p>
+  <p>Money is the easiest motivation to measure. For a plan that sticks, see <a href="/blog/how-to-drink-less-alcohol/">how to drink less</a> and the <a href="/blog/2-2-2-rule-explained/">2-2-2 rule</a>.</p>
+
+  <script is:inline>
+    var $ = function (id) { return document.getElementById(id); };
+    $('go').addEventListener('click', function () {
+      var now = Math.max(0, +$('now').value || 0), target = Math.max(0, +$('target').value || 0);
+      var price = Math.max(0, +$('price').value || 0), kcal = +$('kind').value, c = $('cur').value;
+      var cut = Math.max(0, now - target), week = cut * price;
+      var fmt = function (n) { return c + Math.round(n).toLocaleString('en-US'); };
+      $('year').textContent = fmt(week * 52) + ' a year';
+      $('summary').textContent = cut === 0 ? 'Your target is not lower than your current habit, so there is nothing to save yet.' : 'Cutting ' + cut + ' drink' + (cut === 1 ? '' : 's') + ' a week.';
+      $('week').textContent = fmt(week); $('month').textContent = fmt(week * 52 / 12);
+      $('kcal').textContent = Math.round(cut * kcal * 52).toLocaleString('en-US');
+      $('result').classList.add('show');
+      if (window.mixpanel && mixpanel.track) mixpanel.track('tool_used', { tool: 'alcohol-savings-calculator', cut: cut });
+    });
+  </script>
+</ArticleLayout>
