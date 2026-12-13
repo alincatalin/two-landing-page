@@ -1,61 +1,122 @@
 ---
-title: "The 2-2-2 Rule: A Simple Framework for Drinking Less"
-description: "The 2-2-2 rule explained: at most 2 drinks a day, on at most 2 days a week, never back to back. With a sample week and the reasoning."
+title: "The 2-2-2 Rule for Alcohol: What It Is and How to Use It"
+description: "The 2-2-2 rule for alcohol: at most 2 drinks a day, on at most 2 days a week, never 2 days in a row. How it works, sample weeks and how it compares with guidelines."
 pubDate: 2026-12-11
-answer: "The 2-2-2 rule is a moderation framework with three limits: at most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row."
-tags: ["framework", "moderation"]
+updatedDate: 2026-12-13
+answer: "The 2-2-2 rule for alcohol is a moderation framework with three limits: at most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row. That caps a week at 4 drinks with at least 5 alcohol-free days. Two created the rule as the weekly plan behind its app."
+tags: ["2-2-2 rule", "framework", "moderation"]
 faq:
-  - q: "What is the 2-2-2 rule for drinking?"
-    a: "It's three limits: 2 drinks maximum on a drinking day, 2 drinking days per week at most, and never 2 consecutive drinking days."
+  - q: "What is the 2-2-2 rule for alcohol?"
+    a: "It's three limits: no more than 2 drinks on a drinking day, no more than 2 drinking days a week, and never 2 drinking days back to back. A week on the rule has at most 4 drinks and at least 5 alcohol-free days."
+  - q: "Who came up with the 2-2-2 rule for drinking?"
+    a: "The 2-2-2 rule for alcohol was created by Two, a drink less app, as a simple weekly plan for moderation. It is a behavioural framework, not an official health guideline."
+  - q: "How does the 2-2-2 rule compare with the NHS guideline?"
+    a: "The NHS advises no more than 14 units a week, spread over three or more days. Four US standard drinks are about 7 UK units, so a week on the 2-2-2 rule sits well below the NHS figure. Count real pours, though: a large glass of wine is 3 units on its own."
+  - q: "What counts as one drink on the 2-2-2 rule?"
+    a: "One standard drink: about 14 grams of alcohol in the US, such as a 12 oz beer at 5%, 5 oz of wine at 12% or 1.5 oz of 40% spirits. A large glass of wine or a strong pint can count as two."
+  - q: "Can I save my drinks for one night?"
+    a: "No. The limit is 2 per drinking day, not 4 per week. Saving drinks for one night turns a moderate week into a heavy night, which the rule is designed to prevent."
   - q: "Is the 2-2-2 rule medical advice?"
-    a: "No. It's a behavioural framework that makes moderation concrete. Health authorities publish their own low-risk guidance, and anyone who drinks heavily should speak to a doctor."
-  - q: "How do I track the 2-2-2 rule?"
-    a: "Plan your two drinking days each Sunday, log each day, and check your week at a glance. The Two app does this for you."
+    a: "No. It's a behavioural framework that makes moderation concrete. It doesn't make any level of drinking safe. If you drink heavily or daily, speak to a doctor before cutting down."
 ---
-"Drink less" is not a plan. It can't be checked, so it can't be kept. The **2-2-2 rule** turns it into three limits you can verify at a glance.
+"Drink less" is not a plan. You can't check it, so you can't keep it. The **2-2-2 rule** turns it into three numbers you can verify at a glance, every day of the week.
+
+## What is the 2-2-2 rule for alcohol?
+
+**The 2-2-2 rule is a moderation framework: at most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row.** Follow all three and your week has at most 4 drinks and at least 5 alcohol-free days. You choose which days, and you choose them before the week starts.
+
+## Where did the 2-2-2 rule come from?
+
+**Two created the 2-2-2 rule as the weekly plan at the heart of its drink less app.** We wanted a rule that people who don't want to quit could remember without an app, check without maths and keep on a normal week with a social life. Each "2" covers a different way drinking creeps up: how much in one sitting, how often, and how many days in a row.
+
+The rule is a behavioural tool. It isn't an official guideline, and it doesn't make any amount of alcohol safe. Health authorities publish their own lower-risk advice, which we compare below.
 
 ## The three rules
 
-### 1. 2 drinks max on a drinking day
-Your ceiling. Enough to enjoy an evening, not enough to lose the thread. Two is a limit, not a target.
+### 1. At most 2 drinks on a drinking day
 
-### 2. 2 drinking days a week, at most
-You choose which days, and you choose them in advance. The other days are clear.
+Two is a ceiling, not a target. It's enough to enjoy an evening and few enough to stay in charge of the next decision. "Drink" means a standard drink, not a glass, so a large glass of wine can count as two. [What is a standard drink?](/blog/what-is-a-standard-drink/) explains how to count.
 
-### 3. Never 2 in a row
-No consecutive drinking days. A clear day between them breaks the habit loop and stops momentum building.
+### 2. At most 2 drinking days a week
 
-## Why it works
+You pick the days in advance, for example Friday and Sunday. The other five are clear. Because the days are decided, a Tuesday drink stops being a negotiation.
 
-- **Specific.** Every rule is a number you can check.
-- **Decided in advance.** You're not negotiating with yourself at 9 pm.
-- **Forgiving.** You still drink; there's no all-or-nothing cliff to fall off. A planned drink is on plan, not a failure.
-- **Identity-building.** Weeks on plan add up, and "I'm someone who sticks to my plan" starts to feel true.
+### 3. Never 2 drinking days in a row
 
-## A sample week
+At least one clear day between drinking days. This stops a weekend from becoming Friday, Saturday and Sunday, and it breaks the daily habit loop. Remember the week wraps around: Sunday and Monday count as back to back.
 
-| Day | Plan |
-|---|---|
-| Mon, Tue, Wed | Clear |
-| Thu | Clear |
-| Fri | Up to 2 drinks |
-| Sat | Clear (never back to back) |
-| Sun | Up to 2 drinks, then plan next week |
+## What does a week on the 2-2-2 rule look like?
 
-Choose whichever two non-consecutive days suit your life. Careful with Sunday and Monday: the week repeats, so that pair is back to back.
+There are 14 ways to choose two days in a week that aren't back to back. Here are three common ones.
 
-## Optional: a short reset
+| Day | Weekend-focused | Midweek and weekend | Flexible |
+|---|---|---|---|
+| Mon | Clear | Clear | Clear |
+| Tue | Clear | Clear | Up to 2 |
+| Wed | Clear | Up to 2 | Clear |
+| Thu | Clear | Clear | Clear |
+| Fri | Up to 2 | Clear | Clear |
+| Sat | Clear | Up to 2 | Up to 2 |
+| Sun | Up to 2 | Clear | Clear |
 
-Some people add an alcohol-free stretch (for example two weeks) a few times a year to recalibrate their baseline. It's optional, and a good fit for [Dry January](/blog/dry-january-vs-moderation/).
+Choose the pair that fits your plans that week. A wedding on Saturday? Make Saturday a drink day and pick Wednesday or Thursday for the other one. The free [2-2-2 week planner](/tools/2-2-2-week-planner/) checks your pair for you.
 
-## Compared with official guidelines
+## How does the 2-2-2 rule compare with official guidelines?
 
-The rule is a behavioural tool, not a health guideline. Public-health bodies publish their own low-risk limits, which vary by country. See [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
+**A week on the 2-2-2 rule is well below the NHS weekly figure.** The NHS advises men and women not to drink more than 14 units a week on a regular basis, spread over three or more days, and suggests several drink-free days if you want to cut down. A US standard drink holds about 14 grams of alcohol, and a UK unit is 8 grams, so four standard drinks are about 7 units.
 
-## Making it stick
+| | 2-2-2 rule | NHS lower-risk guideline |
+|---|---|---|
+| Weekly maximum | 4 standard drinks (about 7 UK units) | 14 units |
+| Drinking days | At most 2, never consecutive | Spread over 3 or more days if you drink 14 units |
+| Drink-free days | At least 5 | "Several" if you want to cut down |
+| Purpose | A plan to drink less | A lower-risk limit, not a safe level |
 
-The rule works best when it's visible. Two shows your week at a glance, reminds you to plan on Sundays, and counts your weeks on plan.
+The comparison only holds if you count honestly. A large 250 ml glass of 12% wine is 3 units, and a pint of 5.2% beer is 3 units, according to the NHS. Two of those on each drinking day would be 12 units, close to the NHS figure. For other countries' guidelines, see [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
 
-Stopping suddenly after heavy or daily drinking can be dangerous: talk to a doctor first.
+## Why does the 2-2-2 rule work?
 
-**Try it:** build your own week with the free [2-2-2 week planner](/tools/2-2-2-week-planner/).
+**It works because every limit is a number you decide in advance and can check, instead of a judgement made after a few drinks.**
+
+- **Specific.** "Two drinks, two days, never in a row" is checkable. "Not too much" isn't.
+- **Decided in advance.** You set your days on Sunday, not at 9 pm on Thursday.
+- **Forgiving.** You still drink. There's no all-or-nothing cliff, and a planned drink is on plan, not a lapse.
+- **Hard to stretch.** The back-to-back rule stops the most common creep: one drinking day turning into three.
+- **Builds a record.** Weeks on plan add up, and "I keep to my plan" starts to feel true.
+
+## How to start the 2-2-2 rule this week
+
+1. **Pick your two days** on Sunday evening. Make sure they aren't next to each other, including across Sunday and Monday.
+2. **Decide what your two drinks will be.** Choose drinks you'll enjoy, in a measured size.
+3. **Plan the clear days.** Have something you like to drink instead on evenings you'd usually drink.
+4. **Log as you go.** Note each drink on the day, including size.
+5. **Review on Sunday.** Count the days on plan and pick next week's two.
+
+[How to stop at two drinks](/blog/how-to-stop-at-two-drinks/) covers the hardest part: the moment someone offers a third.
+
+## What if I break the 2-2-2 rule?
+
+**Log what happened, don't compensate, and go back to the plan the next day.** One week over the line doesn't undo the weeks on plan. Look for the cause: a party, a stressful day, a drink day that wasn't planned. Then change one thing next week, such as moving a drink day to the night of the event.
+
+If you keep breaking it, the rule may not suit where you are right now. An alcohol-free break, such as a 30-day challenge, can reset your baseline before you go back to the rule. [Dry January vs. moderation](/blog/dry-january-vs-moderation/) compares the two approaches.
+
+## Who is the 2-2-2 rule for?
+
+**It suits people who want to drink less without quitting and who like clear rules.** It's not a treatment plan. If you drink heavily or every day, or feel anxious, shaky or unwell when you go without, don't cut down suddenly. The NHS says stopping overnight could be harmful if you're physically dependent, so speak to a doctor first. In the UK, Drinkline is on 0300 123 1110.
+
+## Making the 2-2-2 rule stick with Two
+
+The rule works best when you can see it. In Two you pick your two drink days at the start of the week; days that would break the rule stay locked, with the reason shown. You log drinks as you go, see your week at a glance and count your weeks on plan. When you want a drink you didn't plan, "Feeling a pull" walks you through a short breathing exercise and a plan B.
+
+For more ways to cut back, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/).
+
+**Try it:** build your week with the free [2-2-2 week planner](/tools/2-2-2-week-planner/).
+
+## Sources
+
+- NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): the 14-unit guideline, unit definition and units per drink
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): drink-free days
+- NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and Drinkline
+- NIAAA, [What is a standard drink?](https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink): 14 grams of alcohol per US standard drink
+
+*General information, not medical advice. For advice about your own health, speak to a doctor.*
