@@ -22,9 +22,17 @@ const howTo = d.howTo && {
   '@context': 'https://schema.org', '@type': 'HowTo', name: d.howTo.name,
   step: d.howTo.steps.map((text, i) => ({ '@type': 'HowToStep', position: i + 1, text })),
 };
+const itemList = d.itemList && {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: d.itemList.name, numberOfItems: d.itemList.items.length,
+  itemListElement: d.itemList.items.map((item, i) => ({
+    '@type': 'ListItem', position: i + 1, name: item.name, url: item.url,
+    ...(item.description && { description: item.description }),
+  })),
+};
+const extraLd = [article, howTo, itemList].filter(Boolean) as object[];
 ---
 <ArticleLayout kind="blog" slug={post.id} title={`${d.title}`} description={d.description} h1={d.title} answer={d.answer} answerLink={d.answerLink}
-  pubDate={d.pubDate} updatedDate={d.updatedDate} faq={d.faq} extraLd={howTo ? [article, howTo] : [article]}
+  pubDate={d.pubDate} updatedDate={d.updatedDate} faq={d.faq} extraLd={extraLd}
   cta={{ heading: 'Make it a system, not willpower', text: 'Two turns these ideas into a weekly plan you can keep: pick your days, log what happens, see your week at a glance. Free on iPhone and Android.' }}>
   {d.tool === 'standard-drink-calculator' && <StandardDrinkCalculator slot="tool" />}
   <Content />

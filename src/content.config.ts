@@ -19,6 +19,11 @@ const blog = defineCollection({
     tool: z.enum(['standard-drink-calculator']).optional(),
     // Optional HowTo steps, emitted as HowTo JSON-LD.
     howTo: z.object({ name: z.string(), steps: z.array(z.string()) }).optional(),
+    // Optional ranked list, emitted as ItemList JSON-LD.
+    itemList: z.object({
+      name: z.string(),
+      items: z.array(z.object({ name: z.string(), url: z.string(), description: z.string().optional() })),
+    }).optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   }),
 });
