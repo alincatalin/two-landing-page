@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 542" width="400" height="542" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Pour size that holds one standard drink, by drink type</title>
+<desc id="d">One US standard drink (14 g alcohol): 355 ml of 5% beer, 254 ml of 7% malt liquor, 148 ml of 12% wine, 44 ml of 40% spirits. One UK unit (10 ml alcohol): 200 ml, 143 ml, 83 ml and 25 ml.</desc>
+<rect width="400" height="542" fill="#FBF9F4"/>
+<text x="16" y="34" font-size="20" font-weight="700" fill="#131211">How much drink is one standard drink?</text>
+<rect x="16" y="52" width="16" height="16" fill="#E2361F"/><text x="40" y="66" font-size="16" fill="#5B5852">1 US standard drink (14 g alcohol)</text>
+<rect x="16" y="78" width="16" height="16" fill="#EFB23B"/><text x="40" y="92" font-size="16" fill="#5B5852">1 UK unit (10 ml alcohol)</text>
+<text x="16" y="130" font-size="17" font-weight="700" fill="#131211">Beer, 5% ABV</text>
+<rect x="16" y="140" width="284" height="24" fill="#E2361F"/>
+<text x="308" y="158" font-size="16" fill="#131211">355 ml</text>
+<rect x="16" y="168" width="160" height="24" fill="#EFB23B"/>
+<text x="184" y="186" font-size="16" fill="#131211">200 ml</text>
+<text x="16" y="222" font-size="17" font-weight="700" fill="#131211">Malt liquor, 7% ABV</text>
+<rect x="16" y="232" width="203" height="24" fill="#E2361F"/>
+<text x="227" y="250" font-size="16" fill="#131211">254 ml</text>
+<rect x="16" y="260" width="114" height="24" fill="#EFB23B"/>
+<text x="138" y="278" font-size="16" fill="#131211">143 ml</text>
+<text x="16" y="314" font-size="17" font-weight="700" fill="#131211">Wine, 12% ABV</text>
+<rect x="16" y="324" width="118" height="24" fill="#E2361F"/>
+<text x="142" y="342" font-size="16" fill="#131211">148 ml</text>
+<rect x="16" y="352" width="66" height="24" fill="#EFB23B"/>
+<text x="90" y="370" font-size="16" fill="#131211">83 ml</text>
+<text x="16" y="406" font-size="17" font-weight="700" fill="#131211">Spirits, 40% ABV</text>
+<rect x="16" y="416" width="35" height="24" fill="#E2361F"/>
+<text x="59" y="434" font-size="16" fill="#131211">44 ml</text>
+<rect x="16" y="444" width="20" height="24" fill="#EFB23B"/>
+<text x="44" y="462" font-size="16" fill="#131211">25 ml</text>
+<text x="16" y="506" font-size="13" fill="#5B5852">US: 14 g ÷ (ABV × 0.789). UK: 10 ml ÷ ABV.</text><text x="16" y="524" font-size="13" fill="#5B5852">Sources: NIAAA, NHS. trytwo.app</text></svg>
