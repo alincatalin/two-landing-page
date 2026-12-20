@@ -1,8 +1,9 @@
 ---
-title: "Dry January 2027: Dates, Rules and Your Questions Answered"
-description: "Dry January 2027 runs 1 to 31 January. Here are the rules, what counts as a slip, who should talk to a doctor first, and how to do it on your own terms."
+title: "Dry January 2027: Start Date, Rules and FAQ"
+description: "Dry January 2027 starts Friday 1 January and ends Sunday 31 January. The rules, what counts as a slip, who should see a doctor first, plus plans and guides."
 pubDate: 2026-12-12
-answer: "Dry January 2027 runs from 1 to 31 January: a month with no alcohol. There is no official enforcement, so the rules are the ones you set. The public campaign comes from UK alcohol charity Alcohol Change UK, and anyone can take part. If you drink heavily or daily, talk to a doctor before you stop."
+updatedDate: 2026-12-20
+answer: "Dry January 2027 starts on Friday 1 January and ends on Sunday 31 January: 31 days with no alcohol. There is no official enforcement, so the rules are the ones you set. The campaign is run by the UK charity Alcohol Change UK, and anyone can take part. If you drink heavily or daily, talk to a doctor before you stop."
 tags: ["dry january", "rules", "faq"]
 faq:
   - q: "When does Dry January 2027 start and end?"
@@ -31,9 +32,20 @@ Dry January is the simplest challenge in the calendar: **no alcohol from 1 Janua
 
 Five Fridays and five full weekends fall inside the month, so plan for evenings, not just days.
 
+## Your Dry January 2027 guides
+
+Everything on this site about Dry January, in the order you'll need it:
+
+- **Before 1 January:** [how to prepare for Dry January](/blog/how-to-prepare-for-dry-january/), a countdown of small steps, and [making a resolution to drink less stick](/blog/new-years-resolution-to-drink-less/).
+- **During the month:** the [30-day Dry January plan](/blog/30-day-dry-january-plan/), week by week, with 7 and 14-day versions.
+- **If a full month isn't for you:** [Damp January](/blog/damp-january/), [Dry January vs moderation](/blog/dry-january-vs-moderation/) and [alcohol-free challenges of 14 to 100 days](/blog/alcohol-free-challenge/).
+- **Tools:** the [alcohol savings calculator](/tools/alcohol-savings-calculator/), the [drinks per week checker](/tools/drinks-per-week-checker/) and the [2-2-2 week planner](/tools/2-2-2-week-planner/).
+
+This page is updated through January as new guides go up.
+
 ## Where Dry January comes from
 
-Dry January was launched as a public campaign in 2013 by the UK charity then called Alcohol Concern, now **Alcohol Change UK**. The charity runs an official programme with an app, emails and community support, and publishes guidance on taking part. "Dry January" is the charity's campaign name, and you do not need to sign up to give up alcohol for a month by yourself or with friends. For the official programme, use the charity's own site.
+**Dry January is a month without alcohol, launched as a public campaign in 2013 by the UK charity then called Alcohol Concern, now [Alcohol Change UK](https://alcoholchange.org.uk/help-and-support/managing-your-drinking/dry-january).** The charity runs an official programme with an app, emails and community support, and publishes guidance on taking part. "Dry January" is the charity's campaign name, and you do not need to sign up to give up alcohol for a month by yourself or with friends. For the official programme, use the charity's own site.
 
 ## The rules
 
@@ -81,8 +93,9 @@ Not everyone wants a full month off, and some people find an all-or-nothing targ
 
 ## Sources
 
-- Alcohol Change UK, Dry January campaign information: alcoholchange.org.uk
-- UK NHS, advice on alcohol and on getting help: nhs.uk
-- US NIAAA, information on alcohol and health: niaaa.nih.gov
+- Alcohol Change UK, [Dry January](https://alcoholchange.org.uk/help-and-support/managing-your-drinking/dry-january): the official campaign and programme
+- NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and where to get help
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): practical ways to drink less
+- NIAAA, [Rethinking Drinking](https://rethinkingdrinking.niaaa.nih.gov/): US information on alcohol and health
 
 *General information only, not medical advice. If you are concerned about your drinking or your health, talk to a doctor.*

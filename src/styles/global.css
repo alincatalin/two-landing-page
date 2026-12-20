@@ -118,6 +118,7 @@ h3 { font-weight: 700; font-size: 24px; line-height: 1.15; letter-spacing: -.02e
 .prose table { width: 100%; border-collapse: collapse; font-size: 16px; border: var(--rule); }
 .prose th, .prose td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--hairline); vertical-align: top; }
 .prose th { background: var(--paper-deep); font-weight: 600; }
+@media (max-width: 640px) { .prose table { display: block; overflow-x: auto; } }
 .prose hr { border: 0; border-top: 1px solid var(--hairline); margin: 36px 0; }
 
 /* Article + tool shells */
