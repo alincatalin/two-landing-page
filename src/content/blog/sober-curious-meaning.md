@@ -56,7 +56,7 @@ Moderation gives you rules, such as the [2-2-2 rule](/blog/2-2-2-rule-explained/
 
 ## Why are people becoming sober curious?
 
-**People cite reasons such as better sleep, clearer mornings, saving money, mental health, and wanting drinking to be a choice rather than a habit.** The NHS lists better mornings, sleep and mood among the benefits of having drink-free days. Being sober curious is a low-pressure way to find out which of those apply to you, without committing to a rule you're not sure you want.
+**People cite reasons such as better sleep, clearer mornings, saving money, mental health, and wanting drinking to be a choice rather than a habit.** Being sober curious is a low-pressure way to find out which of those apply to you, without committing to a rule you're not sure you want.
 
 ## How to try being sober curious this week
 

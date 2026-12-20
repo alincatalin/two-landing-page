@@ -45,6 +45,8 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
             <p class="meta">By the Two team · <time datetime={pubDate.toISOString()}>{fmt(pubDate)}</time>
               {updatedDate && <> · Updated <time datetime={updatedDate.toISOString()}>{fmt(updatedDate)}</time></>}</p>
           )}
+          <p class="disclaimer" style="margin-top:12px"><strong>General information, not medical advice.</strong> If you're
+            worried about your drinking or your health, talk to a doctor.</p>
           <div class="answer"><div><small>{answerLabel}</small>{answer}</div></div>
           <slot name="tool" />
           <div class="prose" style="margin-top:28px"><slot /></div>
