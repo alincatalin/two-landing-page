@@ -13,6 +13,12 @@ const blog = defineCollection({
     answer: z.string(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
+    // Optional interactive tool rendered under the answer box.
+    // Optional link shown inside the answer box.
+    answerLink: z.object({ href: z.string(), text: z.string() }).optional(),
+    tool: z.enum(['standard-drink-calculator']).optional(),
+    // Optional HowTo steps, emitted as HowTo JSON-LD.
+    howTo: z.object({ name: z.string(), steps: z.array(z.string()) }).optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   }),
 });

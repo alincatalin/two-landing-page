@@ -5,28 +5,30 @@ import Disclaimer from '../components/Disclaimer.astro';
 import { site } from '../data/site';
 
 interface Props {
-  kind: 'blog' | 'tools';
+  kind: 'blog' | 'tools' | 'standard-drinks';
   slug: string;
   title: string;
   description: string;
   h1: string;
   answer: string;
   answerLabel?: string;
+  answerLink?: { href: string; text: string };
   pubDate?: Date;
   updatedDate?: Date;
   faq?: { q: string; a: string }[];
   cta: { heading: string; text: string };
   extraLd?: object[];
 }
-const { kind, slug, title, description, h1, answer, answerLabel = 'Short answer', pubDate, updatedDate, faq = [], cta, extraLd = [] } = Astro.props;
+const { kind, slug, title, description, h1, answer, answerLink, answerLabel = 'Short answer', pubDate, updatedDate, faq = [], cta, extraLd = [] } = Astro.props;
 const path = `/${kind}/${slug}/`;
+const kindLabel = { blog: 'Blog', tools: 'Tools', 'standard-drinks': 'Standard drinks' }[kind];
 const url = `${site.url}${path}`;
 const fmt = (x: Date) => x.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 const crumbs = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
-    { '@type': 'ListItem', position: 2, name: kind === 'blog' ? 'Blog' : 'Tools', item: `${site.url}/${kind}/` },
+    { '@type': 'ListItem', position: 2, name: kindLabel, item: `${site.url}/${kind}/` },
     { '@type': 'ListItem', position: 3, name: h1, item: url },
   ],
 };
@@ -38,7 +40,7 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
   <div style="position:relative">
     <main class="page-top">
       <div class="read" style="position:relative">
-        <p class="crumbs"><a href="/">Home</a> / <a href={`/${kind}/`}>{kind === 'blog' ? 'Blog' : 'Tools'}</a></p>
+        <p class="crumbs"><a href="/">Home</a> / <a href={`/${kind}/`}>{kindLabel}</a></p>
         <article class="sheet">
           <h1>{h1}</h1>
           {pubDate && (
@@ -47,7 +49,7 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
           )}
           <p class="disclaimer" style="margin-top:12px"><strong>General information, not medical advice.</strong> If you're
             worried about your drinking or your health, talk to a doctor.</p>
-          <div class="answer"><div><small>{answerLabel}</small>{answer}</div></div>
+          <div class="answer"><div><small>{answerLabel}</small>{answer}{answerLink && <a href={answerLink.href} style="display:block;margin-top:10px;font-weight:600">{answerLink.text}</a>}</div></div>
           <slot name="tool" />
           <div class="prose" style="margin-top:28px"><slot /></div>
           {faq.length > 0 && (

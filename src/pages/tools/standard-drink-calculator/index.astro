@@ -1,0 +1,26 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import StandardDrinkCalculator from '../../../components/StandardDrinkCalculator.astro';
+import { site } from '../../../data/site';
+import { containers } from '../../../data/drinks';
+const faq = [
+  { q: 'How do you calculate UK units?', a: 'Multiply the volume in ml by the ABV and divide by 1,000. A 175 ml glass of 13% wine is 175 × 13 ÷ 1,000 = 2.3 units.' },
+  { q: 'How many grams of alcohol are in a standard drink?', a: 'It depends on the country: 14 g in the US, 13.45 g in Canada, 10 g in Australia, and 8 g in a UK unit.' },
+  { q: 'Why do my results differ from the label?', a: 'Labels round, and pours at home and in bars are often bigger than the listed serving. Measure your usual glass once to get an honest number.' },
+];
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Standard drink and units calculator', url: `${site.url}/tools/standard-drink-calculator/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } };
+---
+<ArticleLayout kind="tools" slug="standard-drink-calculator"
+  title="Standard Drink and Units Calculator (UK, US, AU, CA)"
+  description="Enter size, strength and number of drinks to get UK units, US, Australian and Canadian standard drinks, grams of alcohol, calories and your share of a 14-unit week."
+  h1="Standard drink and units calculator" answerLabel="What this does"
+  answer="A standard drink is a fixed amount of pure alcohol: 14 g in the US, 10 g in Australia, and 8 g (10 ml) in a UK unit. Enter any drink's size and ABV to see how many it is. Nothing is stored or sent anywhere."
+  faq={faq} extraLd={[app]}
+  cta={{ heading: 'Count it without the maths', text: 'Two logs drinks in a tap and keeps you on the 2-2-2 rule. Free on iPhone and Android.' }}>
+  <StandardDrinkCalculator slot="tool" />
+  <h2>How the calculator works</h2>
+  <p>Pure alcohol (ml) = size × ABV ÷ 100. Grams = ml of alcohol × 0.789. UK units = ml of alcohol ÷ 10. Standard drinks = grams ÷ 14 (US), 10 (AU) or 13.45 (CA). Sources: <a href="https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/">NHS alcohol units</a>, <a href="https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink">NIAAA</a>, <a href="https://www.nhmrc.gov.au/health-advice/alcohol">NHMRC</a>.</p>
+  <h2>Charts by drink</h2>
+  <ul>{containers.map((c) => <li><a href={`/standard-drinks/${c.slug}/`}>{c.label}</a></li>)}</ul>
+  <p>Background: <a href="/blog/what-is-a-standard-drink/">what is a standard drink</a>.</p>
+</ArticleLayout>

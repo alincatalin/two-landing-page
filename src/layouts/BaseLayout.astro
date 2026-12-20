@@ -23,7 +23,8 @@ const canonical = new URL(path, site.url).href;
 const ogImage = `${site.url}/og.png`;
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization', name: 'Two', url: `${site.url}/`,
-  logo: `${site.url}/og.png`, email: site.email, sameAs: ['https://twitter.com/trytwoapp'],
+  description: 'Two is a free iPhone and Android app for drinking less without quitting, built on the 2-2-2 rule.',
+  logo: `${site.url}/og.png`, email: site.email, sameAs: ['https://twitter.com/trytwoapp', `https://apps.apple.com/app/id${site.appStoreId}`, site.playStore],
 };
 ---
 <!DOCTYPE html>

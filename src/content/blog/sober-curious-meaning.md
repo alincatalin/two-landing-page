@@ -52,7 +52,7 @@ These terms overlap, and people move between them.
 | Label | Optional | Often used | Optional |
 | Suits | People testing their habits | People who have decided to stop | People who want rules |
 
-Moderation gives you rules, such as the [2-2-2 rule](/blog/2-2-2-rule-explained/): at most two drinks, on at most two days a week, never back to back. Sober curious gives you the question behind the rules. Many people combine the two.
+Moderation gives you rules, such as the [2-2-2 rule](/blog/2-2-2-rule-explained/): at most two drinks, on at most two days a week, never back to back. Sober curious gives you the question behind the rules. Many people combine the two. [Mindful drinking](/blog/mindful-drinking/) sits in between: noticing why and how much you drink, drink by drink.
 
 ## Why are people becoming sober curious?
 
