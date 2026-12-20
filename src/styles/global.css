@@ -258,3 +258,22 @@ h3 { font-weight: 700; font-size: 24px; line-height: 1.15; letter-spacing: -.02e
 .btn-field { background: transparent; color: var(--ink); box-shadow: none; }
 .btn-field:hover { color: var(--ink); background: var(--paper-deep); }
 .btn-field:active { transform: none; }
+
+/* On a phone, show only that phone's store button */
+[data-platform="ios"] .store-row [data-download="android"],
+[data-platform="android"] .store-row [data-download="ios"] { display: none; }
+[data-platform] .store-row { grid-template-columns: minmax(0, 300px); }
+
+/* Mid-article app card */
+.inline-cta { display: grid; grid-template-columns: 96px 1fr; gap: 20px; align-items: center; margin: 36px 0; padding: 20px; background: var(--paper-deep); border: var(--rule); border-radius: var(--r); box-shadow: 4px 4px 0 var(--ink); }
+.inline-cta-shot { width: 96px; height: auto; border: var(--rule); border-radius: 14px; }
+.inline-cta-body { display: grid; gap: 10px; }
+.inline-cta-body p { margin: 0; font-size: 16px; line-height: 1.5; }
+.inline-cta .inline-cta-head { font-weight: 700; font-size: 19px; }
+.inline-cta .store-row { gap: 12px; margin-top: 4px; }
+.inline-cta .btn { min-height: 48px; font-size: 15px; }
+@media (max-width: 520px) { .inline-cta { grid-template-columns: 72px 1fr; gap: 14px; } .inline-cta-shot { width: 72px; } }
+
+/* App prompt inside a tool result */
+.result-cta { display: grid; gap: 14px; margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--hairline); }
+.result-cta p { margin: 0; font-weight: 600; font-size: 17px; line-height: 1.45; }

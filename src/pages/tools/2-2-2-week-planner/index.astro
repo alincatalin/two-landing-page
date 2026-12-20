@@ -1,6 +1,7 @@
 ---
 import ArticleLayout from '../../../layouts/ArticleLayout.astro';
 import { site } from '../../../data/site';
+import AppButtons from '../../../components/AppButtons.astro';
 const faq = [
   { q: 'What is the 2-2-2 rule?', a: 'At most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row.' },
   { q: 'Why can I not pick Sunday and Monday?', a: 'Weeks repeat, so Sunday and Monday are back-to-back drinking days. The planner treats that pair as consecutive.' },
@@ -29,6 +30,7 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
       <ul id="lines"></ul>
       <button class="btn btn-field" id="copy" type="button" style="margin-top:16px">Copy plan</button>
       <button class="btn btn-field" id="print" type="button" style="margin-top:16px" onclick="window.print()">Print plan</button>
+      <div class="result-cta"><p id="rcta"></p><AppButtons source="tools-2-2-2-week-planner-result" /></div>
     </div>
   </div>
 
@@ -86,8 +88,8 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
         d.className = 'mark ok'; d.textContent = '✓'; d.setAttribute('aria-hidden', 'true'); x.textContent = t; li.appendChild(d); li.appendChild(x); $('lines').appendChild(li);
       });
       text = 'My 2-2-2 week: ' + s.map(function (i) { return days[i]; }).join(' + ') + ' (max 2 drinks each). ' + lines.join(' ');
+      $('rcta').textContent = 'Put ' + s.map(function (i) { return days[i]; }).join(' + ') + ' in Two. It reminds you to plan every Sunday and counts your weeks on plan. Free on iPhone and Android.';
       $('result').classList.add('show');
-      if (window.mixpanel && mixpanel.track) mixpanel.track('tool_used', { tool: '2-2-2-week-planner' });
     });
     $('copy').addEventListener('click', function () {
       if (navigator.clipboard) navigator.clipboard.writeText(text + ' https://trytwo.app/tools/2-2-2-week-planner/');

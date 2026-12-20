@@ -1,5 +1,7 @@
 ---
 import Logo from './Logo.astro';
+interface Props { tone?: string; ctaHref?: string; links?: { ios: string; android: string }; source?: string }
+const { ctaHref = '/#download', links, source } = Astro.props;
 ---
 <header class="site-header">
   <div class="wrap">
@@ -7,7 +9,7 @@ import Logo from './Logo.astro';
     <nav class="nav" aria-label="Main">
       <a href="/tools/" class="hide-sm">Tools</a>
       <a href="/blog/" class="hide-sm">Blog</a>
-      <a href="/#download" class="btn btn-small">Get the app</a>
+      <a href={ctaHref} class="btn btn-small" data-store-link={links ? true : undefined} data-ios={links?.ios} data-android={links?.android} data-source={source}>Get the app</a>
     </nav>
   </div>
 </header>

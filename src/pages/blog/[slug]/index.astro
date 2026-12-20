@@ -14,7 +14,7 @@ const d = post.data;
 const article = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
   datePublished: d.pubDate.toISOString(), dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
-  mainEntityOfPage: `${site.url}/blog/${post.id}/`, image: `${site.url}/og.png`,
+  mainEntityOfPage: `${site.url}/blog/${post.id}/`, image: `${site.url}/og/${post.id}.png`,
   author: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
   publisher: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
 };
