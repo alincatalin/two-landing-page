@@ -1,6 +1,7 @@
 ---
 import ArticleLayout from '../../../layouts/ArticleLayout.astro';
 import { site } from '../../../data/site';
+import AppButtons from '../../../components/AppButtons.astro';
 const faq = [
   { q: 'What counts as one drink?', a: 'This tool uses a US standard drink, about 14 g of pure alcohol: roughly a 12 oz (355 ml) beer at 5%, a 5 oz (150 ml) glass of wine at 12%, or 1.5 oz (45 ml) of spirits at 40%. Pours at home and in bars are often larger.' },
   { q: 'How do UK units compare?', a: 'A UK unit is 8 g of pure alcohol, so one US standard drink is about 1.75 UK units. The UK guidance of 14 units a week is about 8 US standard drinks.' },
@@ -31,6 +32,7 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
       <div class="big" id="total"></div>
       <p id="summary" class="muted" style="margin-top:6px;font-weight:600"></p>
       <ul id="lines"></ul>
+      <div class="result-cta"><p id="rcta"></p><AppButtons source="tools-drinks-per-week-checker-result" /></div>
     </div>
     <p class="note">Approximate. Not medical advice. Runs in your browser; nothing is saved.</p>
   </div>
@@ -74,8 +76,8 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
         d.className = 'mark ' + (l.ok ? 'ok' : 'no'); d.textContent = l.ok ? '✓' : '✕'; d.setAttribute('aria-hidden', 'true');
         s.textContent = l.t; li.appendChild(d); li.appendChild(s); $('lines').appendChild(li);
       });
+      $('rcta').textContent = total > 4 ? 'Go from ' + total + ' to 4 a week, one planned week at a time. Two keeps your drink days on plan. Free on iPhone and Android.' : 'Stay where you are. Two keeps your drink days planned and your week in view. Free on iPhone and Android.';
       $('result').classList.add('show');
-      if (window.mixpanel && mixpanel.track) mixpanel.track('tool_used', { tool: 'drinks-per-week-checker', total: total });
     });
   </script>
 </ArticleLayout>

@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import AppButtons from './AppButtons.astro';
+import pickTwo from '../assets/app/pick-two.png';
+interface Props { source: string }
+const { source } = Astro.props;
+---
+<aside class="inline-cta" id="inline-cta">
+  <Image src={pickTwo} alt="Two's planner: pick two drink days this week, never back to back" widths={[160, 240]} sizes="96px" loading="lazy" format="webp" class="inline-cta-shot" />
+  <div class="inline-cta-body">
+    <p class="inline-cta-head">Try it with Two</p>
+    <p>Pick your two drink days, log a drink in one tap and see your week at a glance. Free on iPhone and Android.</p>
+    <AppButtons source={source} />
+  </div>
+</aside>
+<script is:inline>
+  // Move the card from the end of the article to just before its third section, so readers meet it mid-article.
+  (function () {
+    var cta = document.getElementById('inline-cta'), prose = cta && cta.previousElementSibling;
+    if (!prose) return;
+    var hs = prose.querySelectorAll(':scope > h2');
+    if (hs.length < 3) { cta.remove(); return; }
+    prose.insertBefore(cta, hs[2]);
+  })();
+</script>

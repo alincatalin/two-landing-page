@@ -1,6 +1,7 @@
 ---
 import ArticleLayout from '../../../layouts/ArticleLayout.astro';
 import { site } from '../../../data/site';
+import AppButtons from '../../../components/AppButtons.astro';
 const faq = [
   { q: 'How are calories calculated?', a: 'We use typical values per standard drink: beer 150 kcal (12 oz), wine 125 kcal (5 oz), spirits 100 kcal (1.5 oz neat) and mixed drinks about 200 kcal. Real values vary a lot by brand, strength and mixers.' },
   { q: 'What does the 2-2-2 rule target mean?', a: 'The 2-2-2 rule allows up to 2 drinks on at most 2 non-consecutive days a week, so 4 drinks a week at most. The target field defaults to 4.' },
@@ -37,6 +38,7 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
         <div><b id="month"></b><span>saved per month</span></div>
         <div><b id="kcal"></b><span>fewer calories per year</span></div>
       </div>
+      <div class="result-cta"><p id="rcta"></p><AppButtons source="tools-alcohol-savings-calculator-result" /></div>
     </div>
     <p class="note">Estimates. Calories are typical values and vary by drink. Runs in your browser; nothing is saved.</p>
   </div>
@@ -61,8 +63,8 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
       $('summary').textContent = cut === 0 ? 'Your target is not lower than your current habit, so there is nothing to save yet.' : 'Cutting ' + cut + ' drink' + (cut === 1 ? '' : 's') + ' a week.';
       $('week').textContent = fmt(week); $('month').textContent = fmt(week * 52 / 12);
       $('kcal').textContent = Math.round(cut * kcal * 52).toLocaleString('en-US');
+      $('rcta').textContent = cut === 0 ? 'Two helps you hold your number week after week. Free on iPhone and Android.' : 'Keep the ' + fmt(week * 52) + '. Two plans your drink days so the cut actually happens. Free on iPhone and Android.';
       $('result').classList.add('show');
-      if (window.mixpanel && mixpanel.track) mixpanel.track('tool_used', { tool: 'alcohol-savings-calculator', cut: cut });
     });
   </script>
 </ArticleLayout>

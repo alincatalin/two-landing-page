@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { site } from '../data/site';
+import { storeLinks, sourceForPath } from '../data/storeLinks';
 
 interface Props {
   title: string;
@@ -16,10 +17,14 @@ interface Props {
   stickyCta?: boolean;
   noindex?: boolean;
   flush?: boolean;
+  /** Site-relative path of the share image; defaults to the generic /og.png. */
+  ogImagePath?: string;
 }
-const { title, description, path, tone = 'sky', ogType = 'website', jsonLd = [], publishedTime, modifiedTime, stickyCta = false, noindex = false, flush = false } = Astro.props;
+const { title, description, path, tone = 'sky', ogType = 'website', jsonLd = [], publishedTime, modifiedTime, stickyCta = false, noindex = false, flush = false, ogImagePath = '/og.png' } = Astro.props;
 const canonical = new URL(path, site.url).href;
-const ogImage = `${site.url}/og.png`;
+const ogImage = `${site.url}${ogImagePath}`;
+const source = sourceForPath(path);
+const links = storeLinks(source);
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization', name: 'Two', url: `${site.url}/`,
   description: 'Two is a free iPhone and Android app for drinking less without quitting, built on the 2-2-2 rule.',
@@ -60,12 +65,33 @@ const org = {
   <meta name="twitter:image" content={ogImage} />
   <meta name="twitter:creator" content={site.twitter} />
   {[org, ...jsonLd].map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+  <script is:inline>
+    // Tag the page with the visitor's phone platform so store links can go straight to the right store.
+    (function () {
+      var ua = navigator.userAgent;
+      var p = /Android/i.test(ua) ? 'android' : (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios' : '';
+      if (p) document.documentElement.setAttribute('data-platform', p);
+    })();
+  </script>
 </head>
 <body class={stickyCta ? 'has-sticky' : ''}>
   <slot name="top" />
-  <Header tone={tone} />
+  <Header tone={tone} ctaHref={stickyCta ? '#get-the-app' : '/#download'} links={links} source={source} />
   <slot />
   <Footer flush={flush} />
-  {stickyCta && <a class="btn sticky-cta" href="#get-the-app" data-download="sticky">Get the Two app</a>}
+  {stickyCta && <a class="btn sticky-cta" href="#get-the-app" data-store-link data-ios={links.ios} data-android={links.android} data-source={source}>Get the Two app</a>}
+  <script is:inline>
+    // On a phone, "Get the app" buttons open that phone's store directly instead of scrolling to the store buttons.
+    (function () {
+      var p = document.documentElement.getAttribute('data-platform');
+      if (!p) return;
+      [].forEach.call(document.querySelectorAll('[data-store-link]'), function (a) {
+        a.href = a.getAttribute('data-' + p);
+        a.setAttribute('data-download', p);
+        a.target = '_blank';
+        a.rel = 'noopener';
+      });
+    })();
+  </script>
 </body>
 </html>
