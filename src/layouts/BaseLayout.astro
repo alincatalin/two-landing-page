@@ -1,6 +1,5 @@
 ---
 import '../styles/global.css';
-import Mixpanel from '../components/Mixpanel.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { site } from '../data/site';
@@ -61,7 +60,6 @@ const org = {
   <meta name="twitter:image" content={ogImage} />
   <meta name="twitter:creator" content={site.twitter} />
   {[org, ...jsonLd].map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
-  <Mixpanel />
 </head>
 <body class={stickyCta ? 'has-sticky' : ''}>
   <slot name="top" />
@@ -69,13 +67,5 @@ const org = {
   <slot />
   <Footer flush={flush} />
   {stickyCta && <a class="btn sticky-cta" href="#get-the-app" data-download="sticky">Get the Two app</a>}
-  <script is:inline>
-    document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('[data-download]');
-      if (a && window.mixpanel && mixpanel.track) {
-        mixpanel.track('download_click', { store: a.dataset.download, source: a.dataset.source, page: location.pathname });
-      }
-    });
-  </script>
 </body>
 </html>

@@ -39,7 +39,8 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
   publishedTime={pubDate} modifiedTime={updatedDate ?? pubDate} stickyCta>
   <div style="position:relative">
     <main class="page-top">
-      <div class="read" style="position:relative">
+      <div class="read article-split" style="position:relative">
+        <div class="article-main">
         <p class="crumbs"><a href="/">Home</a> / <a href={`/${kind}/`}>{kindLabel}</a></p>
         <article class="sheet">
           <h1>{h1}</h1>
@@ -58,13 +59,14 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
               {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
             </section>
           )}
-          <aside class="cta-card" id="get-the-app">
-            <h2>{cta.heading}</h2>
-            <p>{cta.text}</p>
-            <AppButtons source={`${kind}-${slug}`.slice(0, 40)} />
-          </aside>
           <Disclaimer />
         </article>
+        </div>
+        <aside class="cta-card side-cta" id="get-the-app">
+          <h2>{cta.heading}</h2>
+          <p>{cta.text}</p>
+          <AppButtons source={`${kind}-${slug}`.slice(0, 40)} />
+        </aside>
       </div>
     </main>
   </div>
