@@ -2,6 +2,7 @@
 title: "30-Day Dry January Plan, Week by Week (With 7 and 14-Day Versions)"
 description: "A practical 30-day alcohol-free plan for Dry January: weekly goals, daily habits, what to expect, and shorter 7 and 14-day versions if a month feels like too much."
 pubDate: 2026-12-12
+updatedDate: 2026-12-20
 answer: "Split the month into four weeks with one job each: week 1 get through the habits, week 2 replace the triggers, week 3 handle the dip, week 4 plan what comes next. Mark each clear day, and if 30 days feels like too much, run the 7-day or 14-day version first."
 tags: ["dry january", "plan", "30 day challenge"]
 faq:
@@ -91,8 +92,9 @@ An all-or-nothing target suits some people and backfires for others. [Dry Januar
 
 ## Sources and further reading
 
-- Alcohol Change UK, Dry January guidance: alcoholchange.org.uk
-- UK NHS, alcohol advice and support: nhs.uk
-- US NIAAA, alcohol and health information: niaaa.nih.gov
+- Alcohol Change UK, [Dry January](https://alcoholchange.org.uk/get-involved/campaigns/dry-january): the charity that runs the challenge
+- NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): where to get help, including if you drink heavily
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): plans, swaps and drink-free days
+- NIAAA, [Alcohol's effects on health](https://www.niaaa.nih.gov/alcohols-effects-health): US research and health information
 
 *This plan is general information and habit support, not medical advice, and it is not a treatment for alcohol use disorder. If you are worried about your drinking, speak to a doctor or a local alcohol support service.*

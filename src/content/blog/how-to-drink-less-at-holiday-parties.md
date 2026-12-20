@@ -2,6 +2,7 @@
 title: "How to Drink Less at Holiday Parties (and Say No Without Awkwardness)"
 description: "Practical ways to drink less at holiday parties: set a limit before you go, pace yourself, scripts for saying no, and how to leave on your own terms."
 pubDate: 2026-12-12
+updatedDate: 2026-12-20
 answer: "Decide your limit before you arrive, eat first, hold a drink you like that isn't alcohol, alternate drinks with water, and keep a short line ready for when someone offers. You don't owe anyone a reason. Deciding in advance beats willpower in the moment."
 tags: ["holidays", "social", "drinking less"]
 faq:
@@ -70,8 +71,8 @@ If you drink heavily or every day, or you find you can't stay within a limit you
 
 ## Sources
 
-- UK NHS, tips for cutting down on alcohol: nhs.uk
-- US NIAAA, "Rethinking Drinking" guidance on setting limits and handling pressure: niaaa.nih.gov
-- US CDC, alcohol and public health information: cdc.gov
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): make a plan, set a budget, alternate with water
+- NIAAA, [Rethinking Drinking](https://www.rethinkingdrinking.niaaa.nih.gov/): standard drinks and tools for cutting down
+- CDC, [Alcohol use](https://www.cdc.gov/alcohol/): alcohol and public health information
 
 *General information only, not medical advice. For advice about your own health, speak to a doctor.*

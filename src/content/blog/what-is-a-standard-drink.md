@@ -39,6 +39,8 @@ faq:
 | Malt liquor | about 7% ABV | 8 to 9 fl oz (about 250 ml) |
 | Distilled spirits (vodka, gin, whisky) | 40% ABV (80 proof) | 1.5 fl oz (44 ml) |
 
+![Bar chart: one US standard drink is 355 ml of 5% beer, 254 ml of 7% malt liquor, 148 ml of 12% wine or 44 ml of 40% spirits; one UK unit is 200, 143, 83 and 25 ml of the same drinks](/blog/what-is-a-standard-drink/pour-sizes.svg)
+
 In practice: a "double" is two drinks, a tall glass of wine is often one and a half or two, and a craft IPA at 7% in a 16 oz glass is about 1.9 standard drinks.
 
 ## How many grams of alcohol are in a standard drink?

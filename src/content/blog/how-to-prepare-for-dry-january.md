@@ -2,6 +2,7 @@
 title: "How to Prepare for Dry January: A 17-Day Countdown"
 description: "A day-by-day plan for the 17 days before Dry January 2027: set your rules, clear the house, plan your social calendar and line up a swap for every trigger."
 pubDate: 2026-12-14
+updatedDate: 2026-12-20
 answer: "Start about 17 days out. Decide your rules and your reason, clear the house, plan the social events you can't skip, find a replacement for each drinking trigger and track a few days beforehand so you know your baseline. Preparation matters more than willpower on January 1."
 tags: ["dry january", "planning"]
 faq:
@@ -22,7 +23,7 @@ This is a countdown from **15 December to 31 December**: 17 days, one small job 
 
 ## Before you start: the one safety check
 
-If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious or unable to sleep when you go without, **don't stop suddenly**. Talk to a doctor first. Stopping abruptly after heavy, regular drinking can cause serious withdrawal symptoms. Two is a habit tool, not medical advice, and nothing here replaces that conversation.
+If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious or unable to sleep when you go without, **don't stop suddenly**. Talk to a doctor first, or see the NHS page on [alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/). Stopping abruptly after heavy, regular drinking can cause serious withdrawal symptoms. Two is a habit tool, not medical advice, and nothing here replaces that conversation.
 
 ## The 17-day countdown
 
@@ -35,7 +36,7 @@ If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious 
 ### Days 4 to 7 (Dec 18 to 21): count the cost
 
 - **Dec 18. Work out what a drink costs you.** Include the round you buy for others and the taxi home. The [savings calculator](/tools/alcohol-savings-calculator/) does the maths, and the result is a good thing to write next to your reason.
-- **Dec 19. Learn what a standard drink is.** A large glass of wine can be two or three. Knowing the real measure makes your baseline honest. See [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
+- **Dec 19. Learn what a standard drink is.** A large glass of wine can be two or three. Knowing the real measure makes your baseline honest. See [what is a standard drink](/blog/what-is-a-standard-drink/) and [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
 - **Dec 20. Find your triggers.** Look at your log. When do you drink without deciding to? After work, while cooking, on the sofa, on Fridays, when stressed? Write down your top three.
 - **Dec 21. Choose a swap for each trigger.** A trigger with no replacement is just a gap. After-work drink: a walk, then a sparkling water with lime. (Skip bitters: they are alcoholic.) Cooking glass of wine: a non-alcoholic drink you actually like in the same glass. Stress: a shower, a call, ten minutes outside.
 
@@ -81,3 +82,9 @@ Dry January isn't the only way to cut back. If a full month off feels like a cli
 - [ ] Tracker chosen
 - [ ] Slip rule written
 - [ ] New Year's Eve planned
+
+## Sources
+
+- Alcohol Change UK, [Dry January](https://alcoholchange.org.uk/get-involved/campaigns/dry-january): the charity that runs the challenge
+- NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): where to get help before stopping if you drink heavily
+- NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): how to count what you drink
