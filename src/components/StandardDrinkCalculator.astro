@@ -1,0 +1,60 @@
+---
+import { PRESETS } from '../data/drinks';
+// Prefill from a container page; the URL query (?ml=&abv=&n=) overrides on load so results are shareable.
+interface Props { ml?: number; abv?: number; count?: number }
+const { ml = 175, abv = 13, count = 1 } = Astro.props;
+---
+<div class="tool sdc" style="margin-top:24px" data-ml={ml} data-abv={abv} data-n={count}>
+  <div class="field"><label for="sdc-preset">Drink</label>
+    <select id="sdc-preset"><option value="">Custom</option>
+      {PRESETS.map((p) => <option value={`${p.ml}|${p.abv}`} selected={p.ml === ml && p.abv === abv}>{p.label}</option>)}
+    </select></div>
+  <div class="row-2">
+    <div class="field"><label for="sdc-ml">Size (ml)</label><input id="sdc-ml" type="number" min="1" max="5000" step="1" inputmode="decimal" value={ml} /></div>
+    <div class="field"><label for="sdc-abv">Strength (% ABV)</label><input id="sdc-abv" type="number" min="0" max="96" step="0.1" inputmode="decimal" value={abv} /></div>
+  </div>
+  <div class="field"><label for="sdc-n">How many</label><input id="sdc-n" type="number" min="1" max="50" step="1" inputmode="numeric" value={count} /></div>
+  <div class="result show" aria-live="polite">
+    <div class="big" id="sdc-units"></div>
+    <ul id="sdc-lines"></ul>
+    <p class="note" style="margin-top:12px"><a href="#" id="sdc-share">Copy a link to this result</a></p>
+  </div>
+  <p class="note">UK unit = 10 ml (8 g) alcohol; US drink = 14 g; Australian = 10 g; Canadian = 13.45 g. Calories count alcohol only. Approximate, not medical advice.</p>
+</div>
+<script is:inline>
+  (function () {
+    var root = document.querySelector('.sdc'); if (!root) return;
+    var $ = function (id) { return document.getElementById(id); };
+    var q = new URLSearchParams(location.search);
+    if (q.get('ml')) $('sdc-ml').value = q.get('ml');
+    if (q.get('abv')) $('sdc-abv').value = q.get('abv');
+    if (q.get('n')) $('sdc-n').value = q.get('n');
+    var r1 = function (x) { return String(Math.round(x * 10) / 10); };
+    function calc() {
+      var ml = Math.max(0, +$('sdc-ml').value || 0), abv = Math.max(0, +$('sdc-abv').value || 0), n = Math.max(1, +$('sdc-n').value || 1);
+      var alc = ml * abv * n / 100, g = alc * 0.789, units = alc / 10;
+      $('sdc-units').textContent = r1(units) + ' UK units';
+      var lines = [
+        r1(g / 14) + ' US standard drinks (14 g)',
+        r1(g / 10) + ' Australian standard drinks (10 g)',
+        r1(g / 13.45) + ' Canadian standard drinks (13.45 g)',
+        Math.round(g) + ' g of pure alcohol, about ' + Math.round(g * 7) + ' kcal from the alcohol',
+        Math.round(units / 14 * 100) + '% of the UK 14-unit weekly guideline'
+      ];
+      $('sdc-lines').innerHTML = '';
+      lines.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; $('sdc-lines').appendChild(li); });
+      return { ml: ml, abv: abv, n: n };
+    }
+    $('sdc-preset').addEventListener('change', function () {
+      if (!this.value) return; var p = this.value.split('|'); $('sdc-ml').value = p[0]; $('sdc-abv').value = p[1]; calc();
+    });
+    ['sdc-ml', 'sdc-abv', 'sdc-n'].forEach(function (id) { $(id).addEventListener('input', function () { $('sdc-preset').value = ''; calc(); }); });
+    $('sdc-share').addEventListener('click', function (e) {
+      e.preventDefault(); var s = calc();
+      var url = location.origin + location.pathname + '?ml=' + s.ml + '&abv=' + s.abv + '&n=' + s.n;
+      history.replaceState(null, '', url);
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { $('sdc-share').textContent = 'Link copied'; });
+    });
+    calc();
+  })();
+</script>

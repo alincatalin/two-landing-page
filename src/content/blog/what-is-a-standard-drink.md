@@ -1,5 +1,6 @@
 ---
-title: "What Is a Standard Drink? Size, Grams and ml (US, UK, AU)"
+title: "Standard Drink: Size, Grams and ml Chart + Calculator"
+tool: "standard-drink-calculator"
 description: "A standard drink is a set amount of pure alcohol: 14 g in the US, 10 g in Australia, 8 g (one unit) in the UK. Charts for beer, wine and spirits, plus the formula."
 pubDate: 2026-12-12
 updatedDate: 2026-12-20
@@ -76,7 +77,7 @@ Grams and millilitres differ because alcohol is lighter than water: 1 ml of pure
 
 | Glass | At 12% ABV | At 13.5% ABV |
 |---|---|---|
-| 125 ml (UK small) | 1.5 units / 0.8 US drinks | 1.7 units / 1.0 US drinks |
+| 125 ml ([UK small](/standard-drinks/glass-of-wine/)) | 1.5 units / 0.8 US drinks | 1.7 units / 1.0 US drinks |
 | 150 ml (US standard, 5 oz) | 1.8 units / 1.0 US drinks | 2.0 units / 1.1 US drinks |
 | 175 ml (UK medium) | 2.1 units / 1.2 US drinks | 2.4 units / 1.3 US drinks |
 | 250 ml (UK large) | 3.0 units / 1.7 US drinks | 3.4 units / 1.9 US drinks |
@@ -89,17 +90,19 @@ For ways to pour less without giving wine up, see [how to drink less wine](/blog
 
 | Container | Typical ABV | UK units | US standard drinks | Australian standard drinks |
 |---|---|---|---|---|
-| UK pint of beer (568 ml) | 4% | 2.3 | 1.3 | 1.8 |
+| [UK pint of beer](/standard-drinks/pint-of-beer/) (568 ml) | 4% | 2.3 | 1.3 | 1.8 |
 | UK pint of beer (568 ml) | 5% | 2.8 | 1.6 | 2.2 |
 | US pint of beer (16 fl oz, 473 ml) | 5% | 2.4 | 1.3 | 1.9 |
-| Can of beer (330 ml) | 5% | 1.7 | 0.9 | 1.3 |
+| [Can of beer](/standard-drinks/can-of-beer/) (330 ml) | 5% | 1.7 | 0.9 | 1.3 |
 | Can of beer (440 ml) | 4.5% | 2.0 | 1.1 | 1.6 |
-| Bottle of wine (750 ml) | 12% | 9.0 | 5.1 | 7.1 |
+| [Bottle of wine](/standard-drinks/bottle-of-wine/) (750 ml) | 12% | 9.0 | 5.1 | 7.1 |
 | Bottle of wine (750 ml) | 13% | 9.75 | 5.5 | 7.7 |
-| Bottle of spirits (700 ml) | 40% | 28 | 15.8 | 22.1 |
+| [Bottle of spirits](/standard-drinks/bottle-of-spirits/) (700 ml) | 40% | 28 | 15.8 | 22.1 |
 | Bottle of spirits (750 ml) | 40% | 30 | 16.9 | 23.7 |
 
 These are calculated from volume and strength with the formulas below, so check the ABV on your own label: craft beers and some wines are much stronger than the "typical" figure.
+
+Full charts by size and strength: [glass of wine](/standard-drinks/glass-of-wine/), [prosecco and champagne](/standard-drinks/prosecco-and-champagne/), [bottle of beer](/standard-drinks/bottle-of-beer/), [pint of cider](/standard-drinks/pint-of-cider/), [shot](/standard-drinks/shot-of-spirits/), [double](/standard-drinks/double-spirits/), [hard seltzer](/standard-drinks/hard-seltzer/) and [cocktails](/standard-drinks/cocktails/). Or use the calculator at the top of this page, also at [/tools/standard-drink-calculator/](/tools/standard-drink-calculator/).
 
 ## Standard drink formula: how to calculate your own drink
 

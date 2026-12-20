@@ -4,9 +4,11 @@ import { site } from '../../../data/site';
 const faq = [
   { q: 'How are calories calculated?', a: 'We use typical values per standard drink: beer 150 kcal (12 oz), wine 125 kcal (5 oz), spirits 100 kcal (1.5 oz neat) and mixed drinks about 200 kcal. Real values vary a lot by brand, strength and mixers.' },
   { q: 'What does the 2-2-2 rule target mean?', a: 'The 2-2-2 rule allows up to 2 drinks on at most 2 non-consecutive days a week, so 4 drinks a week at most. The target field defaults to 4.' },
+  { q: 'How much money do you save by drinking less?', a: 'Cutting from 10 to 4 drinks a week at $8 a drink saves $48 a week, about $208 a month and $2,496 a year. The same cut at £6 a drink saves £1,872 a year.' },
+  { q: 'Can I use rupees, pounds or euros?', a: 'Yes. Pick $, £, € or ₹ in the currency field and enter your average price per drink in that currency.' },
   { q: 'Does this include drinks at bars and restaurants?', a: 'Yes, if you enter your average price per drink including bar and restaurant prices. A blended average is fine.' },
 ];
-const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Alcohol savings calculator', url: `${site.url}/tools/alcohol-savings-calculator/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } };
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Alcohol savings calculator', url: `${site.url}/tools/alcohol-savings-calculator/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, dateModified: '2026-12-20' };
 ---
 <ArticleLayout kind="tools" slug="alcohol-savings-calculator"
   title="Alcohol Savings Calculator: Money and Calories Saved"
@@ -22,7 +24,7 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
     </div>
     <div class="row-2">
       <div class="field"><label for="price">Average price per drink</label><input id="price" type="number" min="0" step="0.5" value="8" inputmode="decimal" /></div>
-      <div class="field"><label for="cur">Currency</label><select id="cur"><option>$</option><option>£</option><option>€</option></select></div>
+      <div class="field"><label for="cur">Currency</label><select id="cur"><option>$</option><option>£</option><option>€</option><option>₹</option></select></div>
     </div>
     <div class="field"><label for="kind">What you mostly drink</label>
       <select id="kind"><option value="150">Beer (12 oz / 355 ml)</option><option value="125" selected>Wine (5 oz / 150 ml)</option><option value="100">Spirits, neat (1.5 oz / 45 ml)</option><option value="200">Mixed drinks / cocktails</option></select></div>
@@ -39,6 +41,11 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
     <p class="note">Estimates. Calories are typical values and vary by drink. Runs in your browser; nothing is saved.</p>
   </div>
 
+  <p class="note">Last updated <time datetime="2026-12-20">20 December 2026</time>.</p>
+  <h2>What is an alcohol savings calculator?</h2>
+  <p><strong>An alcohol savings calculator estimates the money and calories you keep by drinking fewer drinks a week.</strong> It multiplies the drinks you cut by what each drink costs you, then scales the result to a month and a year, so a small weekly change shows up as a number worth planning around.</p>
+  <h2>Worked example</h2>
+  <p>You drink 10 drinks a week at $8 each and move to the 2-2-2 maximum of 4. That is 6 fewer drinks: $48 a week, about $208 a month and <strong>$2,496 a year</strong>. If they were mostly 5 oz glasses of wine, it is also about 39,000 fewer calories a year. More examples in <a href="/blog/how-much-money-do-you-save-by-drinking-less/">how much money you save by drinking less</a>.</p>
   <h2>How it is calculated</h2>
   <p>Savings = (drinks now − target drinks) × price per drink, scaled to a month (× 52 ÷ 12) and a year (× 52). Calories use a typical value for the drink you choose.</p>
   <p>Money is the easiest motivation to measure. For a plan that sticks, see <a href="/blog/how-to-drink-less-alcohol/">how to drink less</a> and the <a href="/blog/2-2-2-rule-explained/">2-2-2 rule</a>.</p>

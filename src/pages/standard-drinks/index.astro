@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppButtons from '../../components/AppButtons.astro';
+import { site } from '../../data/site';
+import { containers, measure, n1 } from '../../data/drinks';
+const rows = containers.filter((c) => !c.recipes).map((c) => ({ c, m: measure(c.primary.ml, c.primary.abv) }));
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+    { '@type': 'ListItem', position: 2, name: 'Standard drinks', item: `${site.url}/standard-drinks/` },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: containers.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.h1, url: `${site.url}/standard-drinks/${c.slug}/` })) },
+];
+---
+<BaseLayout title="Standard Drinks and Units Chart: Beer, Wine, Spirits" description="How many units and standard drinks are in a pint, a can, a glass or bottle of wine, a shot, a double, cider, prosecco, seltzer and cocktails. UK, US, AU and CA."
+  path="/standard-drinks/" jsonLd={ld}>
+  <div style="position:relative">
+    <main class="page-top">
+      <div class="read">
+        <p class="crumbs"><a href="/">Home</a> / Standard drinks</p>
+        <article class="sheet">
+          <h1>Standard drinks and units chart</h1>
+          <div class="answer"><div><small>Short answer</small>A standard drink is a fixed amount of pure alcohol: 14 g in the US, 13.45 g in Canada, 10 g in Australia, and 8 g (10 ml) in a UK unit. Most real drinks are more than one: a UK pint of 4% beer is 2.3 units, and a 175 ml glass of 13% wine is 2.3 units.</div></div>
+          <div class="prose" style="margin-top:28px">
+            <h2>The usual serving of each drink</h2>
+            <table>
+              <thead><tr><th>Drink</th><th>Serving</th><th>UK units</th><th>US</th><th>AU</th></tr></thead>
+              <tbody>{rows.map(({ c, m }) => <tr><td><a href={`/standard-drinks/${c.slug}/`}>{c.label}</a></td><td>{c.primary.label}</td><td>{n1(m.ukUnits)}</td><td>{n1(m.us)}</td><td>{n1(m.au)}</td></tr>)}</tbody>
+            </table>
+            <p>For any other size or strength, use the <a href="/tools/standard-drink-calculator/">standard drink calculator</a>. For the background, read <a href="/blog/what-is-a-standard-drink/">what is a standard drink</a>.</p>
+          </div>
+          <div class="grid-3" style="margin-top:28px">
+            {containers.map((c) => <a class="link-card" href={`/standard-drinks/${c.slug}/`}><h3>{c.label}</h3><span class="go">See the chart →</span></a>)}
+          </div>
+          <aside class="cta-card" id="get-the-app">
+            <h2>Count drinks without the maths</h2>
+            <p>Two logs a drink in a tap and keeps your week on the 2-2-2 rule. Free on iPhone and Android.</p>
+            <AppButtons source="standard-drinks-hub" />
+          </aside>
+        </article>
+      </div>
+    </main>
+  </div>
+</BaseLayout>

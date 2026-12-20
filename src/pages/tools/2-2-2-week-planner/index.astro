@@ -4,9 +4,11 @@ import { site } from '../../../data/site';
 const faq = [
   { q: 'What is the 2-2-2 rule?', a: 'At most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row.' },
   { q: 'Why can I not pick Sunday and Monday?', a: 'Weeks repeat, so Sunday and Monday are back-to-back drinking days. The planner treats that pair as consecutive.' },
+  { q: 'Can I print my 2-2-2 plan?', a: 'Yes. After you build your plan, tap Print plan to get a clean one-page week you can stick on the fridge, or save it as a PDF.' },
+  { q: 'How many ways can I plan a 2-2-2 week?', a: 'There are 14 pairs of days that are not back to back, counting Sunday and Monday as consecutive. Seven more plans use a single drink day, and a week with none is always on plan.' },
   { q: 'What is the 2-week reset?', a: 'An optional break from alcohol for two weeks, a few times a year, to recalibrate your baseline. If you drink heavily or daily, talk to a doctor before stopping suddenly.' },
 ];
-const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: '2-2-2 week planner', url: `${site.url}/tools/2-2-2-week-planner/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } };
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: '2-2-2 week planner', url: `${site.url}/tools/2-2-2-week-planner/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, dateModified: '2026-12-20' };
 ---
 <ArticleLayout kind="tools" slug="2-2-2-week-planner"
   title="2-2-2 Week Planner: Plan Your Two Drink Days"
@@ -26,9 +28,13 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
       <div class="week-grid" id="plan"></div>
       <ul id="lines"></ul>
       <button class="btn btn-field" id="copy" type="button" style="margin-top:16px">Copy plan</button>
+      <button class="btn btn-field" id="print" type="button" style="margin-top:16px" onclick="window.print()">Print plan</button>
     </div>
   </div>
 
+  <p class="note">Last updated <time datetime="2026-12-20">20 December 2026</time>.</p>
+  <h2>What is a 2-2-2 week planner?</h2>
+  <p><strong>A 2-2-2 week planner helps you choose your two drink days for the week so they follow the 2-2-2 rule: at most 2 drinks a day, on at most 2 days, never 2 days in a row.</strong> Deciding your days before the week starts turns "drink less" into a plan you can check, and the planner rejects back-to-back pairs, including Sunday into Monday.</p>
   <h2>The rules in one line each</h2>
   <ul>
     <li><strong>2 drinks max</strong> on a drink day.</li>
@@ -37,6 +43,14 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
   </ul>
   <p>More detail in <a href="/blog/2-2-2-rule-explained/">the 2-2-2 rule explained</a>. A good way to review the week is <a href="/blog/how-to-track-your-drinking/">tracking your drinking</a>.</p>
 
+  <style is:global>
+    @media print {
+      body * { visibility: hidden; }
+      #result, #result * { visibility: visible; }
+      #result { position: absolute; inset: 0 auto auto 0; width: 100%; box-shadow: none; }
+      #copy, #print, .sticky-cta { display: none !important; }
+    }
+  </style>
   <script is:inline>
     var $ = function (id) { return document.getElementById(id); };
     var days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], sel = [];

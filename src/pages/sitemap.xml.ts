@@ -1,25 +1,14 @@
-import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
+import { SITEMAP_GROUPS, sitemapUrls, xmlResponse } from '../lib/sitemap';
 
-// One flat sitemap: static pages are discovered from src/pages, posts come from the blog collection.
-const pages = Object.keys(import.meta.glob('./**/*.astro'))
-  .filter((p) => !p.includes('[') && !p.endsWith('/404.astro'))
-  .map((p) => {
-    const rel = p.replace('./', '');
-    if (rel === 'index.astro') return '/';
-    if (rel.endsWith('/index.astro')) return `/${rel.replace('index.astro', '')}`;
-    return `/${rel.replace('.astro', '.html')}`;
-  });
-
+// Sitemap index: one child sitemap per page type, each with its newest lastmod.
 export async function GET({ site }: APIContext) {
   const base = site!.origin;
-  const posts = (await getCollection('blog', (p) => !p.data.draft)).map((p) => ({
-    loc: `/blog/${p.id}/`,
-    lastmod: (p.data.updatedDate ?? p.data.pubDate).toISOString().slice(0, 10),
-  }));
-  const urls = [...pages.map((loc) => ({ loc, lastmod: '' })), ...posts].sort((a, b) => a.loc.localeCompare(b.loc));
-  const body = urls.map((u) => `  <url><loc>${base}${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n');
-  return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`, {
-    headers: { 'Content-Type': 'application/xml; charset=utf-8' },
-  });
+  const entries = await Promise.all(
+    SITEMAP_GROUPS.map(async (g) => {
+      const latest = (await sitemapUrls(g)).map((u) => u.lastmod ?? '').sort().pop();
+      return `  <sitemap><loc>${base}/sitemap-${g}.xml</loc>${latest ? `<lastmod>${latest}</lastmod>` : ''}</sitemap>`;
+    }),
+  );
+  return xmlResponse(`<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</sitemapindex>`);
 }

@@ -4,9 +4,10 @@ import { site } from '../../../data/site';
 const faq = [
   { q: 'What counts as one drink?', a: 'This tool uses a US standard drink, about 14 g of pure alcohol: roughly a 12 oz (355 ml) beer at 5%, a 5 oz (150 ml) glass of wine at 12%, or 1.5 oz (45 ml) of spirits at 40%. Pours at home and in bars are often larger.' },
   { q: 'How do UK units compare?', a: 'A UK unit is 8 g of pure alcohol, so one US standard drink is about 1.75 UK units. The UK guidance of 14 units a week is about 8 US standard drinks.' },
+  { q: 'What is the recommended weekly alcohol limit?', a: 'In the UK it is no more than 14 units a week (about 8 US standard drinks), spread over three or more days. The US NIAAA defines low-risk drinking as no more than 7 drinks a week for women and 14 for men. The 2-2-2 rule caps a week at 4 drinks.' },
   { q: 'Is being under the guideline "safe"?', a: 'No. Guidelines describe lower-risk drinking, not zero risk, and they are for healthy adults. Pregnancy, medication, health conditions and family history change what is right for you.' },
 ];
-const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Drinks per week checker', url: `${site.url}/tools/drinks-per-week-checker/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } };
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Drinks per week checker', url: `${site.url}/tools/drinks-per-week-checker/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, dateModified: '2026-12-20' };
 ---
 <ArticleLayout kind="tools" slug="drinks-per-week-checker"
   title="Drinks Per Week Checker: Is Your Drinking Moderate?"
@@ -34,6 +35,11 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
     <p class="note">Approximate. Not medical advice. Runs in your browser; nothing is saved.</p>
   </div>
 
+  <p class="note">Last updated <time datetime="2026-12-20">20 December 2026</time>.</p>
+  <h2>What is a drinks per week checker?</h2>
+  <p><strong>A drinks per week checker adds up a typical drinking week and compares it with recommended weekly alcohol limits.</strong> It shows whether your week is within the UK 14-unit guidance, the US NIAAA low-risk limits and the 2-2-2 rule, and how big your heaviest day is, because both the weekly total and single heavy days matter.</p>
+  <h2>Worked example</h2>
+  <p>You drink on 3 days a week, usually 3 drinks, and 4 on your biggest night. That is <strong>9 US standard drinks a week</strong> (about 16 UK units): above the UK guidance and the NIAAA weekly limit for women, within the limit for men, and 5 drinks more than the 2-2-2 maximum of 4. Not sure what counts as one drink? Use the <a href="/tools/standard-drink-calculator/">standard drink calculator</a>.</p>
   <h2>How the check works</h2>
   <p>Your weekly total is drinking days × typical drinks. We compare it with three reference points:</p>
   <ul>

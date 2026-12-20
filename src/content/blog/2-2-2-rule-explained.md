@@ -1,11 +1,24 @@
 ---
-title: "The 2-2-2 Rule for Alcohol: What It Is and How to Use It"
+title: "The 2-2-2 Rule for Alcohol (222 Rule): What It Is + Sample Week"
 description: "The 2-2-2 rule for alcohol: at most 2 drinks a day, on at most 2 days a week, never 2 days in a row. How it works, sample weeks and how it compares with guidelines."
 pubDate: 2026-12-11
-updatedDate: 2026-12-13
+updatedDate: 2026-12-20
+answerLink:
+  href: "/tools/2-2-2-week-planner/"
+  text: "Plan your two days with the free 2-2-2 week planner →"
+howTo:
+  name: "How to start the 2-2-2 rule for alcohol"
+  steps:
+    - "Pick your two drink days on Sunday evening, making sure they are not next to each other, including across Sunday and Monday."
+    - "Decide what your two drinks will be: drinks you enjoy, in a measured size."
+    - "Plan the clear days, with something you like to drink instead on evenings you would usually drink."
+    - "Log each drink on the day, including its size."
+    - "Review on Sunday: count the days on plan and pick next week's two."
 answer: "The 2-2-2 rule for alcohol is a moderation framework with three limits: at most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row. That caps a week at 4 drinks with at least 5 alcohol-free days. Two created the rule as the weekly plan behind its app."
 tags: ["2-2-2 rule", "framework", "moderation"]
 faq:
+  - q: "Is it the 222 rule or the 2-2-2 rule?"
+    a: "Both names mean the same thing for alcohol: 2 drinks, 2 days a week, never 2 days in a row. \"2-2-2\" is the usual spelling, and \"222 rule\" is how many people search for it."
   - q: "What is the 2-2-2 rule for alcohol?"
     a: "It's three limits: no more than 2 drinks on a drinking day, no more than 2 drinking days a week, and never 2 drinking days back to back. A week on the rule has at most 4 drinks and at least 5 alcohol-free days."
   - q: "Who came up with the 2-2-2 rule for drinking?"
@@ -24,6 +37,12 @@ faq:
 ## What is the 2-2-2 rule for alcohol?
 
 **The 2-2-2 rule is a moderation framework: at most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row.** Follow all three and your week has at most 4 drinks and at least 5 alcohol-free days. You choose which days, and you choose them before the week starts.
+
+## Is it the 222 rule or the 2-2-2 rule?
+
+**They are the same rule: "222 rule" is simply the 2-2-2 rule written without hyphens.** For alcohol it always means 2 drinks, 2 days a week, never 2 days in a row.
+
+Other "2-2-2 rules" exist outside drinking, most famously a relationship rule (a date every 2 weeks, a weekend away every 2 months, a week away every 2 years). They are unrelated. On this page, 2-2-2 is only about alcohol.
 
 ## Where did the 2-2-2 rule come from?
 

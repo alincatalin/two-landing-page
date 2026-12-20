@@ -1,0 +1,91 @@
+---
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import StandardDrinkCalculator from '../../../components/StandardDrinkCalculator.astro';
+import { site } from '../../../data/site';
+import { containers, containerBySlug, measure, n1, pct, oz, SOURCES, STANDARD_DRINKS_UPDATED, type Container } from '../../../data/drinks';
+
+const UPDATED = new Date(STANDARD_DRINKS_UPDATED);
+
+export function getStaticPaths() {
+  return containers.map((c) => ({ params: { container: c.slug }, props: { c } }));
+}
+const { c } = Astro.props as { c: Container };
+const p = measure(c.primary.ml, c.primary.abv);
+const recipeRows = (c.recipes ?? []).map((r) => {
+  const ms = r.parts.map((x) => measure(x.ml, x.abv));
+  const sum = (k: 'ukUnits' | 'us' | 'au' | 'grams' | 'kcal') => ms.reduce((a, x) => a + x[k], 0);
+  return { ...r, uk: sum('ukUnits'), us: sum('us'), au: sum('au'), g: sum('grams'), kcal: sum('kcal') };
+});
+const answer = c.recipes
+  ? `Most cocktails are 1 to 3.5 UK units (about 0.6 to 2 US standard drinks). A single gin and tonic is 1 unit; a classic margarita is about ${n1(recipeRows.find((r) => r.name === 'Margarita')!.uk)} units. Count the spirit measures: each 25 ml of 40% spirit is 1 UK unit.`
+  : `${c.primary.label.charAt(0).toUpperCase() + c.primary.label.slice(1)} is ${n1(p.ukUnits)} UK units, ${n1(p.us)} US standard drinks or ${n1(p.au)} Australian standard drinks: ${Math.round(p.grams)} g of pure alcohol, about ${Math.round(p.kcal)} kcal from the alcohol, and ${pct(p.weekShare)} of the UK 14-unit weekly guideline.`;
+const prefill = c.recipes ? { ml: 50, abv: 40 } : c.primary;
+const siblings = c.related.map((s) => containerBySlug[s]).filter(Boolean);
+const article = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: c.title, description: c.description,
+  datePublished: UPDATED.toISOString(), dateModified: UPDATED.toISOString(),
+  mainEntityOfPage: `${site.url}/standard-drinks/${c.slug}/`, image: `${site.url}/og.png`,
+  author: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
+  publisher: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
+};
+---
+<ArticleLayout kind="standard-drinks" slug={c.slug} title={c.title} description={c.description} h1={c.h1}
+  answer={answer} pubDate={UPDATED} faq={c.faq} extraLd={[article]}
+  cta={{ heading: 'Know your number, then keep it', text: 'Two counts your drinks for you and keeps your week on the 2-2-2 rule: at most two drinks, two days a week, never back to back. Free on iPhone and Android.' }}>
+  <Fragment slot="tool">
+    <StandardDrinkCalculator ml={prefill.ml} abv={prefill.abv} />
+  </Fragment>
+
+  {c.intro.map((t) => <p set:html={t} />)}
+
+  {c.recipes ? (
+    <>
+      <h2>Units in common cocktails</h2>
+      <table>
+        <thead><tr><th>Cocktail</th><th>Recipe used</th><th>UK units</th><th>US drinks</th><th>AU drinks</th><th>Alcohol kcal</th></tr></thead>
+        <tbody>{recipeRows.map((r) => <tr><td>{r.name}</td><td>{r.spec}</td><td>{n1(r.uk)}</td><td>{n1(r.us)}</td><td>{n1(r.au)}</td><td>{Math.round(r.kcal)}</td></tr>)}</tbody>
+      </table>
+      <p>Calculated from the listed recipes. Mixers, syrups and juices add calories but no alcohol.</p>
+    </>
+  ) : (
+    <>
+      <h2>{c.label} by size and strength</h2>
+      <p>UK units, with US standard drinks in brackets.</p>
+      <table>
+        <thead><tr><th>Size</th>{c.abvs.map((a) => <th>{a}%</th>)}</tr></thead>
+        <tbody>{c.sizes.map((s) => (
+          <tr><td>{s.label}</td>{c.abvs.map((a) => { const x = measure(s.ml, a); return <td>{n1(x.ukUnits)} ({n1(x.us)})</td>; })}</tr>
+        ))}</tbody>
+      </table>
+      <h2>{c.primary.label.charAt(0).toUpperCase() + c.primary.label.slice(1)}, country by country</h2>
+      <table>
+        <thead><tr><th>Measure</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td>Volume</td><td>{c.primary.ml} ml ({oz(c.primary.ml)})</td></tr>
+          <tr><td>Pure alcohol</td><td>{n1(p.alcoholMl)} ml, {n1(p.grams)} g</td></tr>
+          <tr><td>UK units (8 g)</td><td>{n1(p.ukUnits)}</td></tr>
+          <tr><td>US standard drinks (14 g)</td><td>{n1(p.us)}</td></tr>
+          <tr><td>Canadian standard drinks (13.45 g)</td><td>{n1(p.ca)}</td></tr>
+          <tr><td>Australian standard drinks (10 g)</td><td>{n1(p.au)}</td></tr>
+          <tr><td>Calories from the alcohol</td><td>about {Math.round(p.kcal)} kcal</td></tr>
+          <tr><td>Share of the UK 14-unit week</td><td>{pct(p.weekShare)}</td></tr>
+        </tbody>
+      </table>
+    </>
+  )}
+
+  {c.sections.map((s) => <><h2>{s.h2}</h2><Fragment set:html={s.html} /></>)}
+
+  <h2>How these numbers are worked out</h2>
+  <p>Pure alcohol (ml) = volume × ABV ÷ 100. UK units = ml of alcohol ÷ 10. Grams = ml of alcohol × 0.789, and standard drinks = grams ÷ 14 (US), 13.45 (Canada) or 10 (Australia). Calories count only the alcohol (7 kcal per gram). Try any other drink in the <a href="/tools/standard-drink-calculator/">standard drink calculator</a>, or read <a href="/blog/what-is-a-standard-drink/">what a standard drink is</a>.</p>
+
+  <h2>Sources</h2>
+  <ul>{c.sources.map((k) => <li><a href={SOURCES[k].url} rel="noopener">{SOURCES[k].label}</a>: {SOURCES[k].note}.</li>)}</ul>
+
+  <h2>Other drinks</h2>
+  <ul>
+    {siblings.map((s) => <li><a href={`/standard-drinks/${s.slug}/`}>How many units in {s.name}</a></li>)}
+    <li><a href="/standard-drinks/">All standard drink charts</a></li>
+    <li><a href="/blog/2-2-2-rule-explained/">The 2-2-2 rule for drinking less</a></li>
+  </ul>
+</ArticleLayout>

@@ -113,7 +113,7 @@ Keep the plan the same for three weeks before you judge it. One rough night is i
 
 ## Should I cut down or quit?
 
-**If you can keep to limits you set, cutting down can work. If you keep going over, a break may be the better first step.** Some people find moderation easier; others find a clear "none" simpler than "some". [Dry January vs. moderation](/blog/dry-january-vs-moderation/) compares the two. You can also combine them: a month off, then a weekly plan.
+**If you can keep to limits you set, cutting down can work. If you keep going over, a break may be the better first step.** Some people find moderation easier; others find a clear "none" simpler than "some". [Dry January vs. moderation](/blog/dry-january-vs-moderation/) compares the two. You can also combine them: a month off, then a weekly plan. If rules feel too rigid, [mindful drinking](/blog/mindful-drinking/) is a gentler way to start: paying attention to each drink before you have it.
 
 ## Is an app worth it?
 

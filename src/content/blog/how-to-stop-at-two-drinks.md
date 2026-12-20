@@ -2,6 +2,7 @@
 title: "How to Stop at Two Drinks: 9 Tactics That Make a Limit Stick"
 description: "Wanting to stop at two drinks is easy; doing it is hard. Nine practical tactics: decide before you start, measure pours, slow down and plan the third-drink moment."
 pubDate: 2026-12-12
+updatedDate: 2026-12-20
 answer: "To stop at two drinks, decide the number before the first one, count standard drinks, pour measured amounts, slow the pace, and have a specific plan for the moment you want a third. A limit you set in advance and can check is far easier to keep than one you negotiate mid-evening."
 tags: ["limits", "moderation", "2-2-2 rule"]
 faq:
@@ -56,6 +57,21 @@ Pour glasses, don't leave the bottle on the table. Put the rest of the wine away
 
 The 2-2-2 rule is up to two drinks on at most two days a week, never back to back. The point is that a limit works better when drinking is a planned event, not the background to every evening. Choosing your two days in advance makes the other days easy, because the decision is already made. The [2-2-2 week planner](/tools/2-2-2-week-planner/) picks your days, and the [drinks per week checker](/tools/drinks-per-week-checker/) shows where your week stands now.
 
+## What "two drinks" really means
+
+Two glasses is not always two drinks. The size and strength decide it:
+
+| What you order | UK units | US standard drinks | Two of them is |
+|---|---|---|---|
+| [Small glass of wine](/standard-drinks/glass-of-wine/) (125 ml, 12%) | 1.5 | 0.8 | about 1.7 US drinks: on plan |
+| [Large glass of wine](/standard-drinks/glass-of-wine/) (250 ml, 13%) | 3.3 | 1.8 | about 3.7 US drinks: nearly double |
+| [Bottle of beer](/standard-drinks/bottle-of-beer/) (330 ml, 5%) | 1.7 | 0.9 | about 1.9 US drinks: on plan |
+| [UK pint of beer](/standard-drinks/pint-of-beer/) (568 ml, 5%) | 2.8 | 1.6 | about 3.2 US drinks |
+| [Single spirit and mixer](/standard-drinks/shot-of-spirits/) (25 ml, 40%) | 1.0 | 0.6 | about 1.1 US drinks |
+| [Double spirit and mixer](/standard-drinks/double-spirits/) (50 ml, 40%) | 2.0 | 1.1 | about 2.3 US drinks |
+
+If your usual order is in the bottom half of a pair, switching to the smaller version is the easiest way to make two drinks mean two. Check any drink with the [standard drink calculator](/tools/standard-drink-calculator/).
+
 ## Is two the right number for you?
 
 Two is a limit that is easy to remember, not a health guideline or a safe amount. Official guidance differs by country and by person. The 2-2-2 rule allows up to four drinks a week, which is under UK and US weekly low-risk figures but above Canada's 2023 low-risk guidance of two or fewer a week. Some people, including anyone who is pregnant or taking certain medication, should drink less than two or none at all. If you're unsure, ask a doctor what is right for you.
@@ -70,8 +86,9 @@ If you regularly can't keep to a limit you set, if you drink heavily or every da
 
 ## Sources
 
-- US NIAAA, "Rethinking Drinking": setting limits and strategies for cutting down: niaaa.nih.gov
-- UK NHS, tips on cutting down: nhs.uk
-- UK Chief Medical Officers' low-risk drinking guidelines: gov.uk
+- NIAAA, [Rethinking Drinking](https://www.rethinkingdrinking.niaaa.nih.gov/): setting limits and strategies for cutting down
+- NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): drink-free days, smaller measures and alternating drinks
+- NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): units in common drinks
+- UK Chief Medical Officers, [Low risk drinking guidelines](https://www.gov.uk/government/publications/alcohol-consumption-advice-on-low-risk-drinking): the 14-unit weekly guideline
 
 *General information, not medical advice. For advice about your own health, speak to a doctor.*
