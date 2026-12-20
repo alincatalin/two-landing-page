@@ -53,6 +53,8 @@ People who want to drink less, rather than quit, have more choice in 2027 than e
 | **Less** | A basic free tracker | Everything listed | None listed | iPhone only |
 | **NIAAA tracker cards** | No phone, no account | Free to print | None | Paper |
 
+*Prices and features are as listed on the US App Store and Google Play on December 20, 2026. They may have changed since, and may differ in your country or with in-app offers. Check the store before you subscribe.*
+
 ## Pricing and ratings, checked December 20, 2026
 
 We looked at each app's US App Store page and US Google Play page on December 20, 2026. The App Store lists each in-app purchase with its price; Google Play shows only a range per item. Prices vary by country and by offer, and what you're shown in the app is what you'd pay.
@@ -65,6 +67,8 @@ We looked at each app's US App Store page and US Google Play page on December 20
 | Two | Weekly $1.99, monthly $4.99, yearly $49.99 | $1.99 to $49.99 per item | No ratings yet | Dec 18, 2026 |
 | Less | None listed | Not on Google Play | 4.3 (973 ratings) | Sep 10, 2021 |
 | NIAAA cards | Free | Free | n/a | n/a |
+
+*Prices and features are as listed on the US App Store and Google Play on December 20, 2026. They may have changed since, and may differ in your country or with in-app offers. Check the store before you subscribe.*
 
 Sunnyside's store page doesn't say how often its memberships bill, so check the period in the app before you pay. Reframe lists several monthly and yearly items, which usually means different plans and offers rather than one fixed price.
 
@@ -203,4 +207,4 @@ If you try to cut down and can't, or you feel anxious, shaky or sick when you go
 - NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and Drinkline
 - SAMHSA, [National Helpline](https://www.samhsa.gov/find-help/helplines/national-helpline): free, confidential support in the US
 
-*General information, not medical advice. For advice about your own health, speak to a doctor.*
+*General information, not medical advice. For advice about your own health, speak to a doctor. Pricing data is from December 20, 2026, and may have changed since.*
