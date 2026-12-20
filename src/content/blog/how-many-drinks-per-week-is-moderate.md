@@ -7,8 +7,6 @@ tags: ["guidelines", "moderation"]
 faq:
   - q: "How many units is 14 units a week?"
     a: "In the UK, a unit is 10 ml of pure alcohol. 14 units is roughly six pints of average-strength beer or six medium glasses of wine."
-  - q: "Is there a completely safe amount of alcohol?"
-    a: "Public-health bodies generally say that no level of drinking is completely risk-free, and that risk rises with the amount consumed."
   - q: "Do these guidelines apply to everyone?"
     a: "No. They are for healthy adults. Pregnancy, medication, health conditions and family history can all change what's right for you. Ask a doctor."
 ---

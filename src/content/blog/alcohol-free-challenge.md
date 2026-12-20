@@ -59,7 +59,7 @@ Plan the first weekend in detail. Book something for Friday evening that doesn't
 - **Replace the ritual, not just the drink.** If 6 pm meant a drink, 6 pm can mean a walk, a shower, a call or a specific alcohol-free drink in your usual glass.
 - **Have a line ready.** "I'm doing a 30-day challenge" ends most conversations. "I'm not drinking this month" works too.
 - **Track the days.** Seeing the count grow is motivating, and it gives you an honest record.
-- **Notice what changes.** Write down sleep, mood, mornings and money once a week. The NHS lists better mornings, sleep and mood among the benefits of drink-free days.
+- **Notice what changes.** Write down sleep, mood, mornings and money once a week. It's your own record, so there are no right answers.
 - **Expect cravings to pass.** A craving tends to rise and fall. Do something else for a while, and have a drink you like ready.
 
 ## What should I drink instead?
