@@ -135,6 +135,13 @@ h3 { font-weight: 700; font-size: 24px; line-height: 1.15; letter-spacing: -.02e
 .cta-card p { color: var(--on-red); font-size: 18px; }
 .cta-card .btn { background: var(--paper); color: var(--ink); box-shadow: 4px 4px 0 var(--ink); }
 .cta-card .btn:active { box-shadow: 0 0 0 var(--ink); }
+@media (min-width: 980px) {
+  .read.article-split { width: min(100% - 40px, 1060px); display: grid; grid-template-columns: minmax(0, var(--read)) 300px; gap: 32px; align-items: start; }
+  .article-split .side-cta { position: sticky; top: 120px; margin-top: 0; }
+  .article-split .side-cta h2 { font-size: 30px; }
+  .article-split .side-cta .store-row { display: grid; gap: 12px; }
+  .article-split .side-cta .store-row .btn { justify-content: center; }
+}
 .sticky-cta { display: none; }
 @media (max-width: 720px) {
   .sticky-cta { display: flex; position: fixed; left: 14px; right: 14px; bottom: 14px; z-index: 60; }
