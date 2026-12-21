@@ -1,7 +1,7 @@
 ---
 title: "What to Do After Dry January: How to Keep the Benefits"
 description: "Finished Dry January? How to go back to drinking without losing what you gained: review the month, pick a rule, plan your first drink and track February."
-pubDate: 2026-12-27
+pubDate: 2026-12-21
 draft: false
 answer: "Before 1 February, review what changed during the month, then pick a clear rule for drinking again, such as the 2-2-2 rule: up to two drinks a day, on up to two days a week, never two days in a row. Plan your first drink rather than celebrating with a big night, keep tracking and review at the end of February."
 tags: ["dry january", "moderation", "planning"]
