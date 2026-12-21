@@ -1,7 +1,7 @@
 ---
 title: "How to Tell Friends and Family You're Drinking Less"
 description: "What to say when you tell friends, a partner or family you're drinking less in 2027, how to handle awkward reactions and how to keep your social life."
-pubDate: 2026-12-24
+pubDate: 2026-12-21
 draft: false
 answer: "Keep it short, positive and about you: \"I'm cutting back this year: two drinks, two days a week.\" Tell the people you drink with most first, ideally before a night out rather than during one. Ask for one specific kind of support, and expect most people to care far less than you fear."
 tags: ["social", "new year", "moderation"]
