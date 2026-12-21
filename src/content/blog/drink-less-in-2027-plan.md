@@ -1,7 +1,7 @@
 ---
 title: "Drink Less in 2027: A 12-Month Plan (Not Just January)"
 description: "A month-by-month plan to drink less in 2027: a January start, a rule for the rest of the year, check-ins for summer and the holidays, and how to track it."
-pubDate: 2026-12-26
+pubDate: 2026-12-21
 draft: false
 answer: "To drink less all year, start with a January reset (dry or damp), then switch to a simple rule you can keep, such as the 2-2-2 rule: up to two drinks a day, on up to two days a week, never two days in a row. Track every drink, review monthly, and plan ahead for the predictable hard months: summer, holidays and December."
 tags: ["new year", "moderation", "planning"]
