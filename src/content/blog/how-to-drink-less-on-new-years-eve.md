@@ -1,7 +1,7 @@
 ---
 title: "How to Drink Less on New Year's Eve (and Still Enjoy Midnight)"
 description: "A simple plan for New Year's Eve: pick your number, pace the long night, save your drink for midnight and wake up on 1 January ready to start the year."
-pubDate: 2026-12-23
+pubDate: 2026-12-21
 draft: false
 answer: "Decide your number before you go out, eat a proper meal, start with a soft drink and alternate every alcoholic drink with water. Save one drink for the midnight toast. New Year's Eve is a long night, so spacing drinks out matters more than skipping them. Plan your way home, and plan something for the morning of 1 January."
 tags: ["new year", "social", "moderation"]
