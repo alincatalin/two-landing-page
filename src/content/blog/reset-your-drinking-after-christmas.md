@@ -1,7 +1,7 @@
 ---
 title: "How to Reset Your Drinking After Christmas"
 description: "Drank more than planned over Christmas? A calm, practical plan for the days between Christmas and New Year to reset your drinking without waiting for January."
-pubDate: 2026-12-26
+pubDate: 2026-12-21
 draft: false
 answer: "Start the reset now rather than on 1 January. Clear out leftover alcohol, have two or three alcohol-free days before New Year's Eve, drink water and eat properly, get outside and sleep. Decide your number for New Year's Eve in advance. Then pick your January goal: dry, damp or a simple weekly rule."
 tags: ["reset", "holidays", "new year"]
