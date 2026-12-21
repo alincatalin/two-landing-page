@@ -1,7 +1,7 @@
 ---
 title: "How to Say No to a Drink: 25 Lines That Actually Work"
 description: "Short, friendly ways to say no to a drink at parties, work events and family dinners, plus what to do when someone keeps pushing. Ready for New Year and beyond."
-pubDate: 2026-12-23
+pubDate: 2026-12-21
 draft: false
 answer: "Keep it short, friendly and final: \"I'm good, thanks\" works in almost every situation. You don't owe anyone a reason. Have a drink in your hand already, say your line once, then change the subject. If someone keeps pushing, repeat the same words calmly; the second \"no\" usually ends it."
 tags: ["social", "new year", "moderation"]
