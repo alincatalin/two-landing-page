@@ -1,7 +1,7 @@
 ---
 title: "Slipped Up on Dry January? Here's What to Do Next"
 description: "Had a drink during Dry January? Why one slip doesn't undo your progress, what research says about people who don't finish, and how to get back on track today."
-pubDate: 2026-12-27
+pubDate: 2026-12-21
 draft: false
 answer: "One drink doesn't cancel Dry January. Research on Dry January participants found that people who didn't complete the month were still drinking less six months later. Don't restart the count or give up: note what led to the drink, plan for that moment next time and carry on from today. Or switch to a moderation goal for the rest of the month."
 tags: ["dry january", "mindset", "new year"]
