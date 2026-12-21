@@ -1,7 +1,7 @@
 ---
 title: "7-Day Alcohol-Free Reset: A Day-by-Day Plan"
 description: "A one-week alcohol-free reset with one small task a day. A short, realistic way to start the new year, see how much is habit and set a rule for afterwards."
-pubDate: 2026-12-24
+pubDate: 2026-12-21
 draft: false
 answer: "A 7-day alcohol-free reset is one week without alcohol, used to break the autopilot habit and see how you feel. Pick seven dates, clear the house, plan a swap for each trigger, track your sleep and mood daily, and on day 7 set the rule you'll follow next. It's a short, realistic alternative to a full Dry January."
 tags: ["reset", "alcohol-free", "new year"]
