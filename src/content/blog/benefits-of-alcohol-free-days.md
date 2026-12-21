@@ -1,7 +1,7 @@
 ---
 title: "Benefits of Alcohol-Free Days: Why Drink-Free Days Matter"
 description: "Why health guidance recommends several alcohol-free days a week, what they do for your habits, money and overall intake, and how to fit them into your week."
-pubDate: 2026-12-25
+pubDate: 2026-12-21
 draft: false
 answer: "Alcohol-free days lower how much you drink overall, stop daily drinking from becoming automatic and save money. UK guidance advises spreading drinking over three or more days and having several drink-free days each week. Fixed alcohol-free days, such as Monday to Thursday, are the easiest to keep."
 tags: ["alcohol-free", "moderation", "health"]
