@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import ArticleLayout from '../../../layouts/ArticleLayout.astro';
-import { site } from '../../../data/site';
+import { author, site } from '../../../data/site';
 import StandardDrinkCalculator from '../../../components/StandardDrinkCalculator.astro';
 
 export async function getStaticPaths() {
@@ -15,7 +15,9 @@ const article = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
   datePublished: d.pubDate.toISOString(), dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
   mainEntityOfPage: `${site.url}/blog/${post.id}/`, image: `${site.url}/og/${post.id}.png`,
-  author: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
+  author: author
+    ? { '@type': 'Person', name: author.name, jobTitle: author.role, url: `${site.url}/about/#author`, sameAs: author.sameAs }
+    : { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
   publisher: { '@type': 'Organization', name: 'Two', url: `${site.url}/` },
 };
 const howTo = d.howTo && {

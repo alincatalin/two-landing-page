@@ -33,7 +33,7 @@ The simplest way to drink less over a long night is to start later. If you're ou
 
 ## Step 4: alternate
 
-After every alcoholic drink, have a water or soft drink. It roughly halves what you drink and helps with how you feel the next day. The [NHS suggests alternating](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/) alcoholic drinks with water or soft drinks. It's also known as [zebra striping](/blog/zebra-striping-drinking/).
+After every alcoholic drink, have a water or soft drink. It slows your pace and keeps a glass in your hand. The [NHS suggests alternating](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/) alcoholic drinks with water or soft drinks. It's also known as [zebra striping](/blog/zebra-striping-drinking/).
 
 ## Step 5: save one for midnight
 

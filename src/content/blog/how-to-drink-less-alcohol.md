@@ -45,7 +45,7 @@ In the US, a standard drink holds about 14 grams of alcohol, according to the NI
 
 ### 1. Set your limits before you drink
 
-Decide how many drinks on a drinking day and how many drinking days a week, while you're sober. Our own framework is the [2-2-2 rule](/blog/2-2-2-rule-explained/): at most 2 drinks a day, on at most 2 days a week, never 2 days in a row.
+Decide how many drinks on a drinking day and how many drinking days a week, while you're sober. The framework we use is the [2-2-2 rule](/blog/2-2-2-rule-explained/): at most 2 drinks a day, on at most 2 days a week, never 2 days in a row.
 
 ### 2. Choose your drinking days in advance
 

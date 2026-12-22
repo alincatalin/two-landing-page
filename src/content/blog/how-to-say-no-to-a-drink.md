@@ -82,7 +82,7 @@ Attitudes are shifting too. In [Gallup's 2025 survey](https://news.gallup.com/po
 
 - **Pick your line now.** Practise it out loud once. It comes out more naturally.
 - **Decide your number in advance.** Zero, one or two.
-- **Know your exit.** Leave when you planned to, before the late rounds.
+- **Know your exit.** Leave when you planned to, before the late rounds. See [how to drink less on a night out](/blog/how-to-drink-less-when-going-out/) for a full plan.
 - **Bring a good alternative.** At a house party, take something you like. See [non-alcoholic drinks to stock](/blog/non-alcoholic-drinks-for-dry-january/).
 
 For the big nights coming up, read [how to drink less at holiday parties](/blog/how-to-drink-less-at-holiday-parties/) and [how to drink less on New Year's Eve](/blog/how-to-drink-less-on-new-years-eve/).

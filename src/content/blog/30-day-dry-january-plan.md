@@ -23,6 +23,7 @@ A month is a long time to rely on a good mood. A plan works better: one job a we
 
 ## Before day 1 (15 minutes)
 
+- Check the dates and settle the grey areas with [Dry January 2027 dates and rules](/blog/dry-january-2027-dates-rules-faq/).
 - Write one sentence on why you are doing this and keep it where you'll see it.
 - Write your rules: zero drinks, are non-alcoholic drinks in or out, and what counts as a slip. If you have ever struggled to control your drinking, non-alcoholic versions can be a trigger: be careful with them or skip them.
 - Choose a tracker and put it somewhere visible.
@@ -84,7 +85,7 @@ Do week 1 only. Plan every evening, swap the ritual, mark each day, and make you
 
 ## The 14-day version
 
-Do weeks 1 and 2. In week 2, spend one evening mapping your triggers and swaps, and tell one person. At day 14, ask: was it easier than I expected? Did I notice anything? Do I want to keep going?
+Do weeks 1 and 2. In week 2, spend one evening mapping your triggers and swaps, and tell one person. At day 14, ask: was it easier than I expected? Did I notice anything? Do I want to keep going? For longer versions, compare [alcohol-free challenge lengths](/blog/alcohol-free-challenge/).
 
 ## If a full month isn't right for you
 

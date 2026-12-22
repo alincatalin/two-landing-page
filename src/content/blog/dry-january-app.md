@@ -85,7 +85,7 @@ For prices and a longer breakdown, see [the best apps to drink less in 2027](/bl
 4. **Write down your slip rule.** "I log it and carry on the next day" is enough.
 5. **Put 1 February in your calendar** with one question: which days will I drink this week?
 
-[How to prepare for Dry January](/blog/how-to-prepare-for-dry-january/) covers the rest, and [Dry January benefits](/blog/dry-january-benefits/) shows what people say they got from the month.
+[How to prepare for Dry January](/blog/how-to-prepare-for-dry-january/) covers the rest, [Dry January 2027 dates and rules](/blog/dry-january-2027-dates-rules-faq/) settles what counts, and [Dry January benefits](/blog/dry-january-benefits/) shows what people say they got from the month.
 
 ## When an app isn't enough
 

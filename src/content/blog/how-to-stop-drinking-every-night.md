@@ -42,7 +42,7 @@ Most people find one or two cues cover most of their drinking.
 
 The ritual is often what you want: the pour, the glass, the pause. Keep it.
 
-- **Wine at dinner** → an alcohol-free wine or sparkling water with bitters in the same glass
+- **Wine at dinner** → an alcohol-free wine or sparkling water with bitters in the same glass. More in [how to drink less wine](/blog/how-to-drink-less-wine/)
 - **Beer after work** → an alcohol-free beer, cold, from the fridge
 - **Nightcap on the sofa** → herbal tea or hot chocolate
 
@@ -52,7 +52,7 @@ See [non-alcoholic drinks to stock](/blog/non-alcoholic-drinks-for-dry-january/)
 
 Going from seven nights to none is a big jump. Start with two or three fixed alcohol-free nights a week, such as Monday, Tuesday and Wednesday. Same nights every week, so there's no daily decision.
 
-UK guidance from the [NHS](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/) advises having several drink-free days a week. Read [benefits of alcohol-free days](/blog/benefits-of-alcohol-free-days/) for why.
+UK guidance from the [NHS](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/) advises having several drink-free days a week. Read [benefits of alcohol-free days](/blog/benefits-of-alcohol-free-days/) for why. If wine is your nightly drink, [is a bottle of wine a night too much?](/blog/is-a-bottle-of-wine-a-night-too-much/) shows what it adds up to in a week.
 
 Then build up:
 

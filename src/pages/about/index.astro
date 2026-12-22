@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AppButtons from '../../components/AppButtons.astro';
-import { site } from '../../data/site';
+import { author, site } from '../../data/site';
 ---
 <BaseLayout title="About Two" description="Two is a small team building a calmer way to drink less. How we write, what we claim, and how we make money." path="/about/">
   <div style="position:relative">
@@ -13,6 +13,7 @@ import { site } from '../../data/site';
           <p>Two is an app for people who want to drink less <strong>without quitting</strong>. Most help assumes you want to stop completely. Many people don't. They want control, on purpose, without shame.</p>
           <h2>How Two works</h2>
           <p>The 2-2-2 rule: at most two drinks on a drinking day, at most two drinking days a week, never on back-to-back days. You choose your days in advance. Staying on plan is the win. A planned drink isn't a failure, and going over plan is information, not a verdict.</p>
+          {author && (<><h2 id="author">Who writes this</h2><p><strong>{author.name}</strong>, {author.role}. {author.bio}</p></>)}
           <h2>How we write</h2>
           <ul>
             <li>Our guides and tools are for information and habit-building. They are not medical advice.</li>

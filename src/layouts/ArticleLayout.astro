@@ -3,7 +3,7 @@ import BaseLayout from './BaseLayout.astro';
 import AppButtons from '../components/AppButtons.astro';
 import Disclaimer from '../components/Disclaimer.astro';
 import InlineCta from '../components/InlineCta.astro';
-import { site } from '../data/site';
+import { author, site } from '../data/site';
 
 interface Props {
   kind: 'blog' | 'tools' | 'standard-drinks';
@@ -48,7 +48,7 @@ if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', 
         <article class="sheet">
           <h1>{h1}</h1>
           {pubDate && (
-            <p class="meta">By the Two team · <time datetime={pubDate.toISOString()}>{fmt(pubDate)}</time>
+            <p class="meta">By {author ? <a href="/about/#author">{author.name}</a> : 'the Two team'} · <time datetime={pubDate.toISOString()}>{fmt(pubDate)}</time>
               {updatedDate && <> · Updated <time datetime={updatedDate.toISOString()}>{fmt(updatedDate)}</time></>}</p>
           )}
           <p class="disclaimer" style="margin-top:12px"><strong>General information, not medical advice.</strong> If you're

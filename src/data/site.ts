@@ -1,3 +1,8 @@
+export type Author = { name: string; role: string; bio: string; sameAs: string[] };
+
+// The person who signs the posts. While null, posts stay signed "the Two team".
+export const author: Author | null = null as Author | null;
+
 export const site = {
   name: 'Two',
   url: 'https://trytwo.app',
