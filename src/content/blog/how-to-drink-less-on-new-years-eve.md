@@ -33,7 +33,7 @@ The simplest way to drink less over a long night is to start later. If you're ou
 
 ## Step 4: alternate
 
-After every alcoholic drink, have a water or soft drink. It roughly halves what you drink and helps with how you feel the next day. The [NHS suggests alternating](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/) alcoholic drinks with water or soft drinks.
+After every alcoholic drink, have a water or soft drink. It roughly halves what you drink and helps with how you feel the next day. The [NHS suggests alternating](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/) alcoholic drinks with water or soft drinks. It's also known as [zebra striping](/blog/zebra-striping-drinking/).
 
 ## Step 5: save one for midnight
 
@@ -67,7 +67,7 @@ Book the taxi or check the last train before you go out. Then plan something for
 
 ## Start the year as you mean to go on
 
-A lighter New Year's Eve makes 1 January easier, whether you're starting [Dry January](/blog/how-to-prepare-for-dry-january/), [Damp January](/blog/damp-january/) or a [New Year's resolution to drink less](/blog/new-years-resolution-to-drink-less/). And if the night didn't go to plan, that's fine too: pick your plan back up the next day.
+A lighter New Year's Eve makes 1 January easier, whether you're starting [Dry January](/blog/how-to-prepare-for-dry-january/), [Damp January](/blog/damp-january/) or a [New Year's resolution to drink less](/blog/new-years-resolution-to-drink-less/). And if the night didn't go to plan, or you wake up with [hangxiety](/blog/hangxiety/), that's fine too: pick your plan back up the next day.
 
 ## Sources
 

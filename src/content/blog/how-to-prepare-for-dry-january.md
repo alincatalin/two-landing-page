@@ -54,7 +54,7 @@ If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious 
 - **Dec 26. Look at what's in the house.** You don't have to pour anything away. Put what you have out of sight, or plan to give it away. Out of sight changes behaviour more than good intentions.
 - **Dec 27. Stock the alternatives.** Buy a few non-alcoholic drinks you'd actually choose: good sparkling water, ginger beer, kombucha, a non-alcoholic beer or wine if you like them. A swap you enjoy beats one you endure.
 - **Dec 28. Plan your evenings.** The time you spent drinking becomes free time. Plan three things for the first week: a film, a long walk, a class, an early night.
-- **Dec 29. Pick your tracker.** Decide how you'll mark each clear day. A calendar, a notebook or an app. Whatever it is, make it visible.
+- **Dec 29. Pick your tracker.** Decide how you'll mark each clear day. A calendar, a notebook or an app ([Dry January apps compared](/blog/dry-january-app/)). Whatever it is, make it visible.
 
 ### Days 16 and 17 (Dec 30 and 31): the last mile
 

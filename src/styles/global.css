@@ -139,7 +139,7 @@ h3 { font-weight: 700; font-size: 24px; line-height: 1.15; letter-spacing: -.02e
   .read.article-split { width: min(100% - 40px, 1060px); display: grid; grid-template-columns: minmax(0, var(--read)) 300px; gap: 32px; align-items: start; }
   .article-split .side-cta { position: sticky; top: 120px; margin-top: 0; }
   .article-split .side-cta h2 { font-size: 30px; }
-  .article-split .side-cta .store-row { display: grid; gap: 12px; }
+  .article-split .side-cta .store-row { display: grid; grid-template-columns: 1fr; gap: 12px; }
   .article-split .side-cta .store-row .btn { justify-content: center; }
 }
 .sticky-cta { display: none; }

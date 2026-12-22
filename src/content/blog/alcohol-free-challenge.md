@@ -86,7 +86,7 @@ The first drink after a challenge often has a stronger effect than you expect. H
 
 ## Run your challenge in Two
 
-Two's Programs, part of Two Pro, give you structure for the stretches you want it most, like a dry month or a reset after a heavy patch, and Two marks milestones as your clear days in a row add up. When the challenge ends, you can move straight to a weekly plan with chosen drinking days, so the change carries on.
+Two's Programs, free to join with daily notes after day 3 in Two Pro, give you structure for the stretches you want it most, like a dry month or a reset after a heavy patch, and Two marks milestones as your clear days in a row add up. When the challenge ends, you can move straight to a weekly plan with chosen drinking days, so the change carries on.
 
 ## When to get medical advice first
 

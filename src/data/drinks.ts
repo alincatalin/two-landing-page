@@ -50,7 +50,7 @@ export const SOURCES: Record<SourceKey, { label: string; url: string; note: stri
   nhmrc: { label: 'NHMRC, Australian alcohol guidelines', url: 'https://www.nhmrc.gov.au/health-advice/alcohol', note: '10 g of alcohol per Australian standard drink' },
   ccsa: { label: "CCSA, Canada's Guidance on Alcohol and Health", url: 'https://www.ccsa.ca/en/guidance-tools-resources/substances/alcohol/canadas-guidance-alcohol-and-health', note: '13.45 g of alcohol per Canadian standard drink' },
   niaaaBinge: { label: 'NIAAA, Drinking levels defined', url: 'https://www.niaaa.nih.gov/alcohol-health/overview-alcohol-consumption/moderate-binge-drinking', note: 'binge drinking: about 5 drinks for men or 4 for women in about 2 hours' },
-  nhsBinge: { label: 'NHS, Binge drinking', url: 'https://www.nhs.uk/live-well/alcohol-advice/binge-drinking-effects/', note: 'binge drinking in the UK: more than 8 units (men) or 6 units (women) in a single session' },
+  nhsBinge: { label: 'NHS, The risks of drinking too much', url: 'https://www.nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much/', note: 'binge drinking in the UK: more than 8 units (men) or 6 units (women) in a single session' },
   who: { label: 'WHO, Alcohol fact sheet', url: 'https://www.who.int/news-room/fact-sheets/detail/alcohol', note: 'no level of alcohol consumption is free of health risk' },
 };
 
