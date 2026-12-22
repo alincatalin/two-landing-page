@@ -61,6 +61,8 @@ The first time you say it, it feels bigger than it is. Most people accept it and
 
 You had three, not two. It happens. **Stop at the number you're on**, drink water, and carry on with the evening instead of treating the plan as lost. The next morning, note what happened and what you'd change: was it the setting, the person, the hunger, the hour? One evening doesn't cancel your week, and tracking it honestly helps more than guilt does. [How to track your drinking](/blog/how-to-track-your-drinking/) shows a simple way.
 
+If the party moves on to a pub or bar, [how to drink less on a night out](/blog/how-to-drink-less-when-going-out/) covers rounds and pacing.
+
 ## If you're the host
 
 Offer good non-alcoholic options alongside the alcohol, not as an afterthought. Guests who aren't drinking, for any reason, will notice and be grateful.

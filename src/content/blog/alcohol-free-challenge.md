@@ -1,14 +1,17 @@
 ---
-title: "Alcohol-Free Challenge: 14, 30, 90 or 100 Days?"
-description: "How to choose an alcohol-free challenge length (14, 30, 90 or 100 days), prepare, get through the first weekend, handle a slip and decide what comes after."
+title: "Alcohol-Free Challenge: 7, 14, 30 or 100 Days?"
+description: "Pick an alcohol-free challenge you'll finish: 7, 14, 30, 90 or 100 days compared, how to get through the first weekend, and what studies say about the months after."
 pubDate: 2026-12-12
-answer: "An alcohol-free challenge is a set period, usually 14, 30, 90 or 100 days, when you don't drink at all. Choose the shortest length you'll actually finish, set a start date, plan for your hardest evenings, and decide before you start what drinking will look like afterwards."
+updatedDate: 2026-12-22
+answer: "An alcohol-free challenge is a set period, usually 7, 14, 30, 90 or 100 days, when you don't drink at all. Choose the shortest length you'll actually finish, set a start date, plan for your hardest evenings, and decide before you start what drinking will look like afterwards."
 tags: ["alcohol-free", "challenge", "reset"]
 faq:
   - q: "What is an alcohol-free challenge?"
-    a: "It's a fixed period of not drinking alcohol at all, with a clear start and end date. Common lengths are 14, 30, 90 and 100 days. Dry January is the best-known 31-day version."
+    a: "It's a fixed period of not drinking alcohol at all, with a clear start and end date. Common lengths are 7, 14, 30, 90 and 100 days. Dry January is the best-known 31-day version."
   - q: "How long should an alcohol-free challenge be?"
     a: "Pick the shortest length you are confident you will finish. Two weeks shows you your habits, 30 days covers every kind of week in a month, and 90 to 100 days gives time to build new routines."
+  - q: "Do alcohol-free challenges work?"
+    a: "They're linked to drinking less afterwards. In a 2016 study of 857 British adults doing Dry January, people were drinking less on average six months later, and the change was more likely among those who finished. People chose to take part, so the study can't prove the challenge caused it."
   - q: "What happens if I drink during the challenge?"
     a: "Log it, work out what led to it, and carry on from the next day. One drink doesn't erase the alcohol-free days before it, and quitting the challenge over it wastes them."
   - q: "What should I drink instead of alcohol?"
@@ -22,7 +25,7 @@ This guide helps you pick a length, prepare, get through the hard moments and de
 
 ## What is an alcohol-free challenge?
 
-**An alcohol-free challenge is a set period of not drinking at all, usually 14, 30, 90 or 100 days, with a fixed start and end date.** It isn't a promise to quit for good. It's a break that shows you where alcohol fits in your week and what you'd like to keep. Dry January is the best-known version; see [Dry January 2027 dates, rules and FAQ](/blog/dry-january-2027-dates-rules-faq/) if you're planning that one.
+**An alcohol-free challenge is a set period of not drinking at all, usually 7, 14, 30, 90 or 100 days, with a fixed start and end date.** It isn't a promise to quit for good. It's a break that shows you where alcohol fits in your week and what you'd like to keep. Dry January is the best-known version; see [Dry January 2027 dates, rules and FAQ](/blog/dry-january-2027-dates-rules-faq/) if you're planning that one.
 
 ## How long should an alcohol-free challenge be?
 
@@ -30,12 +33,22 @@ This guide helps you pick a length, prepare, get through the hard moments and de
 
 | Length | Good for | What it covers |
 |---|---|---|
-| 14 days | A first try, or a reset after a heavy patch | Two full weekends |
-| 30 days | Seeing your habits across a whole month | Paydays, social events, a range of moods |
+| 7 days | The quickest first try | One weekend. Follow the [7-day reset](/blog/7-day-alcohol-free-reset/) |
+| 14 days | A reset after a heavy patch | Two full weekends |
+| 30 days | Seeing your habits across a whole month | Paydays, social events, a range of moods. Follow the [30-day plan](/blog/30-day-dry-january-plan/) |
 | 90 days | Building new routines | A season of habits and occasions |
 | 100 days | A milestone challenge | All of the above, plus a round number |
 
 The NHS recommends having several drink-free days each week if you want to cut down. A challenge makes that easy by making every day drink-free for a set period, and it gives you a clean baseline to plan from afterwards.
+
+## Do alcohol-free challenges work?
+
+**People who do them tend to drink less afterwards, and finishing helps, but the studies can't prove the challenge is the cause.**
+
+- **Six months later.** A [2016 study of 857 British adults](https://pubmed.ncbi.nlm.nih.gov/26690637/) doing Dry January found people were drinking less on average at the six-month follow-up, whether or not they completed the month. The change was more likely among those who did. Very few reported drinking more.
+- **With support.** In a [small US study of 34 heavy drinkers](https://pubmed.ncbi.nlm.nih.gov/39489405/), 94% reported some benefit from a 30-day challenge. They had weekly phone check-ins from the research team, and there was no comparison group. It isn't a reason to stop suddenly by yourself if you drink heavily.
+
+Both studies followed people who had chosen to take part, so they may already have been ready to change. For what a month off can feel like, see [Dry January benefits](/blog/dry-january-benefits/).
 
 ## How to prepare before day one
 
@@ -96,6 +109,8 @@ If you drink heavily or daily, don't start an alcohol-free challenge overnight w
 
 ## Sources
 
+- de Visser and colleagues, Health Psychology 2016, [Voluntary temporary abstinence from alcohol during Dry January](https://pubmed.ncbi.nlm.nih.gov/26690637/): 857 participants, six-month follow-up
+- You and colleagues, Alcohol 2025, [Evaluating a 30-day alcohol abstinence challenge](https://pubmed.ncbi.nlm.nih.gov/39489405/): 34 heavy drinkers, no comparison group
 - NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): drink-free days and their benefits
 - NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): withdrawal signs, stopping safely and Drinkline
 - NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): the 14-unit weekly guideline

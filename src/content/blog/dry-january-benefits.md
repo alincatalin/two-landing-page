@@ -104,7 +104,7 @@ It's also a natural next step. The people in the 2018 survey didn't quit. By Aug
 
 If you drink heavily or every day, or feel shaky, sweaty or unwell when you go without, talk to a doctor before stopping. The [NHS alcohol support page](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/) explains where to get help. In the US, the [SAMHSA helpline](https://www.samhsa.gov/find-help/helplines/national-helpline) is free and confidential on 1-800-662-4357.
 
-Ready to plan it? Start with [how to prepare for Dry January](/blog/how-to-prepare-for-dry-january/), then follow the [30-day plan](/blog/30-day-dry-january-plan/).
+Ready to plan it? Check the [Dry January 2027 dates and rules](/blog/dry-january-2027-dates-rules-faq/), then start with [how to prepare for Dry January](/blog/how-to-prepare-for-dry-january/) and follow the [30-day plan](/blog/30-day-dry-january-plan/).
 
 ## Sources
 

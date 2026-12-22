@@ -65,7 +65,7 @@ It also notes that these are not recommended amounts, and that for many people, 
 
 ## What "standard drink" means
 
-A US standard drink contains about 14 grams of pure alcohol (roughly a 12 oz beer, 5 oz wine, or 1.5 oz spirits). A UK unit is smaller, so figures aren't directly interchangeable. [What is a standard drink?](/blog/what-is-a-standard-drink/) has the charts for every country.
+A US standard drink contains about 14 grams of pure alcohol (roughly a 12 oz beer, 5 oz wine, or 1.5 oz spirits). A UK unit is smaller, so figures aren't directly interchangeable. [What is a standard drink?](/blog/what-is-a-standard-drink/) has the charts for every country. For wine, [is a bottle a night too much?](/blog/is-a-bottle-of-wine-a-night-too-much/) works through the weekly totals.
 
 ## Setting your own limit
 

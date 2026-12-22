@@ -60,7 +60,7 @@ If the slip showed you that a full month of zero doesn't fit your life right now
 
 - **Keep going with Dry January**, with a better plan for your trigger moments.
 - **Switch to [Damp January](/blog/damp-january/)**: set limits, such as the [2-2-2 rule](/blog/2-2-2-rule-explained/), for the rest of the month.
-- **Try shorter blocks**: a [7-day alcohol-free reset](/blog/7-day-alcohol-free-reset/), then reassess.
+- **Try shorter blocks**: a [7-day alcohol-free reset](/blog/7-day-alcohol-free-reset/) or another [alcohol-free challenge](/blog/alcohol-free-challenge/), then reassess.
 
 All of them mean drinking less than you were. See [Dry January vs moderation](/blog/dry-january-vs-moderation/) for help choosing.
 

@@ -2,7 +2,7 @@
 title: "The 2-2-2 Rule for Alcohol (222 Rule): What It Is + Sample Week"
 description: "The 2-2-2 rule for alcohol: at most 2 drinks a day, on at most 2 days a week, never 2 days in a row. How it works, sample weeks and how it compares with guidelines."
 pubDate: 2026-12-11
-updatedDate: 2026-12-20
+updatedDate: 2026-12-22
 answerLink:
   href: "/tools/2-2-2-week-planner/"
   text: "Plan your two days with the free 2-2-2 week planner →"
@@ -14,7 +14,7 @@ howTo:
     - "Plan the clear days, with something you like to drink instead on evenings you would usually drink."
     - "Log each drink on the day, including its size."
     - "Review on Sunday: count the days on plan and pick next week's two."
-answer: "The 2-2-2 rule for alcohol is a moderation framework with three limits: at most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row. That caps a week at 4 drinks with at least 5 alcohol-free days. Two created the rule as the weekly plan behind its app."
+answer: "The 2-2-2 rule for alcohol is a moderation framework with three limits: at most 2 drinks on a drinking day, at most 2 drinking days a week, and never 2 drinking days in a row. That caps a week at 4 drinks with at least 5 alcohol-free days. Kevin Rose described it on The Tim Ferriss Show in December 2025, and the Two app is built around it."
 tags: ["2-2-2 rule", "framework", "moderation"]
 faq:
   - q: "Is it the 222 rule or the 2-2-2 rule?"
@@ -22,7 +22,9 @@ faq:
   - q: "What is the 2-2-2 rule for alcohol?"
     a: "It's three limits: no more than 2 drinks on a drinking day, no more than 2 drinking days a week, and never 2 drinking days back to back. A week on the rule has at most 4 drinks and at least 5 alcohol-free days."
   - q: "Who came up with the 2-2-2 rule for drinking?"
-    a: "The 2-2-2 rule for alcohol was created by Two, a drink less app, as a simple weekly plan for moderation. It is a behavioural framework, not an official health guideline."
+    a: "The best-known source is Kevin Rose, who described it on The Tim Ferriss Show in December 2025: two drinks at most in a night, two days a week, never two days in a row. We haven't found a confirmed first use. Two is an app built around the rule. It isn't an official health guideline."
+  - q: "What is the 1-2-3 rule for drinking?"
+    a: "The 1-2-3 rule is no more than 1 standard drink an hour and 2 per occasion, with 3 as the most you should ever have. It's about a single occasion, while the 2-2-2 rule also limits how many days a week you drink."
   - q: "How does the 2-2-2 rule compare with the NHS guideline?"
     a: "The NHS advises no more than 14 units a week, spread over three or more days. Four US standard drinks are about 7 UK units, so a week on the 2-2-2 rule sits well below the NHS figure. Count real pours, though: a large glass of wine is 3 units on its own."
   - q: "What counts as one drink on the 2-2-2 rule?"
@@ -46,7 +48,9 @@ Other "2-2-2 rules" exist outside drinking, most famously a relationship rule (a
 
 ## Where did the 2-2-2 rule come from?
 
-**Two created the 2-2-2 rule as the weekly plan at the heart of its drink less app.** We wanted a rule that people who don't want to quit could remember without an app, check without maths and keep on a normal week with a social life. Each "2" covers a different way drinking creeps up: how much in one sitting, how often, and how many days in a row.
+**The best-known source is Kevin Rose, who described the 2-2-2 rule on [The Tim Ferriss Show](https://tim.blog/2025/12/03/the-random-show-with-kevin-rose-2-transcript/) in December 2025:** no more than two drinks in a night, never two days in a row, two days a week. Similar versions circulate on social media, and we haven't found a confirmed first use.
+
+We built the Two app around the rule because people who don't want to quit can remember it without an app, check it without maths and keep it in a normal week with a social life. Each "2" covers a different way drinking creeps up: how much in one sitting, how often, and how many days in a row.
 
 The rule is a behavioural tool. It isn't an official guideline, and it doesn't make any amount of alcohol safe. Health authorities publish their own lower-risk advice, which we compare below.
 
@@ -93,6 +97,18 @@ Choose the pair that fits your plans that week. A wedding on Saturday? Make Satu
 
 The comparison only holds if you count honestly. A large 250 ml glass of 12% wine is 3 units, and a pint of 5.2% beer is 3 units, according to the NHS. Two of those on each drinking day would be 12 units, close to the NHS figure. For other countries' guidelines, see [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
 
+## What is the 1-2-3 rule, and how is it different?
+
+**The 1-2-3 rule is no more than 1 standard drink an hour and 2 per occasion, with 3 as the ceiling you never pass.** Some versions describe the 3 as a daily limit. The [US Coast Guard](https://www.mycg.uscg.mil/news/article/3407931/0-1-2-3-what-are-the-low-risk-drinking-guidelines/) teaches it as 0-1-2-3, where zero is for times you shouldn't drink at all, such as before driving.
+
+| | 1-2-3 rule | 2-2-2 rule |
+|---|---|---|
+| Pace | 1 drink an hour | Not covered |
+| Drinks at a time | 2, and never more than 3 | 2 |
+| Days a week | Not covered | 2, never in a row |
+
+The 1-2-3 rule helps with a single evening. The 2-2-2 rule plans the whole week. You can use the one-an-hour pace on your two drinking days.
+
 ## Why does the 2-2-2 rule work?
 
 **It works because every limit is a number you decide in advance and can check, instead of a judgement made after a few drinks.**
@@ -133,6 +149,8 @@ For more ways to cut back, read [how to drink less alcohol](/blog/how-to-drink-l
 
 ## Sources
 
+- The Tim Ferriss Show, [The Random Show with Kevin Rose, transcript](https://tim.blog/2025/12/03/the-random-show-with-kevin-rose-2-transcript/), December 3, 2025: the 2-2-2 rule as Rose describes it
+- MyCG, US Coast Guard, [0-1-2-3: What are the low-risk drinking guidelines?](https://www.mycg.uscg.mil/news/article/3407931/0-1-2-3-what-are-the-low-risk-drinking-guidelines/)
 - NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): the 14-unit guideline, unit definition and units per drink
 - NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): drink-free days
 - NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and Drinkline

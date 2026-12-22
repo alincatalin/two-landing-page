@@ -39,7 +39,7 @@ The first drink is the fastest. Start with a non-alcoholic drink, eat first and 
 
 ## 5. Alternate with water or something non-alcoholic
 
-One alcoholic drink, then a glass of water. It slows the pace, keeps you hydrated and gives you something to do with your hands.
+One alcoholic drink, then a glass of water. It slows the pace, keeps you hydrated and gives you something to do with your hands. There's an hour-by-hour version in [how to drink less when going out](/blog/how-to-drink-less-when-going-out/).
 
 ## 6. Use a tally you can see
 

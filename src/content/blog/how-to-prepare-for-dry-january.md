@@ -30,7 +30,7 @@ If you drink most days, drink heavily, or have ever felt shaky, sweaty, anxious 
 ### Days 1 to 3 (Dec 15 to 17): get honest
 
 - **Dec 15. Write down your reason.** One sentence, on your phone's lock screen or a sticky note. "Sleep better", "save money" and "prove I can" all work. Vague reasons fail on day nine.
-- **Dec 16. Pick your rules.** Full month with zero drinks? Or the same, but with a planned exception for one event? Decide now, in writing. Rules made at 9 pm in a bar are not rules.
+- **Dec 16. Pick your rules.** The [Dry January 2027 rules and FAQ](/blog/dry-january-2027-dates-rules-faq/) lists the grey areas. Full month with zero drinks? Or the same, but with a planned exception for one event? Decide now, in writing. Rules made at 9 pm in a bar are not rules.
 - **Dec 17. Start tracking.** For the next two weeks, log every drink. You are not trying to cut down yet; you want a baseline. Use the [drinks per week checker](/tools/drinks-per-week-checker/) to see where you stand, and see [how to track your drinking](/blog/how-to-track-your-drinking/) for what to log.
 
 ### Days 4 to 7 (Dec 18 to 21): count the cost

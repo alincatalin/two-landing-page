@@ -1,12 +1,15 @@
 ---
-title: "How to Drink Less Wine: 7 Habits for Wine Nights"
-description: "How to drink less wine without giving it up: smaller glasses, set wine nights, measured pours and a four-week plan. With NHS unit figures for every glass size."
+title: "How to Drink Less Wine Without Giving It Up: 7 Habits"
+description: "How to drink less wine at night: set your wine nights, measure the pour and use a smaller glass. What two trials found, units per glass and a four-week plan."
 pubDate: 2026-12-12
-answer: "To drink less wine, decide your wine nights before the week starts, pour a measured 125 ml glass instead of a large one, keep the bottle out of reach, and swap the first glass of the evening for something else. Pre-decided limits and smaller pours cut more than willpower does."
+updatedDate: 2026-12-22
+answer: "To drink less wine, decide your wine nights before the week starts, pour a measured 125 ml glass instead of a large one, keep the bottle out of reach, and swap the first glass of the evening for something else. In a trial of 260 UK households, those given smaller wine glasses drank about 6.5% less wine, though the result was uncertain."
 tags: ["wine", "drinking less", "habits"]
 faq:
   - q: "How can I drink less wine at night?"
     a: "Pick which nights are wine nights before the week starts, use a small glass, pour once and put the bottle away. Start the evening with a different drink so the first glass is not automatic."
+  - q: "What can I replace my nightly glass of wine with?"
+    a: "Pick something that marks the end of the day the way wine does: sparkling water with lime or bitters in a wine glass, alcohol-free wine, herbal tea, or a shower or short walk. Keep the time and the glass, and change what's in it. Bitters contain alcohol, so leave them out if you want zero."
   - q: "How many units are in a glass of wine?"
     a: "According to the NHS, a small 125 ml glass of 12% wine is 1.5 units, a standard 175 ml glass is 2.1 units and a large 250 ml glass is 3 units. A 750 ml bottle of 13.5% wine is 10 units."
   - q: "Is a bottle of wine a week too much?"
@@ -38,6 +41,17 @@ Many reds are 13.5 to 14.5%, which pushes every figure up. To work out your own 
 **Wine is easy to over-pour because home glasses are big, the bottle is open on the table and top-ups don't feel like a new drink.** A 250 ml glass looks modest in a large bowl. Topping up halfway through hides how many glasses you've had. And an open bottle creates a reason to finish it.
 
 That is why the habits below focus on the setup, not on resisting.
+
+## Do smaller wine glasses help you drink less?
+
+**Probably a little, though the evidence isn't certain.** Two trials by the same University of Cambridge team looked at glass and serving size:
+
+| Study | What changed | Result |
+|---|---|---|
+| [260 UK households](https://pubmed.ncbi.nlm.nih.gov/35852024/), 2022 | 290 ml glasses instead of 350 ml, at home | About 6.5% less wine, but the range included no effect |
+| [21 pubs, bars and restaurants in England](https://pubmed.ncbi.nlm.nih.gov/38236840/), 2024 | Largest glass taken off the menu for four weeks | About 7.6% less wine sold a day |
+
+The home study also tried half bottles. Households drank about 3.6% less, which the authors call weak evidence. Only 217 of the 260 households were in the main analysis, and most were white and better off, and the pub study counted sales, not what each person drank. So a smaller glass is an easy change to try, not a fix by itself. Pair it with fixed wine nights, below.
 
 ## 7 habits to drink less wine
 
@@ -102,7 +116,7 @@ Counting glasses hides the difference between 125 ml and 250 ml, which is double
 
 If you drink wine every day and feel anxious, shaky, sweaty or sick when you go without, don't stop suddenly. The NHS says stopping overnight could be harmful if you're physically dependent, and that you should get medical advice first. In the UK you can call Drinkline on 0300 123 1110.
 
-For a wider plan, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). To see how your week compares with guidelines, read [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
+For a wider plan, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). If your usual evening is half a bottle or more, [is a bottle of wine a night too much?](/blog/is-a-bottle-of-wine-a-night-too-much/) has the weekly numbers. If it's every evening, start with [how to stop drinking every night](/blog/how-to-stop-drinking-every-night/). To see how your week compares with guidelines, read [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
 
 **Try it:** map out your wine nights with the free [2-2-2 week planner](/tools/2-2-2-week-planner/).
 
@@ -111,6 +125,8 @@ For a wider plan, read [how to drink less alcohol](/blog/how-to-drink-less-alcoh
 - NHS, [Alcohol units](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/): unit definition, weekly guideline and units per glass size
 - NHS, [Tips on cutting down](https://www.nhs.uk/live-well/alcohol-advice/tips-on-cutting-down-alcohol/): lower-strength drinks, budgets and drink-free days
 - NHS, [Alcohol support](https://www.nhs.uk/live-well/alcohol-advice/alcohol-support/): stopping safely and Drinkline
+- Mantzari and colleagues, Addiction 2022, [Impact of wine bottle and glass sizes on wine consumption at home](https://pubmed.ncbi.nlm.nih.gov/35852024/): randomised trial in UK households
+- Mantzari and colleagues, PLOS Medicine 2024, [Impact on wine sales of removing the largest serving size by the glass](https://pubmed.ncbi.nlm.nih.gov/38236840/): trial in 21 licensed premises in England
 - NIAAA, [What is a standard drink?](https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink): US standard drink sizes
 
 *General information, not medical advice. For advice about your own health, speak to a doctor.*

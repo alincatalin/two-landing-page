@@ -94,7 +94,7 @@ Three weeks of this tells you more than a month of guessing. [How to track your 
 
 If you try to cut down and can't, or you feel anxious, shaky or sick when you go without, speak to a doctor. The NHS says stopping suddenly can be harmful if you're physically dependent. In the UK, Drinkline is on 0300 123 1110.
 
-For the habits behind any app, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). To see what a moderate week looks like, read [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
+To see the options side by side, read [the best apps to drink less in 2027](/blog/best-apps-to-drink-less/). For the habits behind any app, read [how to drink less alcohol](/blog/how-to-drink-less-alcohol/). To see what a moderate week looks like, read [how many drinks a week is moderate](/blog/how-many-drinks-per-week-is-moderate/).
 
 **Try it:** plan your first week with the free [2-2-2 week planner](/tools/2-2-2-week-planner/), then set it up in Two.
 
