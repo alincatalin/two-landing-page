@@ -5,7 +5,7 @@ export const site = {
   description: 'Two helps you drink less without quitting: two drinks, two days a week, never back to back.',
   appStore: 'https://apps.apple.com/app/two-drink-less-tracker/id6756267811',
   // App Store Connect provider token (pt). Without it Apple ignores the ct campaign tag on store links.
-  appStoreProviderToken: '',
+  appStoreProviderToken: '127837885',
   playStore: 'https://play.google.com/store/apps/details?id=co.betafocus.two',
   appStoreId: '6756267811',
   email: 'contact@trytwo.app',
