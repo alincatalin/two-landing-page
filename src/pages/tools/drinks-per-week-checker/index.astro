@@ -8,7 +8,7 @@ const faq = [
   { q: 'What is the recommended weekly alcohol limit?', a: 'In the UK it is no more than 14 units a week (about 8 US standard drinks), spread over three or more days. The US NIAAA defines low-risk drinking as no more than 7 drinks a week for women and 14 for men. The 2-2-2 rule caps a week at 4 drinks.' },
   { q: 'Is being under the guideline "safe"?', a: 'No. Guidelines describe lower-risk drinking, not zero risk, and they are for healthy adults. Pregnancy, medication, health conditions and family history change what is right for you.' },
 ];
-const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Am I drinking too much? Weekly self-check', url: `${site.url}/tools/drinks-per-week-checker/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, dateModified: '2026-12-20' };
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Am I drinking too much? Weekly self-check', url: `${site.url}/tools/drinks-per-week-checker/`, applicationCategory: 'HealthApplication', operatingSystem: 'Any (web)', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, dateModified: '2026-12-22' };
 ---
 <ArticleLayout kind="tools" slug="drinks-per-week-checker"
   title="Am I Drinking Too Much? Free Weekly Self-Check"
@@ -37,12 +37,12 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
         <button class="btn btn-small" id="shareBtn" type="button"><span class="t">Share my week</span></button>
         <p class="note" style="margin-top:8px">Makes a picture with your week's numbers. Nothing is uploaded.</p>
       </div>
-      <div class="result-cta"><p id="rcta"></p><AppButtons source="tools-drinks-per-week-checker-result" /></div>
+      <div class="result-cta"><p>Plan next week with the free <a href="/tools/2-2-2-week-planner/">2-2-2 week planner</a>, or let Two keep your week on plan. Free on iPhone and Android.</p><AppButtons source="tools-drinks-per-week-checker-result" /></div>
     </div>
     <p class="note">Approximate. Not medical advice. Runs in your browser; nothing is saved.</p>
   </div>
 
-  <p class="note">Last updated <time datetime="2026-12-21">21 December 2026</time>.</p>
+  <p class="note">Last updated <time datetime="2026-12-22">22 December 2026</time>.</p>
   <h2>How does the self-check work?</h2>
   <p><strong>A drinks per week checker adds up a typical drinking week and compares it with recommended weekly alcohol limits.</strong> It shows whether your week is within the UK 14-unit guidance, the US NIAAA low-risk limits and the 2-2-2 rule, and how big your heaviest day is, because both the weekly total and single heavy days matter.</p>
   <h2>Worked example</h2>
@@ -87,7 +87,8 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
     $('go').addEventListener('click', function () {
       var days = Math.min(7, Math.max(0, +$('days').value || 0));
       var typical = Math.max(0, +$('typical').value || 0);
-      var most = Math.max(0, +$('most').value || 0);
+      // The biggest day can't be smaller than a typical one.
+      var most = Math.max(days ? typical : 0, +$('most').value || 0);
       var f = $('sex').value === 'f';
       var total = days * typical, weeklyLimit = f ? 7 : 14, dailyLimit = f ? 3 : 4, uk = 8;
       var lines = [
@@ -95,8 +96,12 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
         { ok: total <= uk, t: (total <= uk ? 'Within' : 'Above') + ' the UK 14-unit guidance (about ' + uk + ' US drinks).' },
         { ok: most <= dailyLimit, t: (most <= dailyLimit ? 'Your biggest day is within' : 'Your biggest day is above') + ' the US daily limit (' + dailyLimit + ').' },
         { ok: days >= 3 || total === 0, t: days >= 3 || total === 0 ? 'Spread over three or more days, as UK advice suggests.' : 'UK advice is to spread drinking over three or more days.' },
-        { ok: total <= 4, t: total > 4 ? 'The 2-2-2 rule would cut you by ' + (total - 4) + ' drinks (' + Math.round((total - 4) / total * 100) + '%).' : 'You are already within the 2-2-2 maximum of 4 a week.' }
+        { ok: most <= 2, t: '2-2-2 rule, 2 drinks a day at most: ' + (most <= 2 ? 'your biggest day fits.' : 'your biggest day is ' + most + '.') },
+        { ok: days <= 2, t: '2-2-2 rule, 2 days a week at most: ' + (days <= 2 ? 'your week fits.' : 'you drink on ' + days + '.') },
+        // 2 or 3 days may or may not touch; 4 or more always do, counting Sunday into Monday.
+        { ok: days < 2 ? true : days > 3 ? false : null, t: '2-2-2 rule, never back to back: ' + (days < 2 ? 'your week fits.' : days > 3 ? days + ' days a week always puts some back to back.' : 'unknown, as we don\'t ask which days you drink.') }
       ];
+      if (total > 4) lines.push({ ok: false, t: 'The 2-2-2 rule would cut you by ' + (total - 4) + ' drinks (' + Math.round((total - 4) / total * 100) + '%).' });
       var over = total > weeklyLimit || most > dailyLimit;
       $('total').textContent = total + ' drinks a week';
       $('total').className = 'big ' + (over ? 'over' : 'ok');
@@ -108,10 +113,9 @@ const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name:
       $('lines').innerHTML = '';
       lines.forEach(function (l) {
         var li = document.createElement('li'), d = document.createElement('span'), s = document.createElement('span');
-        d.className = 'mark ' + (l.ok ? 'ok' : 'no'); d.textContent = l.ok ? '✓' : '✕'; d.setAttribute('aria-hidden', 'true');
+        d.className = 'mark ' + (l.ok === null ? 'unknown' : l.ok ? 'ok' : 'no'); d.textContent = l.ok === null ? '?' : l.ok ? '✓' : '✕'; d.setAttribute('aria-hidden', 'true');
         s.textContent = l.t; li.appendChild(d); li.appendChild(s); $('lines').appendChild(li);
       });
-      $('rcta').textContent = total > 4 ? 'Go from ' + total + ' to 4 a week, one planned week at a time. Two keeps your drink days on plan. Free on iPhone and Android.' : 'Stay where you are. Two keeps your drink days planned and your week in view. Free on iPhone and Android.';
       $('result').classList.add('show');
     });
   </script>

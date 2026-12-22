@@ -20,7 +20,7 @@ const pageLastmod: Record<string, string> = {
   '/tools/': '2026-12-20',
   '/tools/standard-drink-calculator/': '2026-12-20',
   '/tools/alcohol-savings-calculator/': '2026-12-20',
-  '/tools/drinks-per-week-checker/': '2026-12-20',
+  '/tools/drinks-per-week-checker/': '2026-12-22',
   '/tools/2-2-2-week-planner/': '2026-12-20',
 };
 
