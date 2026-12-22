@@ -85,7 +85,7 @@ A rule you don't check fades. A weekly check is enough:
 - How many drinks on each?
 - Were any two days back to back?
 
-Write it down, or let an app do it. See [how to track your drinking](/blog/how-to-track-your-drinking/) for the simplest methods. The [drinks per week checker](/tools/drinks-per-week-checker/) shows where your current week sits against the guidelines, and the [2-2-2 week planner](/tools/2-2-2-week-planner/) lets you pick your two days before the week starts.
+Write it down, or let an app do it. See [how to track your drinking](/blog/how-to-track-your-drinking/) for the simplest methods, or [the best apps to drink less](/blog/best-apps-to-drink-less/) compared. The [drinks per week checker](/tools/drinks-per-week-checker/) shows where your current week sits against the guidelines, and the [2-2-2 week planner](/tools/2-2-2-week-planner/) lets you pick your two days before the week starts.
 
 ## Step 5: decide your slip rule now
 

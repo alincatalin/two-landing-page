@@ -37,6 +37,8 @@ Five Fridays and five full weekends fall inside the month, so plan for evenings,
 Everything on this site about Dry January, in the order you'll need it:
 
 - **Before 1 January:** [how to prepare for Dry January](/blog/how-to-prepare-for-dry-january/), a countdown of small steps, and [making a resolution to drink less stick](/blog/new-years-resolution-to-drink-less/).
+- **Why do it:** [Dry January benefits](/blog/dry-january-benefits/), with the study numbers and a week-by-week timeline.
+- **Tracking it:** [which Dry January app to use](/blog/dry-january-app/).
 - **During the month:** the [30-day Dry January plan](/blog/30-day-dry-january-plan/), week by week, with 7 and 14-day versions.
 - **If a full month isn't for you:** [Damp January](/blog/damp-january/), [Dry January vs moderation](/blog/dry-january-vs-moderation/) and [alcohol-free challenges of 14 to 100 days](/blog/alcohol-free-challenge/).
 - **Tools:** the [alcohol savings calculator](/tools/alcohol-savings-calculator/), the [drinks per week checker](/tools/drinks-per-week-checker/) and the [2-2-2 week planner](/tools/2-2-2-week-planner/).

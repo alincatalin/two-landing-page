@@ -8,7 +8,7 @@ faq:
   - q: "What should a drink less app do?"
     a: "Five things: show your limit, make logging quick, help you plan drinking days before the week starts, support you in the moment a craving hits, and show a clear weekly review. Everything else is optional."
   - q: "Is there a free drink less app?"
-    a: "Yes. Several are free to download, including Two, which is free on iPhone and Android. Check what the free version includes: logging and a weekly plan matter most. Two's structured Programs are part of Two Pro."
+    a: "Yes. Several are free to download, including Two, which is free on iPhone and Android. Check what the free version includes: logging and a weekly plan matter most. In Two, planning your week, logging drinks and joining Dry January are free. Daily program notes after day 3 are part of Two Pro."
   - q: "Do drink tracking apps actually help?"
     a: "Tracking turns a vague feeling into a number you can act on, and making a plan is the first of the NHS tips for cutting down. An app helps most when you use it to plan ahead, not only to record."
   - q: "Can I use Two for Dry January?"
@@ -66,7 +66,7 @@ Two is a drink less app built on one weekly framework, the [2-2-2 rule](/blog/2-
 - **Log as you go.** Record each drink on the day. The day shows your count against the plan.
 - **Feeling a pull.** When you want a drink you didn't plan, Two gives you a short breathing exercise and a plan B for common triggers, such as social pressure, stress or an end-of-day habit. If you still want one, you log it, no drama.
 - **See your week.** Your week and month show at a glance, with a count of weeks on plan.
-- **Programs.** For the stretches you want more structure, like a dry month or a reset after a heavy patch. Programs are part of Two Pro.
+- **Programs.** For the stretches you want more structure, like a dry month or a reset after a heavy patch. They're free to join; the daily notes after day 3 are part of Two Pro.
 - **Reminders.** Optional reminders keep the plan in front of you.
 
 Two is free to download on iPhone and Android. It isn't a medical service and doesn't promise health outcomes. The aim is a plan you can keep and a record you can trust.
