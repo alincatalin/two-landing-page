@@ -121,6 +121,6 @@ Aim for the first 10 referring domains by the end of February: app directories, 
 
 ## Measurement
 
-- **iOS attribution isn't working yet.** `appStoreProviderToken` in `src/data/site.ts` is empty, and Apple ignores the campaign tag without it. Fill it in before January traffic arrives.
+- **iOS attribution:** the App Store provider token was added on Dec 22 (PR 49). Check that campaign installs show up in App Store Connect before relying on them.
 - Weekly: clicks and position by page, AI feature impressions, installs by campaign, referring domains.
 - Review on Jan 5, Jan 19 and Feb 2. Set numeric targets after the Jan 19 review, once there's a baseline.
